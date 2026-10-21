@@ -9,7 +9,6 @@
 # ====================================================================================
 # Ver   Date           Ref.    Description
 # ------------------------------------------------------------------------------------
-# 2.2.1 11/08/2036   75210    Add P0 common block for possible REP splitting
 # 2.2.1 16/07/2026            Add mising type on B085
 # 2.2.1 12/08/2026   75710    Change A0 block to DT from DI
 # 2.1.0 02/02/2026            Support for June/July release
@@ -212,30 +211,6 @@ components:
           - distributorDIPID
           - GSPGroupID
 
-# 2.2.1 11/08/2036   75210    Add P0 common block for possible REP splitting
-
-    P0: 
-        description: Publication Partition Information
-        type: object
-        additionalProperties:
-            false        
-        properties:
-          batchId: 
-            $ref: 'DataCatalogue-unresolved.yaml#/components/schemas/DI-959-Batch-ID'
-          totalParts:
-            $ref: 'DataCatalogue-unresolved.yaml#/components/schemas/DI-958-Total-Parts'
-          partNumber: 
-            $ref: 'DataCatalogue-unresolved.yaml#/components/schemas/DI-957-Part-Number'
-          partitionBlock: 
-            $ref: 'DataCatalogue-unresolved.yaml#/components/schemas/DI-956-Partition-Block'
-          partitionBlockCount: 
-            $ref: 'DataCatalogue-unresolved.yaml#/components/schemas/DI-955-Partition-Block-Count'
-        required:
-          - batchId
-          - totalParts
-          - partNumber
-          - partitionBlock
-          - partitionBlockCount
             
 
     P01: 
