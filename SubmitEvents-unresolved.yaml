@@ -78,6 +78,7 @@
 # Ver   Date           Ref.    Description
 #                   ADO / DCAB            
 # ------------------------------------------------------------------------------------
+# 2.3.0 19/11/2026  75210       DI-959-Batch-ID (P0 block) length fixed at 36 to match a GUID
 # 2.3.0 05/11/2026  76866       operationId added to DELETE /dip-channel/{id}/pubconfig/{recipient-id} and
 #                               DELETE /statusmessage/config/{recipient-id}
 # 2.3.0 05/11/2026  76318       Delivery status API extended to senders. Existing recipient capability

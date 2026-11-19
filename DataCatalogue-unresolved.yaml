@@ -13,6 +13,7 @@
 # ====================================================================================
 # Ver   Date           Ref.    Description
 # ------------------------------------------------------------------------------------
+# 2.3.0 19/11/2026    75210    DI-959-Batch-ID length fixed at 36 (GUID): maxLength 200 -> 36, minLength 36 added
 # 2.2.1 11/08/2036    75210    Add data types to support P0 common block 
 # 2.2.1 12/08/2036    75710    Modify data types to support A0 block
 # 2.1.0 02/02/2026             Support for June/July release
@@ -2394,7 +2395,8 @@ components:
         description : Unique identifier for this REP message batch (GUID)
         type : string
         format: uuid
-        maxLength : 200
+        minLength : 36
+        maxLength : 36
         example : b6f2c9a1-4e7d-4a3b-9c1e-2f0a8d5e6b71
 
    
