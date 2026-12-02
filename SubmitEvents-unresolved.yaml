@@ -8,7 +8,7 @@
 # December updates for v2.3.1
 # ------------
 # 2.3.1 supersedes 2.3.0, which was not published. The 2.3.0 changes below are included in 2.3.1.
-# multi-version support for replay/requeue: /v1 (legacy behaviour) and /v2 (2.3.0 behaviour) (77201)
+# multi-version support for replay/requeue: existing paths keep the legacy behaviour, /v2 has the 2.3.0 behaviour (77201)
 # OpenAPI 3.0 conformance fix - no sibling keys alongside $ref (GitHub issue #50)
 #
 # November updates for February 2027 release v2.3.0
@@ -89,8 +89,12 @@
 #                               Recipient) by wrapping the $ref in allOf. No change to the data model.
 # 2.3.1 01/12/2026  77201       Multi-version support for replay/requeue. 2.3.0 behaviour moves to
 #                               /v2/dip-channel/{id}/replay/{recipient-id} and
-#                               /v2/dip-channel/{id}/requeue/{recipient-id}; legacy (2.1.0/2.2.1) behaviour
-#                               added at /v1/... (deprecated). Unversioned paths currently route to /v1.
+#                               /v2/dip-channel/{id}/requeue/{recipient-id}. The existing paths
+#                               /dip-channel/{id}/replay|requeue/{recipient-id} keep the legacy (2.1.0/2.2.1)
+#                               behaviour (deprecated).
+#       02/12/2026  77201       Revised: no /v1 paths - the legacy behaviour is reached only through the
+#                               existing paths (APIM configuration). Legacy operations keep the operationIds
+#                               replayPublication/requeuePublication; v2 uses replayPublicationV2/requeuePublicationV2.
 #                               Supersedes 2.3.0, which was not published; all 2.3.0 changes are included.
 # 2.3.0 19/11/2026  75210       DI-959-Batch-ID (P0 block) length fixed at 36 to match a GUID
 # 2.3.0 05/11/2026  76866       operationId added to DELETE /dip-channel/{id}/pubconfig/{recipient-id} and
@@ -223,9 +227,9 @@ info:
     | Version | Paths | Behaviour |
     |---|---|---|
     | v2 | `/v2/dip-channel/{id}/replay/{recipient-id}`<br>`/v2/dip-channel/{id}/requeue/{recipient-id}` | Replay pages large results with HTTP 206 and a continuation token. Requeue runs as a background job, returns a Requeue ID and is tracked through requeueStatus. |
-    | v1 (deprecated) | `/v1/dip-channel/{id}/replay/{recipient-id}`<br>`/v1/dip-channel/{id}/requeue/{recipient-id}` | Behaviour from releases 2.1.0 and 2.2.1. Replay returns all messages in a single HTTP 200. Requeue returns HTTP 200 with no body. |
+    | Legacy (deprecated) | `/dip-channel/{id}/replay/{recipient-id}`<br>`/dip-channel/{id}/requeue/{recipient-id}` | Behaviour from releases 2.1.0 and 2.2.1. Replay returns all messages in a single HTTP 200. Requeue returns HTTP 200 with no body. |
 
-    The unversioned paths `/dip-channel/{id}/replay/{recipient-id}` and `/dip-channel/{id}/requeue/{recipient-id}` currently route to v1, so existing integrations continue to work without change. New development should use v2. A retirement date for v1 will be announced.
+    The existing paths keep the legacy behaviour, so existing integrations continue to work without change. New development should use the v2 paths. A retirement date for the legacy behaviour will be announced.
 
     For more detail on how the APIs work, see the [List of DIP Releases](https://www.elexon.co.uk/data-integration-platform/changes-releases/releases/list-of-dip-releases/).
 
@@ -605,7 +609,7 @@ paths:
 
 ### Message Replay - 2.2.0 version supports enhanced replay.
 #       01/12/2026  77201
-# 2.3.1 enhanced replay moves to /v2; the legacy behaviour is available at /v1
+# 2.3.1 enhanced replay moves to /v2; the legacy behaviour stays on the existing path
 
   /v2/dip-channel/{id}/replay/{recipient-id}:
     post:
@@ -627,9 +631,9 @@ paths:
         The caller reads this token and sends it back as a request header, also named X-Continuation-Token, on the next call to the same endpoint.
         That next call returns the following tranche of messages, again as either a 200 (if that tranche completes the replay) or a 206 with a fresh continuation token (if more remains).
 
-        **Changed in 2.3.1:** this behaviour is served at `/v2`. The previous behaviour, with all messages returned in a single 200 response, remains available at `/v1/dip-channel/{id}/replay/{recipient-id}`, and the unversioned path `/dip-channel/{id}/replay/{recipient-id}` currently routes to `/v1`.
+        **Changed in 2.3.1:** this behaviour is served at `/v2`. The existing path `/dip-channel/{id}/replay/{recipient-id}` keeps the previous behaviour, with all messages returned in a single 200 response.
 
-      operationId: replayPublication
+      operationId: replayPublicationV2
       tags: 
           - DIP Channel Replay/Requeue
       parameters:
@@ -688,7 +692,7 @@ paths:
 # Updated reason codes in order to support bulk requeue
 
 #       01/12/2026  77201
-# 2.3.1 asynchronous requeue moves to /v2; the legacy behaviour is available at /v1
+# 2.3.1 asynchronous requeue moves to /v2; the legacy behaviour stays on the existing path
 
   /v2/dip-channel/{id}/requeue/{recipient-id}:
     post:
@@ -705,8 +709,8 @@ paths:
         Each poll returns a snapshot of the job's progress: what percentage is complete, how many transactions are in the batch, how many have been processed so far, and an overall status of Processing, Completed, or Failed.
         The caller is expected to keep polling – at a reasonable interval, rather than continuously – until status reaches Completed or Failed.
 
-        **Changed in 2.3.1:** this behaviour is served at `/v2`. The previous behaviour, a 200 response with no body, remains available at `/v1/dip-channel/{id}/requeue/{recipient-id}`, and the unversioned path `/dip-channel/{id}/requeue/{recipient-id}` currently routes to `/v1`.
-      operationId: requeuePublication
+        **Changed in 2.3.1:** this behaviour is served at `/v2`. The existing path `/dip-channel/{id}/requeue/{recipient-id}` keeps the previous behaviour, a 200 response with no body.
+      operationId: requeuePublicationV2
       tags: 
           - DIP Channel Replay/Requeue
       parameters:
@@ -807,24 +811,24 @@ paths:
           description: Gateway Timeout
 
 #       01/12/2026  77201
-# 2.3.1 legacy (v1) replay and requeue - same behaviour as 2.1.0 / 2.2.1, kept so that participants
-# have time to move to /v2. The unversioned paths /dip-channel/{id}/replay/{recipient-id} and
-# /dip-channel/{id}/requeue/{recipient-id} currently route to these operations.
+#       02/12/2026  77201
+# 2.3.1 legacy replay and requeue on the existing paths - same behaviour as 2.1.0 / 2.2.1, kept so
+# that participants have time to move to /v2. There is no /v1 variant.
 
-  /v1/dip-channel/{id}/replay/{recipient-id}:
+  /dip-channel/{id}/replay/{recipient-id}:
     post:
-      summary: Replay messages from a DIP Channel Publication (v1 - legacy)
+      summary: Replay messages from a DIP Channel Publication (legacy)
       x-dip-intro: "Legacy replay: get previously sent messages back in a single response. Use the v2 endpoint for new development."
       description: |
         Legacy replay, unchanged from releases 2.1.0 and 2.2.1. All requested messages are returned in a single HTTP 200 response; there is no paging and no continuation token.
 
-        The unversioned path `/dip-channel/{id}/replay/{recipient-id}` currently routes to this operation, so existing integrations continue to work without change.
+        Existing integrations on this path continue to work without change.
 
         **Deprecated:** this version is kept so that participants have time to move to `/v2/dip-channel/{id}/replay/{recipient-id}`. A retirement date will be announced.
-      operationId: replayPublicationV1
+      operationId: replayPublication
       deprecated: true
       tags:
-          - DIP Channel Replay/Requeue (v1 - legacy)
+          - DIP Channel Replay/Requeue (legacy)
       parameters:
         - $ref: '#/components/parameters/MessageChannel'
         - $ref: '#/components/parameters/MessageRecipientId'
@@ -858,20 +862,20 @@ paths:
         '403':
             description: Forbidden
 
-  /v1/dip-channel/{id}/requeue/{recipient-id}:
+  /dip-channel/{id}/requeue/{recipient-id}:
     post:
-      summary: Requeue messages on DIP Channel webhook (v1 - legacy)
+      summary: Requeue messages on DIP Channel webhook (legacy)
       x-dip-intro: "Legacy requeue: resend previously sent messages to your webhook. Use the v2 endpoint for new development."
       description: |
         Legacy requeue, unchanged from releases 2.1.0 and 2.2.1. Returns HTTP 200 with no response body; no Requeue ID is returned and progress cannot be tracked through requeueStatus.
 
-        The unversioned path `/dip-channel/{id}/requeue/{recipient-id}` currently routes to this operation, so existing integrations continue to work without change.
+        Existing integrations on this path continue to work without change.
 
         **Deprecated:** this version is kept so that participants have time to move to `/v2/dip-channel/{id}/requeue/{recipient-id}`. A retirement date will be announced.
-      operationId: requeuePublicationV1
+      operationId: requeuePublication
       deprecated: true
       tags:
-          - DIP Channel Replay/Requeue (v1 - legacy)
+          - DIP Channel Replay/Requeue (legacy)
       parameters:
         - $ref: '#/components/parameters/MessageChannel'
         - $ref: '#/components/parameters/MessageRecipientId'
