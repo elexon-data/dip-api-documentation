@@ -84,6 +84,8 @@
 # Ver   Date           Ref.    Description
 #                   ADO / DCAB            
 # ------------------------------------------------------------------------------------
+# 2.3.1 10/12/2026              x-dip-version "11.0" added to info - the DIP release version, picked up
+#                               and displayed by the documentation website
 # 2.3.1 01/12/2026  GH#50       OpenAPI 3.0 conformance: description/example removed from alongside $ref
 #                               (DIPJournalRecord.DIPCorrelationID, JournalEntry.DIPCorrelationID/Status/
 #                               Recipient) by wrapping the $ref in allOf. No change to the data model.
@@ -203,6 +205,7 @@
 openapi: 3.0.0
 info:
   version: 2.3.1
+  x-dip-version: "11.0"
   title: DIP - Send Messages & Receive Publications
   description: |
     Latest release 2.3.1
