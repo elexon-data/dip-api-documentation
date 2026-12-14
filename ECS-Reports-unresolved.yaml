@@ -13,16 +13,18 @@
 # ====================================================================================
 # Ver   Date           Ref.    Description
 # ------------------------------------------------------------------------------------
+#       14/12/2026              Comment-only (v2.3.1): DIN history reconciled against the final MHHS DIN Log
 # 2.1.0 02/02/2026              Support for June/July release
 # 2.0.1 10/11/2025              Support new 2.0.1 release  
 # 1.8.3 09/09/2024              Support new IR8.3 release  
 # 1.8.2 12/08/2024              Support new IR8.2 release  
 # 1.8.1 03/05/2024              Support new IR8.1 release  
 #       10/05/2024    DIN-1037  Corrections to REP-900
-#       25/04/2024    DIN-1017  REP-002 & REP-002B updates 
+#       25/04/2024    DIN-1017  REP-002 & REP-002B updates (IR7.3: DIN-1016)
 # 1.8   22/03/2024              Support new IR8 release  
 # 1.7.1 27/02/2024              Support new release  
 #       01/03/2024    DIN-853   Changes to REP-006
+#       07/02/2024    DIN-898   Remove R022 (DI-339) and R023 (DI-370) from REP-003
 # 1.7 - 13/11/2023              Support new release
 #       05/01/2024    DIN-801   Follow renaming proposals for blocks
 #                     DIN-859   Correct the REP900 record hierarchy

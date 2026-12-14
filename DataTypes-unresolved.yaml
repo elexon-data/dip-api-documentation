@@ -9,6 +9,7 @@
 # ====================================================================================
 # Ver   Date           Ref.    Description
 # ------------------------------------------------------------------------------------
+#       14/12/2026            Comment-only (v2.3.1): DIN history reconciled against the final MHHS DIN Log
 # 2.1.0 02/02/2026            Support for June/July release
 #       18/03/2026  001/73818 Add regex to DT-995-SenderUniqueReference & DT-995N-SenderUniqueReference 
 #       17/06/2016            Update regex to DT-995-SenderUniqueReference & DT-995N-SenderUniqueReference 
@@ -24,6 +25,8 @@
 #       17/05/2024   DIN-1024 Add minLength =1 where nullable = true
 #       21/05/2024   DIN-1031 Add new data tyoes to support new SRB Type defn
 # 1.8   22/03/2024            Support new IR8 release  
+#       22/03/2024   DIN-965  SITB added to DT-013-EnvironmentTag (made on the IR7.2 / 1.7.2 patch line,
+#                             carried into 1.8)
 # 1.7.1 27/02/2024            Support new release  
 #       27/02/2024   DIN-893  Ensure only positive values on regex for DT-026-Group-Correction-Factor
 # 1.7   13/11/2023            Support new release

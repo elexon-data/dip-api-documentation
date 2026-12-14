@@ -8,6 +8,7 @@
 # ====================================================================================
 # Ver   Date           Ref.     Description
 # ------------------------------------------------------------------------------------
+#       14/12/2026              Comment-only (v2.3.1): DIN history reconciled against the final MHHS DIN Log
 # 2.2.1 18/08/2026   75210/032  Up the version number on all reps  to '009' but amke them baackwrdly compatiable
 #                               within the ENUM range 
 # 2.2.1 11/08/2026   75210/032  Add optional P0 block to all REPs 
@@ -16,17 +17,19 @@
 # 2.0.1 03/10/2025    CP1607    Support addition of IF-051, release 2.0.1
 # 1.8.3 09/09/2024              Support new IR8.3 release  
 # 1.8.2 12/08/2024              Support new IR8.2 release  
-#       12/08/2024    DIN-1068  Make the elements of the CommonBlock.S0 mandatory         
+#       12/08/2024    DIN-1068  Make the elements of the CommonBlock.S0 mandatory (also covers DIN-1055,
+#                               IF-006 S0 required properties)
 # 1.8.1 03/05/2024              Support new IR8.1 release  
 #       15/05/2024    DIN-988   Remove  IF-003-DSDeAppUpdateRM & IF-003-DSDeAppUpdateRM
 #       20/05/2024    DIN-1029  Make B032 block mandatory for [SSCandProfileClass] event in IF-025 and IF-026
-#       20/05/2024    DIN-1035  IF037 DSDeApp requires B002 block
+#       20/05/2024    DIN-1035  IF037 DSDeApp requires B002 block (IR7.3: DIN-1030)
 #       20/05/2024    DIN-1040  Missing B095 block in IF-003-MSDeAppRM & missing B096 block in IF-003-DSDeAppRM 
 #       21/05/2024    DIN-1041  Updates to IF-06x version nuumbers to align with other IFs 
 #       23/05/2024    DIN-1044  The event code fix for IF-009-MPANReconnection
 #       28/05/2024    DIN-992   IF-016-ActivePowerRejected required field B900List should be B900
+#                               (IR7.3: DIN-1014)
 # 1.8   22/03/2024              Support new IR8 release  
-#       25/03/2024    DIN-964   IF-005-MeterUpdate & IF-005-MeterHistory Update
+#       25/03/2024    DIN-964   IF-005-MeterUpdate & IF-005-MeterHistory Update (IR7.2: DIN-963)
 # 1.7.1 27/02/2024              Support new release  
 #       27/02/2024    DIN-897   IF-001 Change Of Supplier S1 block needs to mandatory not A0
 #       27/02/2024    DIN-922   IF-014 CustomBlock should be B900 not B900List
@@ -57,6 +60,8 @@
 #       19/01/2024    DIN-870   IMS-SendMTD variant for IF-035 to add B070, B071 and B019
 #       29/01/2024    DIN-886   Add B905List to IF006-MeterRemoval 
 #       29/01/2024    DIN-888   Include object type in IF-024 defintions
+#       06/12/2023    DIN-842   REP-900/REP-901 CustomBlock uses the compressed payload (P03 + schema)
+#       02/01/2024    DIN-862   REP-901 event codes [DUoSEmbeddedLDSOAggInvData] & [DUoSSupplierAggInvData]
 # 1.6   19/10/2023              Support new release
 #                     DIN-709   IF-014 updated from a list to a single item to match IF-021 interface
 #                     DIN-710   Updates to IF-016
