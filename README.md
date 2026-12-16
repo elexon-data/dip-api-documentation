@@ -1,9 +1,83 @@
-# dip-api-documentation
+# DIP API documentation
 
-Contains unresolved yaml files representing the API specification for DIP.
+OpenAPI 3.0 specifications for the Elexon **Data Integration Platform (DIP)**: the APIs that market participants
+use to send messages and reports through the DIP and to receive publications from it.
 
-To see the resolved version for the two most recent API versions, visit https://dip-api-documentation.elexon.co.uk.
+**To read the documentation, go to https://dip-api-documentation.elexon.co.uk.** It shows the two most recent
+API versions, fully resolved and rendered. This repository holds the source those pages are built from.
 
-To see the resolved version for older API versions, they can be found in the [HistoricalVersions](/HistoricalVersions) folder.
+## What the API covers
 
-The DIN numbers in the version-history comments refer to the MHHS Programme DIN Log; the entries that affected the Swagger are in [docs/din-history.md](docs/din-history.md).
+The main specification, *DIP - Send Messages & Receive Publications*, defines:
+
+- sending messages and reports, and the webhook for receiving them
+- sending status messages, and the webhook for receiving them
+- replaying and requeuing messages and status messages
+- message delivery status
+- message validation endpoints
+
+A separate specification, *DIP - Send M16 Data to ECS*, covers the ISD publication.
+
+## What's in this repository
+
+The specifications are split across several files that reference each other with relative `$ref`s.
+Each file is "unresolved", meaning it still points to the others rather than containing everything itself.
+
+| File | Contents |
+|---|---|
+| [SubmitEvents-unresolved.yaml](SubmitEvents-unresolved.yaml) | **The main API**: endpoints, request and response bodies, webhooks. This is the root that everything else hangs off. |
+| [Interfaces-EventCodes-unresolved.yaml](Interfaces-EventCodes-unresolved.yaml) | Message payloads for each interface (IF-nnn) and report (REP-nnn), and the event codes each one accepts. |
+| [RealCommonBlocks-unresolved.yaml](RealCommonBlocks-unresolved.yaml) | Common blocks shared by the interfaces: S1, A0, D0, M0, R0, P0 and the B-blocks. |
+| [ECS-Reports-unresolved.yaml](ECS-Reports-unresolved.yaml) | Report layouts for the ECS reports. |
+| [ECS-CommonBlocks-unresolved.yaml](ECS-CommonBlocks-unresolved.yaml) | Record blocks (R-blocks) used by the ECS reports. |
+| [DataCatalogue-unresolved.yaml](DataCatalogue-unresolved.yaml) | Data items (DI-nnn): the individual fields, with descriptions, formats and allowed values. |
+| [DataTypes-unresolved.yaml](DataTypes-unresolved.yaml) | Data types (DT-nnn) behind the data items: lengths, patterns and enumerations. Types ending in `N` (e.g. `DT-003N-DateTime`) are the nullable versions. |
+| [ResponseCodes-unresolved.yaml](ResponseCodes-unresolved.yaml) | Response codes (MSGnnnn, RCPnnnn) used in status messages, e.g. `RCP0000` Message Success. |
+| [Examples-unresolved.yaml](Examples-unresolved.yaml) | Example payloads for interfaces and reports. |
+| [ISDPublication/](ISDPublication) | The ISD publication API (*Send M16 Data to ECS*). |
+| [HistoricVersions/](HistoricVersions) | Resolved, single-file copies of earlier releases (1.8.3, 2.0.1, 2.1.0 and 2.2.1). These are frozen records. |
+| [docs/din-history.md](docs/din-history.md) | The MHHS Programme design changes (DINs) behind the 1.x versions of the specs. |
+
+## Versions and releases
+
+- Each release is developed on a branch named after its version, e.g. `v2.3.1`, and merged into `main` by pull request.
+- Merging creates or updates the matching tag and [GitHub release](https://github.com/elexon-data/dip-api-documentation/releases).
+  Use a tag to see the specs exactly as they were at that release.
+- The version of the main API is in `info.version` of `SubmitEvents-unresolved.yaml`. The other files carry
+  their own version numbers, which only change when that file changes.
+
+## Change history
+
+Each file starts with a comment block that records its changes, newest first:
+
+```
+# <version> <dd/mm/yyyy>  <reference>  <description>
+```
+
+- **2.0.1 onwards** (post go-live): the reference is an Elexon change reference (Azure DevOps work item or DCAB number).
+- **1.x** (MHHS Programme, up to 1.8.3 in September 2024): the reference is a Design Issue Notification, e.g. `DIN-893`.
+  Every implemented DIN that changed the specs is listed in [docs/din-history.md](docs/din-history.md), with the issue
+  as it was raised and the solution, and a sortable copy in [docs/din-history.csv](docs/din-history.csv).
+
+These history blocks are YAML comments, so they're visible in the source files here but not on the documentation site.
+
+## Working with the specs locally
+
+You need Node.js. [Redocly CLI](https://redocly.com/docs/cli/) (v1) resolves the files into a single spec and renders it:
+
+```bash
+# resolve all the $refs into one file
+npx @redocly/cli@1 bundle SubmitEvents-unresolved.yaml -o build/bundled.yaml
+
+# render it as a standalone HTML page
+npx @redocly/cli@1 build-docs build/bundled.yaml -o build/dip-api.html
+```
+
+`build/` is ignored by git.
+
+Every push runs `redocly bundle` on all the `*-unresolved.yaml` files (see [validate.yml](.github/workflows/validate.yml)),
+so a broken `$ref` or a YAML error fails the check before it can be merged.
+
+## Questions and feedback
+
+Contact the DIP Manager at DIPManager@elexon.co.uk.
