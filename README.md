@@ -6,6 +6,24 @@ use to send messages and reports through the DIP and to receive publications fro
 **To read the documentation, go to https://dip-api-documentation.elexon.co.uk.** It shows the two most recent
 API versions, fully resolved and rendered. This repository holds the source those pages are built from.
 
+## Background
+
+The DIP and these specifications were designed by the **Market-wide Half-Hourly Settlement (MHHS) Programme**, as
+part of the MHHS design alongside the Interface Catalogue (DES138) and the End-to-End Solution Architecture (E2E001).
+
+| When | What happened |
+|---|---|
+| Late 2022 | First drafts of the specifications (0.x), published on SwaggerHub under the MHHS Programme. |
+| 31 October 2022 | The MHHS Design Advisory Group (DAG) approves the Physical Design Baseline (**Milestone M5**), subject to a work-off plan. |
+| 16-17 February 2023 | DAG approves the re-baselined design and **version 1.0** of the specifications is published to match. |
+| 2023 to September 2024 | The design is maintained through MHHS Interim Releases (IR1 to IR8.3), giving versions 1.1 to **1.8.3**. Each change was raised as a Design Issue Notification (DIN); see [docs/din-history.md](docs/din-history.md). |
+| Summer 2025 | Ahead of go-live, the DIP and its design artefacts, these specifications included, pass from the MHHS Programme to **Elexon as DIP Manager**. |
+| September 2025 | Version **2.0.1**, the first release for go-live, is published by the DIP Manager. On 22 September, **Milestone M10**, central systems cut over to the MHHS arrangements. |
+| 2026 | The specifications move from SwaggerHub to this repository, with the documentation site above. |
+
+Since go-live, changes follow the DIP Manager's change process: they are agreed at DCAB and tracked by Elexon
+change references rather than DINs.
+
 ## What the API covers
 
 The main specification, *DIP - Send Messages & Receive Publications*, defines:
