@@ -11,6 +11,7 @@ The DIN numbers in the version-history comments of the `*-unresolved.yaml` files
 - **Not included:** contact names and organisations.
 - **Coverage:** the DIN Log covers spec versions up to 1.8.3 (September 2024). From 2.0.1 onwards the version
   history cites Avanade ADO / DCAB references instead.
+- **Release** is the MHHS design release the DIN was delivered in: IR = Interim Release (e.g. IR7.1).
 - **Cited in specs** shows where each DIN appears in the current specs: `<spec> <version>` for a version-history
   line, `<spec> (inline)` for a comment next to the change. Blank means the change is not cited; for DINs before
   1.7 that is expected, as the 1.0-1.6 history was summarised rather than itemised.
@@ -25,287 +26,287 @@ The DIN numbers in the version-history comments of the `*-unresolved.yaml` files
 
 | DIN | Raised | Title | Release | Cited in specs |
 |---|---|---|---|---|
-| [DIN-213](#din-213) | 01/02/2023 | *(no title in the log)* | Interim Release 1 |  |
-| [DIN-225](#din-225) | 01/02/2023 | *(no title in the log)* | Interim Release 1 |  |
-| [DIN-250](#din-250) | 06/04/2023 | Participant ID 10 digit number | Interim Release 2 | DataTypes (inline) |
-| [DIN-261](#din-261) | 20/04/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-262](#din-262) | 20/04/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-263](#din-263) | 21/04/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-267](#din-267) | 02/05/2023 | RegX Validation Issue | Interim Release 2 |  |
-| [DIN-269](#din-269) | 03/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-271](#din-271) | 10/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-273](#din-273) | 10/05/2023 | New MSN Data Type | Interim Release 2 |  |
-| [DIN-274](#din-274) | 10/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-275](#din-275) | 10/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-276](#din-276) | 10/05/2023 | Data Classifications | Interim Release 2 |  |
-| [DIN-277](#din-277) | 10/05/2023 | Data Owners in Data Catalouge | Interim Release 2 |  |
-| [DIN-283](#din-283) | 16/05/2023 | ID Capitalisation | Interim Release 2 |  |
-| [DIN-308](#din-308) | 23/05/2023 | S0 Block required property | Interim Release 2 |  |
-| [DIN-309](#din-309) | 23/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-311](#din-311) | 23/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-313](#din-313) | 23/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-314](#din-314) | 23/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-315](#din-315) | 23/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-319](#din-319) | 24/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-322](#din-322) | 24/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-323](#din-323) | 24/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-337](#din-337) | 26/05/2023 | Swagger alignment to DES-138 | Interim Release 2 |  |
-| [DIN-344](#din-344) | 26/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-345](#din-345) | 26/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-347](#din-347) | 26/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-348](#din-348) | 26/05/2023 | IF002 correction | Interim Release 2 |  |
-| [DIN-350](#din-350) | 30/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-351](#din-351) | 30/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-353](#din-353) | 30/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-356](#din-356) | 30/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 | DataCatalogue (inline) |
-| [DIN-357](#din-357) | 30/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 | RealCommonBlocks (inline) |
-| [DIN-358](#din-358) | 30/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-364](#din-364) | 30/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-365](#din-365) | 30/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 | DataCatalogue (inline) |
-| [DIN-366](#din-366) | 30/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-367](#din-367) | 30/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 | DataCatalogue (inline) |
-| [DIN-368](#din-368) | 30/05/2023 | Swagger Alignment to DES-138 | Interim Release 2 |  |
-| [DIN-374](#din-374) | 02/06/2023 | Message Replay & Requeue functionality | Interim Release 2 |  |
-| [DIN-375](#din-375) | 02/06/2023 | Interface webhook configuration | Interim Release 2 |  |
-| [DIN-410](#din-410) | 14/06/2023 | DI-487 definition incorrect for REP-002 on Swagger | Interim Release 2 | DataCatalogue (inline) |
-| [DIN-447](#din-447) | 21/06/2023 | Conditional Mandatory not applied in Swagger correctly | Interim Release 3 | Interfaces-EventCodes (inline) |
-| [DIN-448](#din-448) | 21/06/2023 | Mandatory fields not applied correctly in S1 block | Interim Release 3 | RealCommonBlocks (inline) |
-| [DIN-456](#din-456) | 23/06/2023 | Swagger Correction - DI-844 | Interim Release 3 |  |
-| [DIN-460](#din-460) | 26/06/2023 | PIF-019 structure & Principle -&gt; Principal | Interim Release 3 |  |
-| [DIN-461](#din-461) | 26/06/2023 | Misalignment between DES-138 and Swagger for DIP Connection Provider ID | Interim Release 3 |  |
-| [DIN-463](#din-463) | 27/06/2023 | No ability de-register from receiving Status messages in Swagger | Interim Release 3 | SubmitEvents 1.3 |
-| [DIN-464](#din-464) | 27/06/2023 | Clarity required on values expected for /dip-channel/{id} for submitEvents on Swagger | Interim Release 3 | SubmitEvents 1.3; SubmitEvents (inline) |
-| [DIN-471](#din-471) | 30/06/2023 | Update to REP-003 in ERI011B - ECS Reports External | Interim Release 3 | ECS-CommonBlocks (inline) |
-| [DIN-476](#din-476) | 03/07/2023 | Inconsistency between enum fields and nullable definition | Interim Release 3 | DataCatalogue (inline) |
-| [DIN-478](#din-478) | 03/07/2023 | IF-021 max number of days of consumption data | Interim Release 4 |  |
-| [DIN-481](#din-481) | 06/07/2023 | REP-003 inconsistency between DES-138 | Interim Release 5 |  |
-| [DIN-485](#din-485) | 10/07/2023 | Unable to identify Recipient on DELETE and some POST methods | Interim Release 4 | SubmitEvents 1.4 |
-| [DIN-487](#din-487) | 11/07/2023 | Clarity on schema vs data validation failures, with updated examples. | Interim Release 4 |  |
-| [DIN-488](#din-488) | 11/07/2023 | Correct Reporting Cat vs Swagger | Interim Release 4 |  |
-| [DIN-490](#din-490) | 11/07/2023 | Level 1 validation clarity for POST /statusmessage be the same as for POST /dip-channel/{id} | Interim Release 5 |  |
-| [DIN-503](#din-503) | 13/07/2023 | S1.senderUniqueReference interface component is too small to identify the message interface | Interim Release 4 | DataTypes 1.4 |
-| [DIN-505](#din-505) | 13/07/2023 | DUoS Tariff ID to hold values from 1-3 in length | Interim Release 4 |  |
-| [DIN-510](#din-510) | 18/07/2023 | Properties on block B047 | Interim Release 4 | RealCommonBlocks 1.4 |
-| [DIN-512](#din-512) | 18/07/2023 | Amendments to Swagger and ECS data catalogue REP-002 | Interim Release 4 | DataCatalogue 1.4 |
-| [DIN-513](#din-513) | 18/07/2023 | Custom block correction REP-002 | Interim Release 4 | RealCommonBlocks 1.4 |
-| [DIN-514](#din-514) | 18/07/2023 | Amendments to Swagger and ECS data catalogue REP-002a | Interim Release 4 | DataCatalogue 1.4 |
-| [DIN-515](#din-515) | 18/07/2023 | Custom block correction REP-002a | Interim Release 4 | RealCommonBlocks 1.4 |
-| [DIN-516](#din-516) | 18/07/2023 | Update DI-300 with Minimum value REP-003 | Interim Release 4 | DataCatalogue 1.4 |
-| [DIN-519](#din-519) | 18/07/2023 | Max value change in swagger for DI-496 | Interim Release 4 | DataCatalogue 1.4 |
-| [DIN-530](#din-530) | 18/07/2023 | Wrong data item referenced in swagger | Interim Release 4 |  |
-| [DIN-532](#din-532) | 18/07/2023 | Wrong data item referenced in swagger | Interim Release 4 | DataCatalogue 1.4; RealCommonBlocks 1.4 |
-| [DIN-544](#din-544) | 19/07/2023 | Level 4 Validation - Multiple response codes | Interim Release 5 |  |
-| [DIN-546](#din-546) | 20/07/2023 | Incorrect data item referenced in swagger- REP004 | Interim Release 4 |  |
-| [DIN-547](#din-547) | 20/07/2023 | Missing data item in swagger | Interim Release 4 | DataCatalogue 1.4; RealCommonBlocks 1.4 |
-| [DIN-552](#din-552) | 20/07/2023 | UTF-8 Encoding for JSON | Interim Release 4 |  |
-| [DIN-559](#din-559) | 24/07/2023 | Clarification of Appointment Scenario Code (Linked MPANs) | Interim Release 4 |  |
-| [DIN-564](#din-564) | 17/07/2023 | Mandatory Nullable on Swagger | Interim Release 5 |  |
-| [DIN-567](#din-567) | 25/07/2023 | Mismatch between Swagger YAML definition in DES-138 and Swagger 1.4 - Swagger Incorrect | Interim Release 4 | RealCommonBlocks 1.4 |
-| [DIN-571](#din-571) | 27/07/2023 | Inconsistency for DI-980 Response Message(s) | Interim Release 4 | RealCommonBlocks 1.4 |
-| [DIN-577](#din-577) | 27/07/2023 | DT-983 and DT-000 are missing IF-040 / PUB-040 | Interim Release 4 | DataTypes 1.4 |
-| [DIN-587](#din-587) | 01/08/2023 | Mis-alignment between R0 mandatory in Swagger vs DES-138 | Interim Release 5 | Interfaces-EventCodes 1.5 |
-| [DIN-602](#din-602) | 08/08/2023 | Add Interface, Event Code enumeration to Swagger for interface blocks | Interim Release 5 | Interfaces-EventCodes 1.5; Interfaces-EventCodes (inline); SubmitEvents 1.5 |
-| [DIN-603](#din-603) | 09/08/2023 | Clarity on A0 block being removed | Interim Release 5 |  |
-| [DIN-604](#din-604) | 09/08/2023 | Clarity on B066 mandatory on IF-035 | Interim Release 5 |  |
-| [DIN-625](#din-625) | 18/08/2023 | B092 should also be an array to allow MPRS to populate multiple rejections | Interim Release 5 | Interfaces-EventCodes 1.5 |
-| [DIN-635](#din-635) | 04/09/2023 | Status Code needs tidying in StandardResponseBodyType | Interim Release 5 |  |
-| [DIN-637](#din-637) | 04/09/2023 | Data Catalogue items incorrectly use maximum and minimum | Interim Release 5 | DataCatalogue 1.5; DataTypes 1.5 |
-| [DIN-639](#din-639) | 04/09/2023 | DI-138-Customer-Direct-Contract-Data-Service-DIP-ID & DI-140-Customer-Direct-Contract-Metering-Service-DIP-ID to be nullable | Interim Release 5 | DataCatalogue 1.5 |
-| [DIN-640](#din-640) | 05/09/2023 | Custom Block: B022, Field: Metering Point Postcode. Interface Catalogue specifies CMO as ‘M’ for IF-018, all other interfaces specify CMO as ‘O’. | Interim Release 5 | RealCommonBlocks 1.5 |
-| [DIN-641](#din-641) | 05/09/2023 | Custom Block: B022, Field: Metering Point Postcode. Interface Catalogue specifies no min length, but min length of 6 specified in Swagger. | Interim Release 5 | DataTypes 1.5; RealCommonBlocks 1.5 |
-| [DIN-643](#din-643) | 05/09/2023 | B029 Fields marked as mandatory | Interim Release 5 |  |
-| [DIN-644](#din-644) | 05/09/2023 | DI-122 Profile Class has a minLength of 2 in Swagger. | Interim Release 5 | DataCatalogue 1.5 |
-| [DIN-646](#din-646) | 05/09/2023 | DT-002N-MPAN requires a minLength of 13 | Interim Release 5 | DataTypes 1.5 |
-| [DIN-647](#din-647) | 06/09/2023 | Replace reportId with interfaceId in the ECS reports | Interim Release 5 | Interfaces-EventCodes 1.5 |
-| [DIN-648](#din-648) | 06/09/2023 | DI-496 data item | Interim Release 5 |  |
-| [DIN-650](#din-650) | 06/09/2023 | Introduction of Compressed Payloads into DIP Messages | Interim Release 5 | ECS-Reports 1.5; Interfaces-EventCodes 1.5; SubmitEvents 1.5 |
-| [DIN-652](#din-652) | 07/09/2023 | DI-091-Number-Of-Displayed-Register-Digits update in DES138 to reflect the range 0-9 | Interim Release 5 | DataCatalogue (inline) |
-| [DIN-653](#din-653) | 07/09/2023 | MO block removed from IF-047 | Interim Release 5 | Interfaces-EventCodes 1.5 |
-| [DIN-654](#din-654) | 07/09/2023 | DI-130 RMP and DI-131 MP status maxlength | Interim Release 5 | DataCatalogue 1.5 |
-| [DIN-655](#din-655) | 08/09/2023 | Add a set no additional properties to false | Interim Release 5 | ECS-Reports 1.5; Interfaces-EventCodes 1.5; RealCommonBlocks 1.5 |
-| [DIN-656](#din-656) | 11/09/2023 | All S1 properties to be mandatory | Interim Release 5 | RealCommonBlocks 1.5 |
-| [DIN-659](#din-659) | 12/09/2023 | Update REP007 | Interim Release 5 | ECS-Reports 1.5 |
-| [DIN-662](#din-662) | 14/09/2023 | Update Sort Code and Account Number validation | Interim Release 5 | DataTypes 1.5 |
-| [DIN-663](#din-663) | 14/09/2023 | There are missing regular expressions that would improve the swagger schema validation | Interim Release 5 | DataTypes 1.5 |
-| [DIN-666](#din-666) | 15/09/2023 | Data Type / Data Type Reference inconsistencies in DES-138. | Interim Release 5 | DataCatalogue 1.5 |
-| [DIN-667](#din-667) | 16/09/2023 | Mandatory / Optional blocks inconsistencies between DES-138 & Swagger | Interim Release 5 | RealCommonBlocks 1.5 |
-| [DIN-668](#din-668) | 17/09/2023 | Nullable / Optional Data Type / property inconsistencies between DES-138 & Swagger | Interim Release 5 |  |
-| [DIN-669](#din-669) | 18/09/2023 | Min / Max Values inconsistencies between DES-138 & Swagger | Interim Release 5 |  |
-| [DIN-670](#din-670) | 15/09/2023 | Unclear whether webhook URL's accept ports | Interim Release 5 |  |
-| [DIN-672](#din-672) | 19/09/2023 | B033 has 9 required fields, but only available. Naming is also inconsistent for some of the required fields that do not exist. | Interim Release 5 |  |
-| [DIN-673](#din-673) | 21/09/2023 | Floating Point number regexes | Interim Release 5 | DataTypes 1.5 |
-| [DIN-677](#din-677) | 26/09/2023 | Additional information added to IF-020 for Linked MPANs | Interim Release 5 |  |
-| [DIN-680](#din-680) | 27/09/2023 | Update to DI-322/DI-323 MHHS data type | Interim Release 6 | DataCatalogue 1.6; DataTypes 1.6; DataTypes (inline) |
-| [DIN-684](#din-684) | 03/10/2023 | Addition of REP-003A | Interim Release 6 | DataTypes 1.6; DataTypes (inline); ECS-CommonBlocks (inline); ECS-Reports 1.6; Interfaces-EventCodes 1.6; Interfaces-EventCodes (inline); RealCommonBlocks 1.6; SubmitEvents 1.6 |
-| [DIN-689](#din-689) | 05/10/2023 | Minor updates to DES138/Swagger for Sims& Ems audit | Interim Release 5.1 | DataCatalogue (inline); RealCommonBlocks (inline) |
-| [DIN-694](#din-694) | 06/10/2023 | Update IF-007-EnergisationStatusChange event code | Interim Release 5.1 | Interfaces-EventCodes 1.5.1; Interfaces-EventCodes (inline) |
-| [DIN-696](#din-696) | 06/10/2023 | IF-018 mandatory blocks for Energy Direction & NUM Indicatory | Interim Release 5.1 | Interfaces-EventCodes 1.5.1; Interfaces-EventCodes (inline) |
-| [DIN-697](#din-697) | 06/10/2023 | Add required fields to IF-023 | Interim Release 5.1 | Interfaces-EventCodes 1.5.1; Interfaces-EventCodes (inline) |
-| [DIN-698](#din-698) | 06/10/2023 | Add required field to IF-040 | Interim Release 5.1 | Interfaces-EventCodes (inline) |
-| [DIN-699](#din-699) | 06/10/2023 | IF-036 DSAppActive optional B068 block | Interim Release 5.1 | Interfaces-EventCodes (inline) |
-| [DIN-700](#din-700) | 09/10/2023 | Recipient ID specified twice in replay/requeue API | Interim Release 5.1 | SubmitEvents 1.5.1 |
-| [DIN-708](#din-708) | 09/10/2023 | IF-004 B093 block is mandatory | Interim Release 5.1 |  |
-| [DIN-709](#din-709) | 09/10/2023 | IF-021 and IF-014 custom block differences | Interim Release 6 | Interfaces-EventCodes 1.6; Interfaces-EventCodes (inline) |
-| [DIN-710](#din-710) | 09/10/2023 | IF-016 requires update to include IF-013 variant | Interim Release 6 | Interfaces-EventCodes 1.6; Interfaces-EventCodes (inline); SubmitEvents 1.6 |
-| [DIN-713](#din-713) | 10/10/2023 | Rel 1.2.1 S1 updates in swagger | Interim Release 2.1 |  |
-| [DIN-714](#din-714) | 10/10/2023 | Rel 1.2.1. B033 updates in swagger | Interim Release 2.1 |  |
-| [DIN-715](#din-715) | 10/10/2023 | Rel 1.2.1. D091 update | Interim Release 2.1 |  |
-| [DIN-719](#din-719) | 11/10/2023 | Update to DI-103 Configurable Register Id to min length of 1, max length of 2 | Interim Release 5.1 | DataCatalogue 1.5.1; DataCatalogue (inline) |
-| [DIN-720](#din-720) | 11/10/2023 | Update to DI-122 Profile Class to min length of 1, max length of 2 | Interim Release 5.1 | DataCatalogue 1.5.1; DataCatalogue (inline) |
-| [DIN-722](#din-722) | 12/10/2023 | Remove Recipient Roles from A0.always object. | Interim Release 5.1 | RealCommonBlocks 1.5.1; RealCommonBlocks (inline) |
-| [DIN-723](#din-723) | 12/10/2023 | OffPeakDeclarationProportion spelt on B097 spelt incorrect | Interim Release 5.1 |  |
-| [DIN-724](#din-724) | 12/10/2023 | DT-000 Interface ID to include REP-002A & IF-004 | Interim Release 5.1 | DataTypes 1.5.1 |
-| [DIN-729](#din-729) | 17/10/2023 | DI-838 to include null on the enum values | Interim Release 6 | DataCatalogue 1.6; DataCatalogue (inline) |
-| [DIN-731](#din-731) | 18/10/2023 | Swagger does not resolve ECS reports | Interim Release 6 | Interfaces-EventCodes 1.6; Interfaces-EventCodes (inline) |
-| [DIN-745](#din-745) | 27/10/2023 | DI-120 Additional Information should be mandatory nullable | Interim Release 7 | DataCatalogue (inline) |
-| [DIN-748](#din-748) | 27/10/2023 | Schema Bug - DI-487-Total-Number-Energised-MPANs.maxLength | Interim Release 6 | DataCatalogue 1.6; DataCatalogue (inline) |
-| [DIN-749](#din-749) | 27/10/2023 | SchemaBug - DipMessage.payload is not a required property | Interim Release 6 | SubmitEvents 1.6; SubmitEvents (inline) |
-| [DIN-766](#din-766) | 07/11/2023 | Clarity required on values expected for /dip-channel/{id} for submitEvents on Swagger | Interim Release 2.2 |  |
-| [DIN-767](#din-767) | 13/11/2023 | Swagger incorrect for IF-043 | Interim Release 7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
-| [DIN-768](#din-768) | 13/11/2023 | Event Code inconsistency between Swagger and ECS Reports for REP-901 | Interim Release 7 | Interfaces-EventCodes 1.7 |
-| [DIN-769](#din-769) | 13/11/2023 | Updates to MHHSP-ERI011B (IR5) not reflected in the swagger | Interim Release 7 | DataCatalogue 1.7 |
-| [DIN-770](#din-770) | 13/11/2023 | Swagger for IF-026 for variant IF-026-SSCandProfileClass contains incorrect enumeration for IF-025 | Interim Release 7 | Interfaces-EventCodes 1.7 |
-| [DIN-771](#din-771) | 13/11/2023 | R900-03. listOfMPANSOnsite should be listOfMPANSOnSite | Interim Release 7 | ECS-CommonBlocks (inline) |
-| [DIN-772](#din-772) | 13/11/2023 | Swagger incorrect for IF-043 | Interim Release 5.2 |  |
-| [DIN-773](#din-773) | 13/11/2023 | Swagger for IF-026 for variant IF-026-SSCandProfileClass contains incorrect enumeration for IF-025 | Interim Release 5.2 |  |
-| [DIN-777](#din-777) | 16/11/2023 | IF-001-ChangeOfSupplier required fields on CommonBlocks are incorrect | Interim Release 5.2 |  |
-| [DIN-778](#din-778) | 17/11/2023 | Fix enumeration on the PUB domain for the following PUBs; PUB-004, PUB-019, PUB-020, PUB-040 and PUB-050 in DT-983. Same IF's added for DT-000. | Interim Release 2.3 |  |
-| [DIN-781](#din-781) | 21/11/2023 | Schema Bug - DI-487-Total-Number-Energised-MPANs.maxLength | Interim Release 2.3 |  |
-| [DIN-782](#din-782) | 21/11/2023 | SchemaBug - DipMessage.payload is not a required property | Interim Release 2.3 |  |
-| [DIN-783](#din-783) | 21/11/2023 | Schema Bug - DI-487-Total-Number-Energised-MPANs.maxLength | Interim Release 5.2 |  |
-| [DIN-784](#din-784) | 21/11/2023 | SchemaBug - DipMessage.payload is not a required property | Interim Release 5.2 |  |
-| [DIN-785](#din-785) | 21/11/2023 | IF-001-ChangeOfSupplier required fields on CommonBlocks are incorrect | Interim Release 7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
-| [DIN-788](#din-788) | 22/11/2023 | Reconnection of MPAN (provided that CSS DeRegistration has not completed) | Interim Release 7 | DataCatalogue (inline); Interfaces-EventCodes (inline); RealCommonBlocks 1.7; RealCommonBlocks (inline) |
-| [DIN-789](#din-789) | 22/11/2023 | Floating Point number regexes | Interim Release 2.3 |  |
-| [DIN-790](#din-790) | 22/11/2023 | Number regex - DI-123 | Interim Release 2.3 |  |
-| [DIN-791](#din-791) | 22/11/2023 | Number regex - DI-123 | Interim Release 5.2 |  |
-| [DIN-792](#din-792) | 22/11/2023 | Number regex - DI-123 | Interim Release 7 | DataCatalogue 1.7; DataCatalogue (inline) |
-| [DIN-797](#din-797) | 24/11/2023 | Capitalisation in Swagger | Interim Release 2.3 | SubmitEvents 1.7 |
-| [DIN-798](#din-798) | 24/11/2023 | Capitalisation in Swagger | Interim Release 5.2 | SubmitEvents 1.7 |
-| [DIN-799](#din-799) | 24/11/2023 | Capitalisation in Swagger | Interim Release 7 | SubmitEvents 2.3.1; SubmitEvents 1.7 |
-| [DIN-801](#din-801) | 27/11/2023 | ECS Reports Inconsistency with Swagger | Interim Release 7 | ECS-Reports 1.7; ECS-Reports (inline) |
-| [DIN-803](#din-803) | 27/11/2023 | Naming standards are inconsistently applied in ECS reports catalogue for nested structures and lists. | Interim Release 7 | ECS-CommonBlocks 1.7 |
-| [DIN-805](#din-805) | 29/11/2023 | Examples in swagger incorrectly resolved if have a leading 0 | Interim Release 7 | DataCatalogue 1.7 |
-| [DIN-808](#din-808) | 29/11/2023 | IF-007 EnergisationStatusChange/Failure CustomBlocks missing required attribute | Interim Release 5.2 |  |
-| [DIN-809](#din-809) | 29/11/2023 | IF-008 EnergisationStatusChange, common block for R0 and CustomBlocks for B025 block missing required attribute | Interim Release 5.2 |  |
-| [DIN-810](#din-810) | 29/11/2023 | IF-004 common block M0 required attribute is missing | Interim Release 5.2 |  |
-| [DIN-813](#din-813) | 29/11/2023 | IF-015 incorrect required Custom Block | Interim Release 5.2 |  |
-| [DIN-814](#din-814) | 29/11/2023 | IF-045 incorrect name on Custom block | Interim Release 5.2 |  |
-| [DIN-815](#din-815) | 29/11/2023 | DI-838-Supplier-Proposed-Consent-Granularity requires a null enum | Interim Release 5.2 |  |
-| [DIN-816](#din-816) | 29/11/2023 | IF-001 Custom Block missing addtional properties false attribute | Interim Release 5.2 |  |
-| [DIN-818](#din-818) | 29/11/2023 | IF-014 Payload does not implement B900 block correctly to align with IF-021. | Interim Release 5.2 |  |
-| [DIN-819](#din-819) | 29/11/2023 | Typo in event code for REP-004 | Interim Release 7 | Interfaces-EventCodes 1.7 |
-| [DIN-820](#din-820) | 29/11/2023 | IF-041 contains B06465list that uses anyOf when this should be oneOf B064 or B065 to align with DES-138. | Interim Release 5.2 |  |
-| [DIN-821](#din-821) | 29/11/2023 | IF-041 contains B064/65 list that uses anyOf when this should be oneOf B064 or B065 to align with DES-138. | Interim Release 7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
-| [DIN-822](#din-822) | 29/11/2023 | IF-007 EnergisationStatusChange/Failure CustomBlocks missing required attribute | Interim Release 7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
-| [DIN-823](#din-823) | 29/11/2023 | IF-008 EnergisationStatusChange, common block for R0 and CustomBlocks for B025 block missing required attribute | Interim Release 7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
-| [DIN-824](#din-824) | 29/11/2023 | IF-004 common block M0 required attribute is missing | Interim Release 7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
-| [DIN-825](#din-825) | 29/11/2023 | IF-024 missing required attributes in blocks | Interim Release 7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
-| [DIN-827](#din-827) | 29/11/2023 | IF-015 incorrect required Custom Block | Interim Release 7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
-| [DIN-828](#din-828) | 29/11/2023 | IF-045 incorrect name on Custom block | Interim Release 7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
-| [DIN-829](#din-829) | 29/11/2023 | DI-838 and DI-017 - require an N - No Consent enum | Interim Release 7 | DataCatalogue 1.7; DataCatalogue (inline) |
-| [DIN-830](#din-830) | 29/11/2023 | IF-001 Custom Block missing addtional properties false attribute | Interim Release 7 | Interfaces-EventCodes 1.7 |
-| [DIN-831](#din-831) | 30/11/2023 | DI-120 Additional Information should be mandatory nullable | Interim Release 5.2 |  |
-| [DIN-832](#din-832) | 01/12/2023 | [MeterUpdate]) to be added to data item B039 heading for IF-006 | Interim Release 7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
-| [DIN-836](#din-836) | 04/12/2023 | New swagger file ErrorCodes to describe MHHS error messages | Interim Release 7 | ResponseCodes 1.7 |
-| [DIN-840](#din-840) | 01/12/2023 | [MeterUpdate]) to be added to data item B039 heading for IF-006 | Interim Release 5.2 |  |
-| [DIN-842](#din-842) | 06/12/2023 | REP901, Common Block and Compression | Interim Release 7 | Interfaces-EventCodes 1.7 |
-| [DIN-843](#din-843) | 07/12/2023 | Add RCP0000 to DES138 and Swagger as a valid a response code | Interim Release 7 | ResponseCodes 1.7 |
-| [DIN-844](#din-844) | 07/12/2023 | Standardisation of Interfaces within the Smart Data Services | Interim Release 7 | DataTypes 1.7; DataTypes (inline); Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline); RealCommonBlocks 1.7; RealCommonBlocks (inline); SubmitEvents 1.7; SubmitEvents (inline) |
-| [DIN-845](#din-845) | 12/12/2023 | REP900 “List of MPANs” field should be mandatory | Interim Release 7 | DataCatalogue 1.8.1; DataCatalogue 1.7; DataCatalogue (inline); ECS-CommonBlocks 1.7; ECS-CommonBlocks (inline) |
-| [DIN-846](#din-846) | 13/12/2023 | B050 consumptionComponentClassID property inconsistency between ECS reports catalogue and Swagger | Interim Release 7 | DataCatalogue 1.7; DataCatalogue (inline) |
-| [DIN-849](#din-849) | 14/12/2023 | Change B099 to be a single block rather than a list in IF-035 | Interim Release 7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
-| [DIN-853](#din-853) | 14/12/2023 | Addition of new RetroSpective Date Validation Rules following DRG Review & Sign Off | Interim Release 7 | ECS-CommonBlocks 1.7.1; ECS-Reports 1.7.1 |
-| [DIN-854](#din-854) | 15/12/2023 | DI-085 GUID definition | Interim Release 7 | DataCatalogue 1.7 |
-| [DIN-857](#din-857) | 18/12/2023 | Ensure all enumerated types have obfuscated values (where needed) (IR 5.3 Release) | Interim Release 5.3 |  |
-| [DIN-858](#din-858) | 18/12/2023 | Ensure all enumerated types have obfuscated values (where needed) (IR 7 Release) | Interim Release 7 | DataCatalogue 1.7; DataCatalogue (inline) |
-| [DIN-859](#din-859) | 20/12/2023 | REP900 invoice | Interim Release 7 | ECS-CommonBlocks 1.7; ECS-CommonBlocks (inline); ECS-Reports 1.7; ECS-Reports (inline) |
-| [DIN-860](#din-860) | 21/12/2023 | Clarification on Webhook callback responses | Interim Release 5.3 |  |
-| [DIN-861](#din-861) | 21/12/2023 | Clarification on Webhook callback responses | Interim Release 7 | SubmitEvents 2.3.1; SubmitEvents 1.7 |
-| [DIN-862](#din-862) | 02/01/2024 | REP901 missing event code | Interim Release 7 | Interfaces-EventCodes 1.7 |
-| [DIN-864](#din-864) | 08/01/2024 | CR024 - Update of two data items | Interim Release 7 | DataCatalogue 1.7; DataCatalogue (inline); RealCommonBlocks 1.7; RealCommonBlocks (inline) |
-| [DIN-866](#din-866) | 16/01/2024 | DI-059 Contains “MAIN” in DI-059-Meter-Type enum, should be MAIN\_ to align with ISD | Interim Release 7 | DataCatalogue 1.7; DataCatalogue (inline) |
-| [DIN-870](#din-870) | 17/01/2024 | IMS-SendMTD variant for IF-035 does not contain properties B070, B071 and B019 to align with DES-138 | Interim Release 7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
-| [DIN-871](#din-871) | 17/01/2024 | Changes to E2E SA doc & Swagger for replay message version support | Interim Release 7 | SubmitEvents 1.7 |
-| [DIN-874](#din-874) | 23/01/2024 | Consent Granularity not nullable and N - no consent | Interim Release 5.4 | DataCatalogue (inline) |
-| [DIN-875](#din-875) | 23/01/2024 | Swagger objects and descriptions are missing | Interim Release 8 | ECS-CommonBlocks 1.8; ECS-CommonBlocks (inline); RealCommonBlocks 1.8 |
-| [DIN-878](#din-878) | 17/01/2024 | IMS-SendMTD variant for IF-035 does not contain properties B070, B071 and B019 to align with DES-138 | Interim Release 5.4 |  |
-| [DIN-879](#din-879) | 14/12/2023 | Change B099 to be a single block rather than a list in IF-035 | Interim Release 5.4 |  |
-| [DIN-880](#din-880) | 24/01/2024 | DI-059 Contains “MAIN” in DI-059-Meter-Type enum, should be MAIN\_ to align with ISD | Interim Release 5.4 |  |
-| [DIN-881](#din-881) | 24/01/2024 | IF-024 missing required attributes in blocks | Interim Release 5.4 |  |
-| [DIN-882](#din-882) | 24/01/2024 | New swagger file ErrorCodes to describe MHHS error messages and updates to error messages in DES138 | Interim Release 5.4 |  |
-| [DIN-886](#din-886) | 26/01/2024 | Addition of 905 existing meter listing block to all events in IF-006 | Interim Release 7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
-| [DIN-887](#din-887) | 26/01/2024 | Addition of 905 existing meter listing block to all events in IF-006 | Interim Release 5.4 |  |
-| [DIN-888](#din-888) | 29/01/2024 | Property "type: object" missing from IF-024 variants in Swagger | Interim Release 7 | Interfaces-EventCodes 1.7 |
-| [DIN-889](#din-889) | 29/01/2024 | Property "type: object" missing from IF-024 variants in Swagger | Interim Release 5.4 |  |
-| [DIN-892](#din-892) | 31/01/2024 | Message Versioning Support: Create DIPMessage variant for egress | Interim Release 8 | SubmitEvents 1.8; SubmitEvents (inline) |
-| [DIN-893](#din-893) | 31/01/2024 | Regex for GSP Correction factor | Interim Release 7.1 | DataTypes 1.7.1; DataTypes (inline) |
-| [DIN-894](#din-894) | 31/01/2024 | DI-123-SSC is nullable in IR7, needs to be the same in IR5.x | Interim Release 5.4 |  |
-| [DIN-897](#din-897) | 06/02/2024 | IF-001 Change Of Supplier s0 block needs to mandatory | Interim Release 7.1 | Interfaces-EventCodes 1.7.1; Interfaces-EventCodes (inline) |
-| [DIN-898](#din-898) | 07/02/2024 | REP-003 fields - Clarification Request | Interim Release 7.1 | ECS-Reports 1.7.1 |
-| [DIN-904](#din-904) | 12/02/2024 | Missing parameters in webhook callback | Interim Release 5.5 |  |
-| [DIN-905](#din-905) | 14/02/2024 | B033 block meterManufacturer IR7 | Interim Release 7.1 | RealCommonBlocks 1.7.1; RealCommonBlocks (inline) |
-| [DIN-906](#din-906) | 14/02/2024 | Add MPO Encrypted header parameter to callback | Interim Release 5.5 |  |
-| [DIN-907](#din-907) | 14/02/2024 | Response codes on delete operations | Interim Release 5.5 |  |
-| [DIN-912](#din-912) | 15/06/2024 | Incorrect 1.7 reference in 1.5.4 swagger | Interim Release 5.4 |  |
-| [DIN-915](#din-915) | 19/02/2024 | Missing swagger updates to align with DIN-801 - ECS reports REP006 | Interim Release 7.1 | DataCatalogue 1.7.1 |
-| [DIN-919](#din-919) | 22/02/2024 | Reverse Migration - IF003 missing supplier fields | Interim Release 7.1 | Interfaces-EventCodes 1.7.1; Interfaces-EventCodes (inline) |
-| [DIN-922](#din-922) | 22/02/2024 | IF-014 CustomBlock Required list needs updating | Interim Release 7.1 | Interfaces-EventCodes 1.7.1; Interfaces-EventCodes (inline) |
-| [DIN-924](#din-924) | 12/02/2024 | Missing parameters in webhook callback | Interim Release 7.1 | SubmitEvents 1.7.1 |
-| [DIN-925](#din-925) | 14/02/2024 | Add MPO Encrypted header parameter to callback | Interim Release 7.1 | SubmitEvents 1.7.1 |
-| [DIN-926](#din-926) | 14/02/2024 | Response codes on delete operations | Interim Release 7.1 | SubmitEvents 1.7.1 |
-| [DIN-927](#din-927) | 23/02/2024 | IF-037 mandatory block for [DS\|MS]DeAppUpdate event codes | Interim Release 5.5 |  |
-| [DIN-928](#din-928) | 23/02/2024 | IF-037 mandatory block for [DS\|MS]DeAppUpdate event codes | Interim Release 7.1 | Interfaces-EventCodes 1.7.1 |
-| [DIN-930](#din-930) | 26/02/2024 | Clarification of response codes that need an associated response body in Swagger | Interim Release 5.5 |  |
-| [DIN-931](#din-931) | 26/02/2024 | Clarification of response codes that need an associated response body in Swagger | Interim Release 7.1 | SubmitEvents 1.7.1 |
-| [DIN-941](#din-941) | 11/10/2023 | Update to DI-122 Profile Class to min length of 1, max length of 2 | Interim Release 7.1 | DataCatalogue 1.7.1; DataCatalogue (inline) |
-| [DIN-942](#din-942) | 05/03/2024 | Errors in REP-901 in Swagger | Interim Release 7.2 | ECS-CommonBlocks 1.8; SubmitEvents 1.8 |
-| [DIN-947](#din-947) | 13/03/2024 | Changes to Swagger to support Implementation of JSON Error Checking End Points. | Interim Release 7.2 | SubmitEvents 1.8 |
-| [DIN-957](#din-957) | 21/03/2024 | Update swagger in IF-005 | Interim Release 5.5 |  |
-| [DIN-959](#din-959) | 21/03/2024 | Errors in REP-901 in Swagger | Interim Release 8 | ECS-CommonBlocks 1.8; ECS-CommonBlocks (inline); SubmitEvents 1.8 |
-| [DIN-960](#din-960) | 21/03/2024 | Changes to Swagger to support Implementation of JSON Error Checking End Points. | Interim Release 8 | SubmitEvents 1.8 |
-| [DIN-961](#din-961) | 22/03/2024 | Update Environment list to reflect those being delivered by Avanade | Interim Release 5.5 |  |
-| [DIN-962](#din-962) | 25/03/2024 | Make MPAN optional on replay/requeue | Interim Release 8.1 | SubmitEvents 1.8.1 |
-| [DIN-963](#din-963) | 21/03/2024 | Update swagger in IF-005 | Interim Release 7.2 | Interfaces-EventCodes 1.8; SubmitEvents 1.8 |
-| [DIN-964](#din-964) | 21/03/2024 | Update swagger in IF-005 | Interim Release 8 | Interfaces-EventCodes 1.8; Interfaces-EventCodes (inline); SubmitEvents 1.8 |
-| [DIN-965](#din-965) | 22/03/2024 | Update Environment list to include SITB | Interim Release 7.2 | DataTypes 1.8; SubmitEvents 1.8 |
-| [DIN-974](#din-974) | 02/04/2024 | Align webhookresponse on /statusmessage to /dip-channel | Interim Release 8.1 | SubmitEvents 2.3.1; SubmitEvents 1.8.1; SubmitEvents 1.8; SubmitEvents (inline) |
-| [DIN-977](#din-977) | 05/04/2024 | Update PROD to PRD in Environment Tag List | Interim Release 8.1 | DataTypes 1.8.1 |
-| [DIN-988](#din-988) | 15/04/2024 | Migration design alignment | Interim Release 8.1 | Interfaces-EventCodes 1.8.1; Interfaces-EventCodes (inline); SubmitEvents 1.8.1 |
-| [DIN-989](#din-989) | 15/04/2024 | DI-596-Charge-Type - CAPAC duplicated in Enum | Interim Release 8.1 | DataCatalogue (inline) |
-| [DIN-992](#din-992) | 17/04/2024 | IF-016-ActivePowerRejected required incorrect | Interim Release 8.1 | Interfaces-EventCodes 1.8.1; Interfaces-EventCodes (inline); SubmitEvents 1.8 |
-| [DIN-995](#din-995) | 18/04/2024 | Correlation ID removed from IF-037 AppUpdate events | Interim Release 8.1 |  |
-| [DIN-1007](#din-1007) | 22/04/2024 | Change request body on Validation Endpoints | Interim Release 7.3 | SubmitEvents 1.8.1; SubmitEvents 1.8 |
-| [DIN-1012](#din-1012) | 02/04/2024 | Align webhookresponse on /statusmessage to /dip-channel | Interim Release 7.3 | SubmitEvents 1.8.1; SubmitEvents 1.8 |
-| [DIN-1014](#din-1014) | 17/04/2024 | IF-016-ActivePowerRejected required incorrect | Interim Release 7.3 | Interfaces-EventCodes 1.8.1; SubmitEvents 1.8 |
-| [DIN-1016](#din-1016) | 24/04/2024 | REP002 & REP002B require update | Interim Release 7.3 | ECS-Reports 1.8.1; SubmitEvents 1.8 |
-| [DIN-1017](#din-1017) | 24/04/2024 | REP002 & REP002B require update | Interim Release 8.1 | ECS-Reports 1.8.1; ECS-Reports (inline); SubmitEvents 1.8 |
-| [DIN-1018](#din-1018) | 22/04/2024 | Change request body on Validation Endpoints | Interim Release 8.1 | SubmitEvents 1.8.1; SubmitEvents 1.8 |
-| [DIN-1020](#din-1020) | 25/04/2024 | Queries from REC RTS which relate to either DES138 or ERI110B | Interim Release 8.1 | ECS-CommonBlocks 1.8.1; ECS-CommonBlocks (inline) |
-| [DIN-1024](#din-1024) | 26/04/2024 | Use of Min items =1 to stop arrays with zero items | Interim Release 8.1 | DataCatalogue 1.8.1; DataCatalogue (inline); DataTypes 1.8.1; DataTypes (inline); RealCommonBlocks 1.8.1; RealCommonBlocks (inline) |
-| [DIN-1029](#din-1029) | 30/04/2024 | Make B032 block mandatory for [SSCandProfileClass] event in IF-025 and IF-026 | Interim Release 8.1 | Interfaces-EventCodes 1.8.1; Interfaces-EventCodes (inline) |
-| [DIN-1030](#din-1030) | 30/04/2024 | IF037 DSDeApp CustomBlock requires B002 block | Interim Release 7.3 | Interfaces-EventCodes 1.8.1; SubmitEvents 1.8 |
-| [DIN-1031](#din-1031) | 01/05/2024 | Inconsistencies between E2E & Swagger defn of Status Messages | Interim Release 8.1 | DataTypes 1.8.1; DataTypes (inline); SubmitEvents 1.8.1; SubmitEvents (inline) |
-| [DIN-1032](#din-1032) | 01/05/2024 | DI-103-Configurable-Register-ID need to be alpahnumeric | Interim Release 8.1 | DataCatalogue 1.8.1; DataCatalogue (inline) |
-| [DIN-1035](#din-1035) | 30/04/2024 | IF037 DSDeApp CustomBlock requires B002 block | Interim Release 8.1 | Interfaces-EventCodes 1.8.1; Interfaces-EventCodes (inline); SubmitEvents 1.8 |
-| [DIN-1036](#din-1036) | 09/05/2024 | DI-432-Period-Metering-System-Metered-Data requires clarification | Interim Release 8.1 | DataCatalogue 1.8.1; DataCatalogue (inline) |
-| [DIN-1037](#din-1037) | 10/05/2024 | REP900 Changes | Interim Release 8.1 | DataCatalogue 1.8.1; ECS-CommonBlocks 1.8.1; ECS-CommonBlocks (inline); ECS-Reports 1.8.1; ECS-Reports (inline) |
-| [DIN-1040](#din-1040) | 15/05/2024 | Migration Deisgn: Missing B095 block in IF-003-MSDeAppRM & missing B096 block in IF-003-DSDeAppRM | Interim Release 8.1 | Interfaces-EventCodes 1.8.1; Interfaces-EventCodes (inline) |
-| [DIN-1041](#din-1041) | 16/05/2024 | Alignment of DES138 to message version numbers | Interim Release 8.1 | Interfaces-EventCodes 1.8.1 |
-| [DIN-1044](#din-1044) | 23/05/2024 | IF-009-MPANReconnection has incorrect event code | Interim Release 8.1 | Interfaces-EventCodes 1.8.1; Interfaces-EventCodes (inline) |
-| [DIN-1047](#din-1047) | 04/06/2024 | Additional value of U for Energisation Status used during Migration | Interim Release 8.1 | DataCatalogue 1.8.1; DataCatalogue (inline) |
-| [DIN-1055](#din-1055) | 12/06/2024 | IF-006 S0 block missing required properties | Interim Release 8.2 | Interfaces-EventCodes 1.8.2 |
-| [DIN-1056](#din-1056) | 26/06/2024 | R900-04 block remove LDSOBillingSiteID from required list | Interim Release 8.2 | ECS-CommonBlocks 1.8.2; ECS-CommonBlocks (inline) |
-| [DIN-1068](#din-1068) | 12/07/2024 | Make the elements of the CommonBlock.S0 mandatory | Interim Release 8.2 | Interfaces-EventCodes 1.8.2 |
-| [DIN-1072](#din-1072) | 22/07/2024 | Domestic Premise Indicator Data Type (ISD and DI-031 Data Items) | Interim Release 8.2 | DataCatalogue 1.8.2; DataCatalogue (inline) |
-| [DIN-1077](#din-1077) | 30/07/2024 | Missing 'II' value in the enumerated field for Di-160 | Interim Release 8.2 | DataCatalogue 1.8.2 |
-| [DIN-1106](#din-1106) | 14/08/2024 | B907 Block requires mandatroy properties | Interim Release 8.2 | RealCommonBlocks 1.8.2 |
-| [DIN-1113](#din-1113) | 03/09/2024 | REP-901 Error in the swagger Regex pattern | Interim Release 8.3 | DataTypes 1.8.3; DataTypes (inline) |
-| [DIN-1114](#din-1114) | 03/09/2024 | Clarification On Boolean definitions | Interim Release 8.3 | DataCatalogue 1.8.3 |
-| [DIN-1115](#din-1115) | 03/09/2024 | DI-988 Replay Indicator Amend to Mandatory No Nulls to align with DIN-1114 | Interim Release 8.3 | DataCatalogue 1.8.3 |
-| [DIN-1119](#din-1119) | 06/09/2024 | GSP Group ID & LDSOBillingSiteID should be mandated for the R900-03 block | Interim Release 8.3 | ECS-CommonBlocks 1.8.3; ECS-CommonBlocks (inline) |
-| [DIN-1120](#din-1120) | 09/09/2024 | Duplicate DT033 | Interim Release 8.3 | DataCatalogue 1.8.3; DataTypes 1.8.3 |
-| [DIN-1123](#din-1123) | 13/09/2024 | Removal of Obfuscation for IF-035 [IMS-SendMTD] in DI-800 | Interim Release 8.3 | DataCatalogue 1.8.3; DataCatalogue (inline) |
+| [DIN-213](#din-213) | 01/02/2023 | *(no title in the log)* | IR1 |  |
+| [DIN-225](#din-225) | 01/02/2023 | *(no title in the log)* | IR1 |  |
+| [DIN-250](#din-250) | 06/04/2023 | Participant ID 10 digit number | IR2 | DataTypes (inline) |
+| [DIN-261](#din-261) | 20/04/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-262](#din-262) | 20/04/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-263](#din-263) | 21/04/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-267](#din-267) | 02/05/2023 | RegX Validation Issue | IR2 |  |
+| [DIN-269](#din-269) | 03/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-271](#din-271) | 10/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-273](#din-273) | 10/05/2023 | New MSN Data Type | IR2 |  |
+| [DIN-274](#din-274) | 10/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-275](#din-275) | 10/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-276](#din-276) | 10/05/2023 | Data Classifications | IR2 |  |
+| [DIN-277](#din-277) | 10/05/2023 | Data Owners in Data Catalouge | IR2 |  |
+| [DIN-283](#din-283) | 16/05/2023 | ID Capitalisation | IR2 |  |
+| [DIN-308](#din-308) | 23/05/2023 | S0 Block required property | IR2 |  |
+| [DIN-309](#din-309) | 23/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-311](#din-311) | 23/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-313](#din-313) | 23/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-314](#din-314) | 23/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-315](#din-315) | 23/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-319](#din-319) | 24/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-322](#din-322) | 24/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-323](#din-323) | 24/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-337](#din-337) | 26/05/2023 | Swagger alignment to DES-138 | IR2 |  |
+| [DIN-344](#din-344) | 26/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-345](#din-345) | 26/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-347](#din-347) | 26/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-348](#din-348) | 26/05/2023 | IF002 correction | IR2 |  |
+| [DIN-350](#din-350) | 30/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-351](#din-351) | 30/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-353](#din-353) | 30/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-356](#din-356) | 30/05/2023 | Swagger Alignment to DES-138 | IR2 | DataCatalogue (inline) |
+| [DIN-357](#din-357) | 30/05/2023 | Swagger Alignment to DES-138 | IR2 | RealCommonBlocks (inline) |
+| [DIN-358](#din-358) | 30/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-364](#din-364) | 30/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-365](#din-365) | 30/05/2023 | Swagger Alignment to DES-138 | IR2 | DataCatalogue (inline) |
+| [DIN-366](#din-366) | 30/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-367](#din-367) | 30/05/2023 | Swagger Alignment to DES-138 | IR2 | DataCatalogue (inline) |
+| [DIN-368](#din-368) | 30/05/2023 | Swagger Alignment to DES-138 | IR2 |  |
+| [DIN-374](#din-374) | 02/06/2023 | Message Replay & Requeue functionality | IR2 |  |
+| [DIN-375](#din-375) | 02/06/2023 | Interface webhook configuration | IR2 |  |
+| [DIN-410](#din-410) | 14/06/2023 | DI-487 definition incorrect for REP-002 on Swagger | IR2 | DataCatalogue (inline) |
+| [DIN-447](#din-447) | 21/06/2023 | Conditional Mandatory not applied in Swagger correctly | IR3 | Interfaces-EventCodes (inline) |
+| [DIN-448](#din-448) | 21/06/2023 | Mandatory fields not applied correctly in S1 block | IR3 | RealCommonBlocks (inline) |
+| [DIN-456](#din-456) | 23/06/2023 | Swagger Correction - DI-844 | IR3 |  |
+| [DIN-460](#din-460) | 26/06/2023 | PIF-019 structure & Principle -&gt; Principal | IR3 |  |
+| [DIN-461](#din-461) | 26/06/2023 | Misalignment between DES-138 and Swagger for DIP Connection Provider ID | IR3 |  |
+| [DIN-463](#din-463) | 27/06/2023 | No ability de-register from receiving Status messages in Swagger | IR3 | SubmitEvents 1.3 |
+| [DIN-464](#din-464) | 27/06/2023 | Clarity required on values expected for /dip-channel/{id} for submitEvents on Swagger | IR3 | SubmitEvents 1.3; SubmitEvents (inline) |
+| [DIN-471](#din-471) | 30/06/2023 | Update to REP-003 in ERI011B - ECS Reports External | IR3 | ECS-CommonBlocks (inline) |
+| [DIN-476](#din-476) | 03/07/2023 | Inconsistency between enum fields and nullable definition | IR3 | DataCatalogue (inline) |
+| [DIN-478](#din-478) | 03/07/2023 | IF-021 max number of days of consumption data | IR4 |  |
+| [DIN-481](#din-481) | 06/07/2023 | REP-003 inconsistency between DES-138 | IR5 |  |
+| [DIN-485](#din-485) | 10/07/2023 | Unable to identify Recipient on DELETE and some POST methods | IR4 | SubmitEvents 1.4 |
+| [DIN-487](#din-487) | 11/07/2023 | Clarity on schema vs data validation failures, with updated examples. | IR4 |  |
+| [DIN-488](#din-488) | 11/07/2023 | Correct Reporting Cat vs Swagger | IR4 |  |
+| [DIN-490](#din-490) | 11/07/2023 | Level 1 validation clarity for POST /statusmessage be the same as for POST /dip-channel/{id} | IR5 |  |
+| [DIN-503](#din-503) | 13/07/2023 | S1.senderUniqueReference interface component is too small to identify the message interface | IR4 | DataTypes 1.4 |
+| [DIN-505](#din-505) | 13/07/2023 | DUoS Tariff ID to hold values from 1-3 in length | IR4 |  |
+| [DIN-510](#din-510) | 18/07/2023 | Properties on block B047 | IR4 | RealCommonBlocks 1.4 |
+| [DIN-512](#din-512) | 18/07/2023 | Amendments to Swagger and ECS data catalogue REP-002 | IR4 | DataCatalogue 1.4 |
+| [DIN-513](#din-513) | 18/07/2023 | Custom block correction REP-002 | IR4 | RealCommonBlocks 1.4 |
+| [DIN-514](#din-514) | 18/07/2023 | Amendments to Swagger and ECS data catalogue REP-002a | IR4 | DataCatalogue 1.4 |
+| [DIN-515](#din-515) | 18/07/2023 | Custom block correction REP-002a | IR4 | RealCommonBlocks 1.4 |
+| [DIN-516](#din-516) | 18/07/2023 | Update DI-300 with Minimum value REP-003 | IR4 | DataCatalogue 1.4 |
+| [DIN-519](#din-519) | 18/07/2023 | Max value change in swagger for DI-496 | IR4 | DataCatalogue 1.4 |
+| [DIN-530](#din-530) | 18/07/2023 | Wrong data item referenced in swagger | IR4 |  |
+| [DIN-532](#din-532) | 18/07/2023 | Wrong data item referenced in swagger | IR4 | DataCatalogue 1.4; RealCommonBlocks 1.4 |
+| [DIN-544](#din-544) | 19/07/2023 | Level 4 Validation - Multiple response codes | IR5 |  |
+| [DIN-546](#din-546) | 20/07/2023 | Incorrect data item referenced in swagger- REP004 | IR4 |  |
+| [DIN-547](#din-547) | 20/07/2023 | Missing data item in swagger | IR4 | DataCatalogue 1.4; RealCommonBlocks 1.4 |
+| [DIN-552](#din-552) | 20/07/2023 | UTF-8 Encoding for JSON | IR4 |  |
+| [DIN-559](#din-559) | 24/07/2023 | Clarification of Appointment Scenario Code (Linked MPANs) | IR4 |  |
+| [DIN-564](#din-564) | 17/07/2023 | Mandatory Nullable on Swagger | IR5 |  |
+| [DIN-567](#din-567) | 25/07/2023 | Mismatch between Swagger YAML definition in DES-138 and Swagger 1.4 - Swagger Incorrect | IR4 | RealCommonBlocks 1.4 |
+| [DIN-571](#din-571) | 27/07/2023 | Inconsistency for DI-980 Response Message(s) | IR4 | RealCommonBlocks 1.4 |
+| [DIN-577](#din-577) | 27/07/2023 | DT-983 and DT-000 are missing IF-040 / PUB-040 | IR4 | DataTypes 1.4 |
+| [DIN-587](#din-587) | 01/08/2023 | Mis-alignment between R0 mandatory in Swagger vs DES-138 | IR5 | Interfaces-EventCodes 1.5 |
+| [DIN-602](#din-602) | 08/08/2023 | Add Interface, Event Code enumeration to Swagger for interface blocks | IR5 | Interfaces-EventCodes 1.5; Interfaces-EventCodes (inline); SubmitEvents 1.5 |
+| [DIN-603](#din-603) | 09/08/2023 | Clarity on A0 block being removed | IR5 |  |
+| [DIN-604](#din-604) | 09/08/2023 | Clarity on B066 mandatory on IF-035 | IR5 |  |
+| [DIN-625](#din-625) | 18/08/2023 | B092 should also be an array to allow MPRS to populate multiple rejections | IR5 | Interfaces-EventCodes 1.5 |
+| [DIN-635](#din-635) | 04/09/2023 | Status Code needs tidying in StandardResponseBodyType | IR5 |  |
+| [DIN-637](#din-637) | 04/09/2023 | Data Catalogue items incorrectly use maximum and minimum | IR5 | DataCatalogue 1.5; DataTypes 1.5 |
+| [DIN-639](#din-639) | 04/09/2023 | DI-138-Customer-Direct-Contract-Data-Service-DIP-ID & DI-140-Customer-Direct-Contract-Metering-Service-DIP-ID to be nullable | IR5 | DataCatalogue 1.5 |
+| [DIN-640](#din-640) | 05/09/2023 | Custom Block: B022, Field: Metering Point Postcode. Interface Catalogue specifies CMO as ‘M’ for IF-018, all other interfaces specify CMO as ‘O’. | IR5 | RealCommonBlocks 1.5 |
+| [DIN-641](#din-641) | 05/09/2023 | Custom Block: B022, Field: Metering Point Postcode. Interface Catalogue specifies no min length, but min length of 6 specified in Swagger. | IR5 | DataTypes 1.5; RealCommonBlocks 1.5 |
+| [DIN-643](#din-643) | 05/09/2023 | B029 Fields marked as mandatory | IR5 |  |
+| [DIN-644](#din-644) | 05/09/2023 | DI-122 Profile Class has a minLength of 2 in Swagger. | IR5 | DataCatalogue 1.5 |
+| [DIN-646](#din-646) | 05/09/2023 | DT-002N-MPAN requires a minLength of 13 | IR5 | DataTypes 1.5 |
+| [DIN-647](#din-647) | 06/09/2023 | Replace reportId with interfaceId in the ECS reports | IR5 | Interfaces-EventCodes 1.5 |
+| [DIN-648](#din-648) | 06/09/2023 | DI-496 data item | IR5 |  |
+| [DIN-650](#din-650) | 06/09/2023 | Introduction of Compressed Payloads into DIP Messages | IR5 | ECS-Reports 1.5; Interfaces-EventCodes 1.5; SubmitEvents 1.5 |
+| [DIN-652](#din-652) | 07/09/2023 | DI-091-Number-Of-Displayed-Register-Digits update in DES138 to reflect the range 0-9 | IR5 | DataCatalogue (inline) |
+| [DIN-653](#din-653) | 07/09/2023 | MO block removed from IF-047 | IR5 | Interfaces-EventCodes 1.5 |
+| [DIN-654](#din-654) | 07/09/2023 | DI-130 RMP and DI-131 MP status maxlength | IR5 | DataCatalogue 1.5 |
+| [DIN-655](#din-655) | 08/09/2023 | Add a set no additional properties to false | IR5 | ECS-Reports 1.5; Interfaces-EventCodes 1.5; RealCommonBlocks 1.5 |
+| [DIN-656](#din-656) | 11/09/2023 | All S1 properties to be mandatory | IR5 | RealCommonBlocks 1.5 |
+| [DIN-659](#din-659) | 12/09/2023 | Update REP007 | IR5 | ECS-Reports 1.5 |
+| [DIN-662](#din-662) | 14/09/2023 | Update Sort Code and Account Number validation | IR5 | DataTypes 1.5 |
+| [DIN-663](#din-663) | 14/09/2023 | There are missing regular expressions that would improve the swagger schema validation | IR5 | DataTypes 1.5 |
+| [DIN-666](#din-666) | 15/09/2023 | Data Type / Data Type Reference inconsistencies in DES-138. | IR5 | DataCatalogue 1.5 |
+| [DIN-667](#din-667) | 16/09/2023 | Mandatory / Optional blocks inconsistencies between DES-138 & Swagger | IR5 | RealCommonBlocks 1.5 |
+| [DIN-668](#din-668) | 17/09/2023 | Nullable / Optional Data Type / property inconsistencies between DES-138 & Swagger | IR5 |  |
+| [DIN-669](#din-669) | 18/09/2023 | Min / Max Values inconsistencies between DES-138 & Swagger | IR5 |  |
+| [DIN-670](#din-670) | 15/09/2023 | Unclear whether webhook URL's accept ports | IR5 |  |
+| [DIN-672](#din-672) | 19/09/2023 | B033 has 9 required fields, but only available. Naming is also inconsistent for some of the required fields that do not exist. | IR5 |  |
+| [DIN-673](#din-673) | 21/09/2023 | Floating Point number regexes | IR5 | DataTypes 1.5 |
+| [DIN-677](#din-677) | 26/09/2023 | Additional information added to IF-020 for Linked MPANs | IR5 |  |
+| [DIN-680](#din-680) | 27/09/2023 | Update to DI-322/DI-323 MHHS data type | IR6 | DataCatalogue 1.6; DataTypes 1.6; DataTypes (inline) |
+| [DIN-684](#din-684) | 03/10/2023 | Addition of REP-003A | IR6 | DataTypes 1.6; DataTypes (inline); ECS-CommonBlocks (inline); ECS-Reports 1.6; Interfaces-EventCodes 1.6; Interfaces-EventCodes (inline); RealCommonBlocks 1.6; SubmitEvents 1.6 |
+| [DIN-689](#din-689) | 05/10/2023 | Minor updates to DES138/Swagger for Sims& Ems audit | IR5.1 | DataCatalogue (inline); RealCommonBlocks (inline) |
+| [DIN-694](#din-694) | 06/10/2023 | Update IF-007-EnergisationStatusChange event code | IR5.1 | Interfaces-EventCodes 1.5.1; Interfaces-EventCodes (inline) |
+| [DIN-696](#din-696) | 06/10/2023 | IF-018 mandatory blocks for Energy Direction & NUM Indicatory | IR5.1 | Interfaces-EventCodes 1.5.1; Interfaces-EventCodes (inline) |
+| [DIN-697](#din-697) | 06/10/2023 | Add required fields to IF-023 | IR5.1 | Interfaces-EventCodes 1.5.1; Interfaces-EventCodes (inline) |
+| [DIN-698](#din-698) | 06/10/2023 | Add required field to IF-040 | IR5.1 | Interfaces-EventCodes (inline) |
+| [DIN-699](#din-699) | 06/10/2023 | IF-036 DSAppActive optional B068 block | IR5.1 | Interfaces-EventCodes (inline) |
+| [DIN-700](#din-700) | 09/10/2023 | Recipient ID specified twice in replay/requeue API | IR5.1 | SubmitEvents 1.5.1 |
+| [DIN-708](#din-708) | 09/10/2023 | IF-004 B093 block is mandatory | IR5.1 |  |
+| [DIN-709](#din-709) | 09/10/2023 | IF-021 and IF-014 custom block differences | IR6 | Interfaces-EventCodes 1.6; Interfaces-EventCodes (inline) |
+| [DIN-710](#din-710) | 09/10/2023 | IF-016 requires update to include IF-013 variant | IR6 | Interfaces-EventCodes 1.6; Interfaces-EventCodes (inline); SubmitEvents 1.6 |
+| [DIN-713](#din-713) | 10/10/2023 | Rel 1.2.1 S1 updates in swagger | IR2.1 |  |
+| [DIN-714](#din-714) | 10/10/2023 | Rel 1.2.1. B033 updates in swagger | IR2.1 |  |
+| [DIN-715](#din-715) | 10/10/2023 | Rel 1.2.1. D091 update | IR2.1 |  |
+| [DIN-719](#din-719) | 11/10/2023 | Update to DI-103 Configurable Register Id to min length of 1, max length of 2 | IR5.1 | DataCatalogue 1.5.1; DataCatalogue (inline) |
+| [DIN-720](#din-720) | 11/10/2023 | Update to DI-122 Profile Class to min length of 1, max length of 2 | IR5.1 | DataCatalogue 1.5.1; DataCatalogue (inline) |
+| [DIN-722](#din-722) | 12/10/2023 | Remove Recipient Roles from A0.always object. | IR5.1 | RealCommonBlocks 1.5.1; RealCommonBlocks (inline) |
+| [DIN-723](#din-723) | 12/10/2023 | OffPeakDeclarationProportion spelt on B097 spelt incorrect | IR5.1 |  |
+| [DIN-724](#din-724) | 12/10/2023 | DT-000 Interface ID to include REP-002A & IF-004 | IR5.1 | DataTypes 1.5.1 |
+| [DIN-729](#din-729) | 17/10/2023 | DI-838 to include null on the enum values | IR6 | DataCatalogue 1.6; DataCatalogue (inline) |
+| [DIN-731](#din-731) | 18/10/2023 | Swagger does not resolve ECS reports | IR6 | Interfaces-EventCodes 1.6; Interfaces-EventCodes (inline) |
+| [DIN-745](#din-745) | 27/10/2023 | DI-120 Additional Information should be mandatory nullable | IR7 | DataCatalogue (inline) |
+| [DIN-748](#din-748) | 27/10/2023 | Schema Bug - DI-487-Total-Number-Energised-MPANs.maxLength | IR6 | DataCatalogue 1.6; DataCatalogue (inline) |
+| [DIN-749](#din-749) | 27/10/2023 | SchemaBug - DipMessage.payload is not a required property | IR6 | SubmitEvents 1.6; SubmitEvents (inline) |
+| [DIN-766](#din-766) | 07/11/2023 | Clarity required on values expected for /dip-channel/{id} for submitEvents on Swagger | IR2.2 |  |
+| [DIN-767](#din-767) | 13/11/2023 | Swagger incorrect for IF-043 | IR7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
+| [DIN-768](#din-768) | 13/11/2023 | Event Code inconsistency between Swagger and ECS Reports for REP-901 | IR7 | Interfaces-EventCodes 1.7 |
+| [DIN-769](#din-769) | 13/11/2023 | Updates to MHHSP-ERI011B (IR5) not reflected in the swagger | IR7 | DataCatalogue 1.7 |
+| [DIN-770](#din-770) | 13/11/2023 | Swagger for IF-026 for variant IF-026-SSCandProfileClass contains incorrect enumeration for IF-025 | IR7 | Interfaces-EventCodes 1.7 |
+| [DIN-771](#din-771) | 13/11/2023 | R900-03. listOfMPANSOnsite should be listOfMPANSOnSite | IR7 | ECS-CommonBlocks (inline) |
+| [DIN-772](#din-772) | 13/11/2023 | Swagger incorrect for IF-043 | IR5.2 |  |
+| [DIN-773](#din-773) | 13/11/2023 | Swagger for IF-026 for variant IF-026-SSCandProfileClass contains incorrect enumeration for IF-025 | IR5.2 |  |
+| [DIN-777](#din-777) | 16/11/2023 | IF-001-ChangeOfSupplier required fields on CommonBlocks are incorrect | IR5.2 |  |
+| [DIN-778](#din-778) | 17/11/2023 | Fix enumeration on the PUB domain for the following PUBs; PUB-004, PUB-019, PUB-020, PUB-040 and PUB-050 in DT-983. Same IF's added for DT-000. | IR2.3 |  |
+| [DIN-781](#din-781) | 21/11/2023 | Schema Bug - DI-487-Total-Number-Energised-MPANs.maxLength | IR2.3 |  |
+| [DIN-782](#din-782) | 21/11/2023 | SchemaBug - DipMessage.payload is not a required property | IR2.3 |  |
+| [DIN-783](#din-783) | 21/11/2023 | Schema Bug - DI-487-Total-Number-Energised-MPANs.maxLength | IR5.2 |  |
+| [DIN-784](#din-784) | 21/11/2023 | SchemaBug - DipMessage.payload is not a required property | IR5.2 |  |
+| [DIN-785](#din-785) | 21/11/2023 | IF-001-ChangeOfSupplier required fields on CommonBlocks are incorrect | IR7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
+| [DIN-788](#din-788) | 22/11/2023 | Reconnection of MPAN (provided that CSS DeRegistration has not completed) | IR7 | DataCatalogue (inline); Interfaces-EventCodes (inline); RealCommonBlocks 1.7; RealCommonBlocks (inline) |
+| [DIN-789](#din-789) | 22/11/2023 | Floating Point number regexes | IR2.3 |  |
+| [DIN-790](#din-790) | 22/11/2023 | Number regex - DI-123 | IR2.3 |  |
+| [DIN-791](#din-791) | 22/11/2023 | Number regex - DI-123 | IR5.2 |  |
+| [DIN-792](#din-792) | 22/11/2023 | Number regex - DI-123 | IR7 | DataCatalogue 1.7; DataCatalogue (inline) |
+| [DIN-797](#din-797) | 24/11/2023 | Capitalisation in Swagger | IR2.3 | SubmitEvents 1.7 |
+| [DIN-798](#din-798) | 24/11/2023 | Capitalisation in Swagger | IR5.2 | SubmitEvents 1.7 |
+| [DIN-799](#din-799) | 24/11/2023 | Capitalisation in Swagger | IR7 | SubmitEvents 2.3.1; SubmitEvents 1.7 |
+| [DIN-801](#din-801) | 27/11/2023 | ECS Reports Inconsistency with Swagger | IR7 | ECS-Reports 1.7; ECS-Reports (inline) |
+| [DIN-803](#din-803) | 27/11/2023 | Naming standards are inconsistently applied in ECS reports catalogue for nested structures and lists. | IR7 | ECS-CommonBlocks 1.7 |
+| [DIN-805](#din-805) | 29/11/2023 | Examples in swagger incorrectly resolved if have a leading 0 | IR7 | DataCatalogue 1.7 |
+| [DIN-808](#din-808) | 29/11/2023 | IF-007 EnergisationStatusChange/Failure CustomBlocks missing required attribute | IR5.2 |  |
+| [DIN-809](#din-809) | 29/11/2023 | IF-008 EnergisationStatusChange, common block for R0 and CustomBlocks for B025 block missing required attribute | IR5.2 |  |
+| [DIN-810](#din-810) | 29/11/2023 | IF-004 common block M0 required attribute is missing | IR5.2 |  |
+| [DIN-813](#din-813) | 29/11/2023 | IF-015 incorrect required Custom Block | IR5.2 |  |
+| [DIN-814](#din-814) | 29/11/2023 | IF-045 incorrect name on Custom block | IR5.2 |  |
+| [DIN-815](#din-815) | 29/11/2023 | DI-838-Supplier-Proposed-Consent-Granularity requires a null enum | IR5.2 |  |
+| [DIN-816](#din-816) | 29/11/2023 | IF-001 Custom Block missing addtional properties false attribute | IR5.2 |  |
+| [DIN-818](#din-818) | 29/11/2023 | IF-014 Payload does not implement B900 block correctly to align with IF-021. | IR5.2 |  |
+| [DIN-819](#din-819) | 29/11/2023 | Typo in event code for REP-004 | IR7 | Interfaces-EventCodes 1.7 |
+| [DIN-820](#din-820) | 29/11/2023 | IF-041 contains B06465list that uses anyOf when this should be oneOf B064 or B065 to align with DES-138. | IR5.2 |  |
+| [DIN-821](#din-821) | 29/11/2023 | IF-041 contains B064/65 list that uses anyOf when this should be oneOf B064 or B065 to align with DES-138. | IR7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
+| [DIN-822](#din-822) | 29/11/2023 | IF-007 EnergisationStatusChange/Failure CustomBlocks missing required attribute | IR7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
+| [DIN-823](#din-823) | 29/11/2023 | IF-008 EnergisationStatusChange, common block for R0 and CustomBlocks for B025 block missing required attribute | IR7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
+| [DIN-824](#din-824) | 29/11/2023 | IF-004 common block M0 required attribute is missing | IR7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
+| [DIN-825](#din-825) | 29/11/2023 | IF-024 missing required attributes in blocks | IR7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
+| [DIN-827](#din-827) | 29/11/2023 | IF-015 incorrect required Custom Block | IR7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
+| [DIN-828](#din-828) | 29/11/2023 | IF-045 incorrect name on Custom block | IR7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
+| [DIN-829](#din-829) | 29/11/2023 | DI-838 and DI-017 - require an N - No Consent enum | IR7 | DataCatalogue 1.7; DataCatalogue (inline) |
+| [DIN-830](#din-830) | 29/11/2023 | IF-001 Custom Block missing addtional properties false attribute | IR7 | Interfaces-EventCodes 1.7 |
+| [DIN-831](#din-831) | 30/11/2023 | DI-120 Additional Information should be mandatory nullable | IR5.2 |  |
+| [DIN-832](#din-832) | 01/12/2023 | [MeterUpdate]) to be added to data item B039 heading for IF-006 | IR7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
+| [DIN-836](#din-836) | 04/12/2023 | New swagger file ErrorCodes to describe MHHS error messages | IR7 | ResponseCodes 1.7 |
+| [DIN-840](#din-840) | 01/12/2023 | [MeterUpdate]) to be added to data item B039 heading for IF-006 | IR5.2 |  |
+| [DIN-842](#din-842) | 06/12/2023 | REP901, Common Block and Compression | IR7 | Interfaces-EventCodes 1.7 |
+| [DIN-843](#din-843) | 07/12/2023 | Add RCP0000 to DES138 and Swagger as a valid a response code | IR7 | ResponseCodes 1.7 |
+| [DIN-844](#din-844) | 07/12/2023 | Standardisation of Interfaces within the Smart Data Services | IR7 | DataTypes 1.7; DataTypes (inline); Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline); RealCommonBlocks 1.7; RealCommonBlocks (inline); SubmitEvents 1.7; SubmitEvents (inline) |
+| [DIN-845](#din-845) | 12/12/2023 | REP900 “List of MPANs” field should be mandatory | IR7 | DataCatalogue 1.8.1; DataCatalogue 1.7; DataCatalogue (inline); ECS-CommonBlocks 1.7; ECS-CommonBlocks (inline) |
+| [DIN-846](#din-846) | 13/12/2023 | B050 consumptionComponentClassID property inconsistency between ECS reports catalogue and Swagger | IR7 | DataCatalogue 1.7; DataCatalogue (inline) |
+| [DIN-849](#din-849) | 14/12/2023 | Change B099 to be a single block rather than a list in IF-035 | IR7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
+| [DIN-853](#din-853) | 14/12/2023 | Addition of new RetroSpective Date Validation Rules following DRG Review & Sign Off | IR7 | ECS-CommonBlocks 1.7.1; ECS-Reports 1.7.1 |
+| [DIN-854](#din-854) | 15/12/2023 | DI-085 GUID definition | IR7 | DataCatalogue 1.7 |
+| [DIN-857](#din-857) | 18/12/2023 | Ensure all enumerated types have obfuscated values (where needed) (IR 5.3 Release) | IR5.3 |  |
+| [DIN-858](#din-858) | 18/12/2023 | Ensure all enumerated types have obfuscated values (where needed) (IR 7 Release) | IR7 | DataCatalogue 1.7; DataCatalogue (inline) |
+| [DIN-859](#din-859) | 20/12/2023 | REP900 invoice | IR7 | ECS-CommonBlocks 1.7; ECS-CommonBlocks (inline); ECS-Reports 1.7; ECS-Reports (inline) |
+| [DIN-860](#din-860) | 21/12/2023 | Clarification on Webhook callback responses | IR5.3 |  |
+| [DIN-861](#din-861) | 21/12/2023 | Clarification on Webhook callback responses | IR7 | SubmitEvents 2.3.1; SubmitEvents 1.7 |
+| [DIN-862](#din-862) | 02/01/2024 | REP901 missing event code | IR7 | Interfaces-EventCodes 1.7 |
+| [DIN-864](#din-864) | 08/01/2024 | CR024 - Update of two data items | IR7 | DataCatalogue 1.7; DataCatalogue (inline); RealCommonBlocks 1.7; RealCommonBlocks (inline) |
+| [DIN-866](#din-866) | 16/01/2024 | DI-059 Contains “MAIN” in DI-059-Meter-Type enum, should be MAIN\_ to align with ISD | IR7 | DataCatalogue 1.7; DataCatalogue (inline) |
+| [DIN-870](#din-870) | 17/01/2024 | IMS-SendMTD variant for IF-035 does not contain properties B070, B071 and B019 to align with DES-138 | IR7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
+| [DIN-871](#din-871) | 17/01/2024 | Changes to E2E SA doc & Swagger for replay message version support | IR7 | SubmitEvents 1.7 |
+| [DIN-874](#din-874) | 23/01/2024 | Consent Granularity not nullable and N - no consent | IR5.4 | DataCatalogue (inline) |
+| [DIN-875](#din-875) | 23/01/2024 | Swagger objects and descriptions are missing | IR8 | ECS-CommonBlocks 1.8; ECS-CommonBlocks (inline); RealCommonBlocks 1.8 |
+| [DIN-878](#din-878) | 17/01/2024 | IMS-SendMTD variant for IF-035 does not contain properties B070, B071 and B019 to align with DES-138 | IR5.4 |  |
+| [DIN-879](#din-879) | 14/12/2023 | Change B099 to be a single block rather than a list in IF-035 | IR5.4 |  |
+| [DIN-880](#din-880) | 24/01/2024 | DI-059 Contains “MAIN” in DI-059-Meter-Type enum, should be MAIN\_ to align with ISD | IR5.4 |  |
+| [DIN-881](#din-881) | 24/01/2024 | IF-024 missing required attributes in blocks | IR5.4 |  |
+| [DIN-882](#din-882) | 24/01/2024 | New swagger file ErrorCodes to describe MHHS error messages and updates to error messages in DES138 | IR5.4 |  |
+| [DIN-886](#din-886) | 26/01/2024 | Addition of 905 existing meter listing block to all events in IF-006 | IR7 | Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline) |
+| [DIN-887](#din-887) | 26/01/2024 | Addition of 905 existing meter listing block to all events in IF-006 | IR5.4 |  |
+| [DIN-888](#din-888) | 29/01/2024 | Property "type: object" missing from IF-024 variants in Swagger | IR7 | Interfaces-EventCodes 1.7 |
+| [DIN-889](#din-889) | 29/01/2024 | Property "type: object" missing from IF-024 variants in Swagger | IR5.4 |  |
+| [DIN-892](#din-892) | 31/01/2024 | Message Versioning Support: Create DIPMessage variant for egress | IR8 | SubmitEvents 1.8; SubmitEvents (inline) |
+| [DIN-893](#din-893) | 31/01/2024 | Regex for GSP Correction factor | IR7.1 | DataTypes 1.7.1; DataTypes (inline) |
+| [DIN-894](#din-894) | 31/01/2024 | DI-123-SSC is nullable in IR7, needs to be the same in IR5.x | IR5.4 |  |
+| [DIN-897](#din-897) | 06/02/2024 | IF-001 Change Of Supplier s0 block needs to mandatory | IR7.1 | Interfaces-EventCodes 1.7.1; Interfaces-EventCodes (inline) |
+| [DIN-898](#din-898) | 07/02/2024 | REP-003 fields - Clarification Request | IR7.1 | ECS-Reports 1.7.1 |
+| [DIN-904](#din-904) | 12/02/2024 | Missing parameters in webhook callback | IR5.5 |  |
+| [DIN-905](#din-905) | 14/02/2024 | B033 block meterManufacturer IR7 | IR7.1 | RealCommonBlocks 1.7.1; RealCommonBlocks (inline) |
+| [DIN-906](#din-906) | 14/02/2024 | Add MPO Encrypted header parameter to callback | IR5.5 |  |
+| [DIN-907](#din-907) | 14/02/2024 | Response codes on delete operations | IR5.5 |  |
+| [DIN-912](#din-912) | 15/06/2024 | Incorrect 1.7 reference in 1.5.4 swagger | IR5.4 |  |
+| [DIN-915](#din-915) | 19/02/2024 | Missing swagger updates to align with DIN-801 - ECS reports REP006 | IR7.1 | DataCatalogue 1.7.1 |
+| [DIN-919](#din-919) | 22/02/2024 | Reverse Migration - IF003 missing supplier fields | IR7.1 | Interfaces-EventCodes 1.7.1; Interfaces-EventCodes (inline) |
+| [DIN-922](#din-922) | 22/02/2024 | IF-014 CustomBlock Required list needs updating | IR7.1 | Interfaces-EventCodes 1.7.1; Interfaces-EventCodes (inline) |
+| [DIN-924](#din-924) | 12/02/2024 | Missing parameters in webhook callback | IR7.1 | SubmitEvents 1.7.1 |
+| [DIN-925](#din-925) | 14/02/2024 | Add MPO Encrypted header parameter to callback | IR7.1 | SubmitEvents 1.7.1 |
+| [DIN-926](#din-926) | 14/02/2024 | Response codes on delete operations | IR7.1 | SubmitEvents 1.7.1 |
+| [DIN-927](#din-927) | 23/02/2024 | IF-037 mandatory block for [DS\|MS]DeAppUpdate event codes | IR5.5 |  |
+| [DIN-928](#din-928) | 23/02/2024 | IF-037 mandatory block for [DS\|MS]DeAppUpdate event codes | IR7.1 | Interfaces-EventCodes 1.7.1 |
+| [DIN-930](#din-930) | 26/02/2024 | Clarification of response codes that need an associated response body in Swagger | IR5.5 |  |
+| [DIN-931](#din-931) | 26/02/2024 | Clarification of response codes that need an associated response body in Swagger | IR7.1 | SubmitEvents 1.7.1 |
+| [DIN-941](#din-941) | 11/10/2023 | Update to DI-122 Profile Class to min length of 1, max length of 2 | IR7.1 | DataCatalogue 1.7.1; DataCatalogue (inline) |
+| [DIN-942](#din-942) | 05/03/2024 | Errors in REP-901 in Swagger | IR7.2 | ECS-CommonBlocks 1.8; SubmitEvents 1.8 |
+| [DIN-947](#din-947) | 13/03/2024 | Changes to Swagger to support Implementation of JSON Error Checking End Points. | IR7.2 | SubmitEvents 1.8 |
+| [DIN-957](#din-957) | 21/03/2024 | Update swagger in IF-005 | IR5.5 |  |
+| [DIN-959](#din-959) | 21/03/2024 | Errors in REP-901 in Swagger | IR8 | ECS-CommonBlocks 1.8; ECS-CommonBlocks (inline); SubmitEvents 1.8 |
+| [DIN-960](#din-960) | 21/03/2024 | Changes to Swagger to support Implementation of JSON Error Checking End Points. | IR8 | SubmitEvents 1.8 |
+| [DIN-961](#din-961) | 22/03/2024 | Update Environment list to reflect those being delivered by Avanade | IR5.5 |  |
+| [DIN-962](#din-962) | 25/03/2024 | Make MPAN optional on replay/requeue | IR8.1 | SubmitEvents 1.8.1 |
+| [DIN-963](#din-963) | 21/03/2024 | Update swagger in IF-005 | IR7.2 | Interfaces-EventCodes 1.8; SubmitEvents 1.8 |
+| [DIN-964](#din-964) | 21/03/2024 | Update swagger in IF-005 | IR8 | Interfaces-EventCodes 1.8; Interfaces-EventCodes (inline); SubmitEvents 1.8 |
+| [DIN-965](#din-965) | 22/03/2024 | Update Environment list to include SITB | IR7.2 | DataTypes 1.8; SubmitEvents 1.8 |
+| [DIN-974](#din-974) | 02/04/2024 | Align webhookresponse on /statusmessage to /dip-channel | IR8.1 | SubmitEvents 2.3.1; SubmitEvents 1.8.1; SubmitEvents 1.8; SubmitEvents (inline) |
+| [DIN-977](#din-977) | 05/04/2024 | Update PROD to PRD in Environment Tag List | IR8.1 | DataTypes 1.8.1 |
+| [DIN-988](#din-988) | 15/04/2024 | Migration design alignment | IR8.1 | Interfaces-EventCodes 1.8.1; Interfaces-EventCodes (inline); SubmitEvents 1.8.1 |
+| [DIN-989](#din-989) | 15/04/2024 | DI-596-Charge-Type - CAPAC duplicated in Enum | IR8.1 | DataCatalogue (inline) |
+| [DIN-992](#din-992) | 17/04/2024 | IF-016-ActivePowerRejected required incorrect | IR8.1 | Interfaces-EventCodes 1.8.1; Interfaces-EventCodes (inline); SubmitEvents 1.8 |
+| [DIN-995](#din-995) | 18/04/2024 | Correlation ID removed from IF-037 AppUpdate events | IR8.1 |  |
+| [DIN-1007](#din-1007) | 22/04/2024 | Change request body on Validation Endpoints | IR7.3 | SubmitEvents 1.8.1; SubmitEvents 1.8 |
+| [DIN-1012](#din-1012) | 02/04/2024 | Align webhookresponse on /statusmessage to /dip-channel | IR7.3 | SubmitEvents 1.8.1; SubmitEvents 1.8 |
+| [DIN-1014](#din-1014) | 17/04/2024 | IF-016-ActivePowerRejected required incorrect | IR7.3 | Interfaces-EventCodes 1.8.1; SubmitEvents 1.8 |
+| [DIN-1016](#din-1016) | 24/04/2024 | REP002 & REP002B require update | IR7.3 | ECS-Reports 1.8.1; SubmitEvents 1.8 |
+| [DIN-1017](#din-1017) | 24/04/2024 | REP002 & REP002B require update | IR8.1 | ECS-Reports 1.8.1; ECS-Reports (inline); SubmitEvents 1.8 |
+| [DIN-1018](#din-1018) | 22/04/2024 | Change request body on Validation Endpoints | IR8.1 | SubmitEvents 1.8.1; SubmitEvents 1.8 |
+| [DIN-1020](#din-1020) | 25/04/2024 | Queries from REC RTS which relate to either DES138 or ERI110B | IR8.1 | ECS-CommonBlocks 1.8.1; ECS-CommonBlocks (inline) |
+| [DIN-1024](#din-1024) | 26/04/2024 | Use of Min items =1 to stop arrays with zero items | IR8.1 | DataCatalogue 1.8.1; DataCatalogue (inline); DataTypes 1.8.1; DataTypes (inline); RealCommonBlocks 1.8.1; RealCommonBlocks (inline) |
+| [DIN-1029](#din-1029) | 30/04/2024 | Make B032 block mandatory for [SSCandProfileClass] event in IF-025 and IF-026 | IR8.1 | Interfaces-EventCodes 1.8.1; Interfaces-EventCodes (inline) |
+| [DIN-1030](#din-1030) | 30/04/2024 | IF037 DSDeApp CustomBlock requires B002 block | IR7.3 | Interfaces-EventCodes 1.8.1; SubmitEvents 1.8 |
+| [DIN-1031](#din-1031) | 01/05/2024 | Inconsistencies between E2E & Swagger defn of Status Messages | IR8.1 | DataTypes 1.8.1; DataTypes (inline); SubmitEvents 1.8.1; SubmitEvents (inline) |
+| [DIN-1032](#din-1032) | 01/05/2024 | DI-103-Configurable-Register-ID need to be alpahnumeric | IR8.1 | DataCatalogue 1.8.1; DataCatalogue (inline) |
+| [DIN-1035](#din-1035) | 30/04/2024 | IF037 DSDeApp CustomBlock requires B002 block | IR8.1 | Interfaces-EventCodes 1.8.1; Interfaces-EventCodes (inline); SubmitEvents 1.8 |
+| [DIN-1036](#din-1036) | 09/05/2024 | DI-432-Period-Metering-System-Metered-Data requires clarification | IR8.1 | DataCatalogue 1.8.1; DataCatalogue (inline) |
+| [DIN-1037](#din-1037) | 10/05/2024 | REP900 Changes | IR8.1 | DataCatalogue 1.8.1; ECS-CommonBlocks 1.8.1; ECS-CommonBlocks (inline); ECS-Reports 1.8.1; ECS-Reports (inline) |
+| [DIN-1040](#din-1040) | 15/05/2024 | Migration Deisgn: Missing B095 block in IF-003-MSDeAppRM & missing B096 block in IF-003-DSDeAppRM | IR8.1 | Interfaces-EventCodes 1.8.1; Interfaces-EventCodes (inline) |
+| [DIN-1041](#din-1041) | 16/05/2024 | Alignment of DES138 to message version numbers | IR8.1 | Interfaces-EventCodes 1.8.1 |
+| [DIN-1044](#din-1044) | 23/05/2024 | IF-009-MPANReconnection has incorrect event code | IR8.1 | Interfaces-EventCodes 1.8.1; Interfaces-EventCodes (inline) |
+| [DIN-1047](#din-1047) | 04/06/2024 | Additional value of U for Energisation Status used during Migration | IR8.1 | DataCatalogue 1.8.1; DataCatalogue (inline) |
+| [DIN-1055](#din-1055) | 12/06/2024 | IF-006 S0 block missing required properties | IR8.2 | Interfaces-EventCodes 1.8.2 |
+| [DIN-1056](#din-1056) | 26/06/2024 | R900-04 block remove LDSOBillingSiteID from required list | IR8.2 | ECS-CommonBlocks 1.8.2; ECS-CommonBlocks (inline) |
+| [DIN-1068](#din-1068) | 12/07/2024 | Make the elements of the CommonBlock.S0 mandatory | IR8.2 | Interfaces-EventCodes 1.8.2 |
+| [DIN-1072](#din-1072) | 22/07/2024 | Domestic Premise Indicator Data Type (ISD and DI-031 Data Items) | IR8.2 | DataCatalogue 1.8.2; DataCatalogue (inline) |
+| [DIN-1077](#din-1077) | 30/07/2024 | Missing 'II' value in the enumerated field for Di-160 | IR8.2 | DataCatalogue 1.8.2 |
+| [DIN-1106](#din-1106) | 14/08/2024 | B907 Block requires mandatroy properties | IR8.2 | RealCommonBlocks 1.8.2 |
+| [DIN-1113](#din-1113) | 03/09/2024 | REP-901 Error in the swagger Regex pattern | IR8.3 | DataTypes 1.8.3; DataTypes (inline) |
+| [DIN-1114](#din-1114) | 03/09/2024 | Clarification On Boolean definitions | IR8.3 | DataCatalogue 1.8.3 |
+| [DIN-1115](#din-1115) | 03/09/2024 | DI-988 Replay Indicator Amend to Mandatory No Nulls to align with DIN-1114 | IR8.3 | DataCatalogue 1.8.3 |
+| [DIN-1119](#din-1119) | 06/09/2024 | GSP Group ID & LDSOBillingSiteID should be mandated for the R900-03 block | IR8.3 | ECS-CommonBlocks 1.8.3; ECS-CommonBlocks (inline) |
+| [DIN-1120](#din-1120) | 09/09/2024 | Duplicate DT033 | IR8.3 | DataCatalogue 1.8.3; DataTypes 1.8.3 |
+| [DIN-1123](#din-1123) | 13/09/2024 | Removal of Obfuscation for IF-035 [IMS-SendMTD] in DI-800 | IR8.3 | DataCatalogue 1.8.3; DataCatalogue (inline) |
 
 ## Details
 
@@ -313,7 +314,7 @@ The DIN numbers in the version-history comments of the `*-unresolved.yaml` files
 
 ### DIN-213: (no title in the log)
 
-**Raised:** 01/02/2023 &middot; **Release:** Interim Release 1 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 01/02/2023 &middot; **Release:** IR1 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** JSON,YAML &middot; **Related:** DI-141 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -328,7 +329,7 @@ Update swagger to reflect senderDIPID to align to data catalague
 
 ### DIN-225: (no title in the log)
 
-**Raised:** 01/02/2023 &middot; **Release:** Interim Release 1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 01/02/2023 &middot; **Release:** IR1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** MHHSP-DES138-Interface Catalogue &middot; **Related:** DI-153 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -344,7 +345,7 @@ Updated Data Catalogue to CSSRegistrationRequestID, Swagger to follow
 
 ### DIN-250: Participant ID 10 digit number
 
-**Raised:** 06/04/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 06/04/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** MHHSP-E2E001 Solution Architecture MHHSP-DES138-Interface Catalogue JSON/YAML files &middot; **Cited in specs:** DataTypes (inline)
 
 **Issue (as notified)**
@@ -371,7 +372,7 @@ Update JSON examples where Sender Unique Ref and Transaction ID contain a Partic
 
 ### DIN-261: Swagger Alignment to DES-138
 
-**Raised:** 20/04/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 20/04/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** MHHSP-DES138-Interface Catalogue JSON/YAML Files &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -386,7 +387,7 @@ Comparison exercise undertaken in swagger 1.2 vs Data Catalogue 5.2.1
 
 ### DIN-262: Swagger Alignment to DES-138
 
-**Raised:** 20/04/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 20/04/2023 &middot; **Release:** IR2 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** JSON/YAMl Files &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -401,7 +402,7 @@ Comparison exercise undertaken in swagger 1.2 vs Data Catalogue 5.2.1
 
 ### DIN-263: Swagger Alignment to DES-138
 
-**Raised:** 21/04/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 21/04/2023 &middot; **Release:** IR2 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** JSON/YAMl Files &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -416,7 +417,7 @@ Swagger and Data Catalogue aligned to String 2 for DI-122
 
 ### DIN-267: RegX Validation Issue
 
-**Raised:** 02/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 02/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** JSON/YAMl Files &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -431,7 +432,7 @@ Swagger v1.2 has been updated accordingly
 
 ### DIN-269: Swagger Alignment to DES-138
 
-**Raised:** 03/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 03/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** MHHSP-DES138-Interface Catalogue &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -457,7 +458,7 @@ Inconsistent labelling – eg Proposed vs Prospective / Consent vs Consent Granu
 
 ### DIN-271: Swagger Alignment to DES-138
 
-**Raised:** 10/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 10/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -472,7 +473,7 @@ Swagger 1.2 updated so all SO and S1 blocks are mandatory as per DES-138
 
 ### DIN-273: New MSN Data Type
 
-**Raised:** 10/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 10/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** MHHSP-DES138-Interface Catalogue &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -487,7 +488,7 @@ New Data Type created in Swagger v1.2
 
 ### DIN-274: Swagger Alignment to DES-138
 
-**Raised:** 10/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 10/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** MHHSP-DES138-Interface Catalogue &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -503,7 +504,7 @@ Note:All DI's upsated except DI-076 has not required a changed. Other DI chnages
 
 ### DIN-275: Swagger Alignment to DES-138
 
-**Raised:** 10/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 10/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** MHHSP-DES138-Interface Catalogue &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -518,7 +519,7 @@ All additional info data items set to len 2000 in Swagger v1.2, DES138 DI-093/12
 
 ### DIN-276: Data Classifications
 
-**Raised:** 10/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 10/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** MHHSP-DES138-Interface Catalogue &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -533,7 +534,7 @@ Data Classifications added in v5.2.1 where previously there was no entry ( Colum
 
 ### DIN-277: Data Owners in Data Catalouge
 
-**Raised:** 10/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 10/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** MHHSP-DES138-Interface Catalogue &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -548,7 +549,7 @@ Metering Service added as Authoritative Source and MHHS Owner in v5.2.1 of DES13
 
 ### DIN-283: ID Capitalisation
 
-**Raised:** 16/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 16/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -563,7 +564,7 @@ All JSON names now have capitalised ID fields for Swagger 1.2.
 
 ### DIN-308: S0 Block required property
 
-**Raised:** 23/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 23/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -578,7 +579,7 @@ Update made to Swagger for all Interfaces to mark 3 fields in the S0 block as ma
 
 ### DIN-309: Swagger Alignment to DES-138
 
-**Raised:** 23/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 23/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -593,7 +594,7 @@ Update made to Swagger to align with DES-138 (DIP Transaction ID min length remo
 
 ### DIN-311: Swagger Alignment to DES-138
 
-**Raised:** 23/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 23/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -608,7 +609,7 @@ Updates made to DES-138 for Length alignment to 60. Updates to Swagger to remove
 
 ### DIN-313: Swagger Alignment to DES-138
 
-**Raised:** 23/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 23/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -623,7 +624,7 @@ Update made to Swagger to align with DES-138 (renamed to Sender Timestamp)
 
 ### DIN-314: Swagger Alignment to DES-138
 
-**Raised:** 23/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 23/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -638,7 +639,7 @@ Update made to Swagger to align with DES-138 (Publication ID Min Length now 7, n
 
 ### DIN-315: Swagger Alignment to DES-138
 
-**Raised:** 23/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 23/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -653,7 +654,7 @@ Update made to Swagger to align with DES-138 (DIP Correlation ID has no min leng
 
 ### DIN-319: Swagger Alignment to DES-138
 
-**Raised:** 24/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 24/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -668,7 +669,7 @@ Update made to Swagger to align with DES-138 (Event Code marked as required)
 
 ### DIN-322: Swagger Alignment to DES-138
 
-**Raised:** 24/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 24/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -683,7 +684,7 @@ Update made to Swagger to align with DES-138 (Incoming supplier MPIDs min / max 
 
 ### DIN-323: Swagger Alignment to DES-138
 
-**Raised:** 24/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 24/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -698,7 +699,7 @@ Update made to Swagger to align with DES-138 (Outgoing supplier MPIDs min / max 
 
 ### DIN-337: Swagger alignment to DES-138
 
-**Raised:** 26/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 26/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -713,7 +714,7 @@ Updated R0 - Response in Swagger to align with DES-138
 
 ### DIN-344: Swagger Alignment to DES-138
 
-**Raised:** 26/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 26/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -728,7 +729,7 @@ Updated Swagger to align with DES-138. Current Metering Service MPID Length remo
 
 ### DIN-345: Swagger Alignment to DES-138
 
-**Raised:** 26/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 26/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -743,7 +744,7 @@ Updated Swagger to align with DES-138. DUOS Min Length removed.
 
 ### DIN-347: Swagger Alignment to DES-138
 
-**Raised:** 26/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 26/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -758,7 +759,7 @@ Updated Swagger to align with DES-138
 
 ### DIN-348: IF002 correction
 
-**Raised:** 26/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 26/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -773,7 +774,7 @@ Updated Swagger to be an Integer (1), Min of 1, Max of 1, example of 5. This now
 
 ### DIN-350: Swagger Alignment to DES-138
 
-**Raised:** 30/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 30/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -788,7 +789,7 @@ Updated Swagger to align with DES-138 (Postcode removal, mandatory modified mete
 
 ### DIN-351: Swagger Alignment to DES-138
 
-**Raised:** 30/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 30/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -803,7 +804,7 @@ Updated Swagger to align with DES-138
 
 ### DIN-353: Swagger Alignment to DES-138
 
-**Raised:** 30/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 30/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -818,7 +819,7 @@ Updated Swagger to align with DES-138 (Updated SSC Min Length to be 4)
 
 ### DIN-356: Swagger Alignment to DES-138
 
-**Raised:** 30/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 30/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -833,7 +834,7 @@ Updated Swagger to align with DES-138 (Updated consumptionAmendmentSupplierRefer
 
 ### DIN-357: Swagger Alignment to DES-138
 
-**Raised:** 30/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 30/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** RealCommonBlocks (inline)
 
 **Issue (as notified)**
@@ -848,7 +849,7 @@ Updated Swagger to align with DES-138 (Updated supplierConsumptionAmendmentReque
 
 ### DIN-358: Swagger Alignment to DES-138
 
-**Raised:** 30/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 30/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -863,7 +864,7 @@ Updated Swagger to align with DES-138 (Updated contractReferenceMeteringService 
 
 ### DIN-364: Swagger Alignment to DES-138
 
-**Raised:** 30/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 30/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -878,7 +879,7 @@ Updated Swagger to align with DES-138 (Updated so B066 is a mandatory for IF-035
 
 ### DIN-365: Swagger Alignment to DES-138
 
-**Raised:** 30/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 30/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -893,7 +894,7 @@ Updated Swagger to align with DES-138 (Updated min Length on commsHubGUID / GPF-
 
 ### DIN-366: Swagger Alignment to DES-138
 
-**Raised:** 30/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 30/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -908,7 +909,7 @@ Updated Swagger to align with DES-138 (Updated B032 custom block - SSC add min l
 
 ### DIN-367: Swagger Alignment to DES-138
 
-**Raised:** 30/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 30/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -923,7 +924,7 @@ Updated Swagger to align with DES-138 (Updated B032 Profile Class Swagger to be 
 
 ### DIN-368: Swagger Alignment to DES-138
 
-**Raised:** 30/05/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 30/05/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 and JSON/YAML &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -938,7 +939,7 @@ Updated Swagger to align with DES-138 (Updated B049 Swagger to align with DES-13
 
 ### DIN-374: Message Replay & Requeue functionality
 
-**Raised:** 02/06/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Design Ambiguous<br>
+**Raised:** 02/06/2023 &middot; **Release:** IR2 &middot; **Change type:** Design Ambiguous<br>
 **Artefacts:** E2E001, Swagger 1.2 and associated JSON/YAML documents &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -953,7 +954,7 @@ Updates to the E2E001 design document to provide detail on how the replay and re
 
 ### DIN-375: Interface webhook configuration
 
-**Raised:** 02/06/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Design Ambiguous<br>
+**Raised:** 02/06/2023 &middot; **Release:** IR2 &middot; **Change type:** Design Ambiguous<br>
 **Artefacts:** E2E001, Swagger 1.2 and associated JSON/YAML documents &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -968,7 +969,7 @@ Updates to the E2E001 design document to provide detail on how the webhook confi
 
 ### DIN-410: DI-487 definition incorrect for REP-002 on Swagger
 
-**Raised:** 14/06/2023 &middot; **Release:** Interim Release 2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 14/06/2023 &middot; **Release:** IR2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2 &middot; **Related:** DI-487 &middot; **Cited in specs:** DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -983,7 +984,7 @@ DI-487 updated in Swagger 1.2 to align with Interface specification for REP-002
 
 ### DIN-447: Conditional Mandatory not applied in Swagger correctly
 
-**Raised:** 21/06/2023 &middot; **Release:** Interim Release 3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 21/06/2023 &middot; **Release:** IR3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.3 &middot; **Cited in specs:** Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -998,7 +999,7 @@ In Swagger 1.3, updated IF-041-CustomBlock: The field B065List and B064List will
 
 ### DIN-448: Mandatory fields not applied correctly in S1 block
 
-**Raised:** 21/06/2023 &middot; **Release:** Interim Release 3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 21/06/2023 &middot; **Release:** IR3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.3 &middot; **Cited in specs:** RealCommonBlocks (inline)
 
 **Issue (as notified)**
@@ -1013,7 +1014,7 @@ Updated Swagger 1.3 to align properties and required sections so that fields are
 
 ### DIN-456: Swagger Correction - DI-844
 
-**Raised:** 23/06/2023 &middot; **Release:** Interim Release 3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 23/06/2023 &middot; **Release:** IR3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.3 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1026,7 +1027,7 @@ Corrected x2 invalid referenced to "AssignedMRDRequestEffectiveFromDate" should 
 
 ### DIN-460: PIF-019 structure & Principle -&gt; Principal
 
-**Raised:** 26/06/2023 &middot; **Release:** Interim Release 3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 26/06/2023 &middot; **Release:** IR3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** MHHSP-DES138-Interface Catalogue Swagger 1.3 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1043,7 +1044,7 @@ Spelling mistake corrected in Data Catalogue, IF-019, IF-020. Note YAML name als
 
 ### DIN-461: Misalignment between DES-138 and Swagger for DIP Connection Provider ID
 
-**Raised:** 26/06/2023 &middot; **Release:** Interim Release 3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 26/06/2023 &middot; **Release:** IR3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.3 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1058,7 +1059,7 @@ Updated Swagger 1.3 so DI-996 in S1 block (Connection Provider DIP ID) is Option
 
 ### DIN-463: No ability de-register from receiving Status messages in Swagger
 
-**Raised:** 27/06/2023 &middot; **Release:** Interim Release 3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 27/06/2023 &middot; **Release:** IR3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.3 &middot; **Cited in specs:** SubmitEvents 1.3
 
 **Issue (as notified)**
@@ -1075,7 +1076,7 @@ Updated so that all of the Interfaces accept the same 4 security headers require
 
 ### DIN-464: Clarity required on values expected for /dip-channel/{id} for submitEvents on Swagger
 
-**Raised:** 27/06/2023 &middot; **Release:** Interim Release 3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 27/06/2023 &middot; **Release:** IR3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.3 &middot; **Cited in specs:** SubmitEvents 1.3; SubmitEvents (inline)
 
 **Issue (as notified)**
@@ -1092,7 +1093,7 @@ Updated to remove PublicationConfig and RestConfig in favour of a single config 
 
 ### DIN-471: Update to REP-003 in ERI011B - ECS Reports External
 
-**Raised:** 30/06/2023 &middot; **Release:** Interim Release 3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 30/06/2023 &middot; **Release:** IR3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** ERI021 -ECS Reports External Swagger 1.3 &middot; **Cited in specs:** ECS-CommonBlocks (inline)
 
 **Issue (as notified)**
@@ -1107,7 +1108,7 @@ Updated R019 parent to R017 for REP-003 in ERI011B - ECS Reports External. Swagg
 
 ### DIN-476: Inconsistency between enum fields and nullable definition
 
-**Raised:** 03/07/2023 &middot; **Release:** Interim Release 3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 03/07/2023 &middot; **Release:** IR3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.3 &middot; **Cited in specs:** DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -1152,7 +1153,7 @@ The Data Types affected / updated as follows:
 
 ### DIN-478: IF-021 max number of days of consumption data
 
-**Raised:** 03/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Data interface correction<br>
+**Raised:** 03/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES-138 and Swagger 1.4 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1171,7 +1172,7 @@ DES138 also updated to aligned with the above changes for IF-021.
 
 ### DIN-481: REP-003 inconsistency between DES-138
 
-**Raised:** 06/07/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Reporting correction<br>
+**Raised:** 06/07/2023 &middot; **Release:** IR5 &middot; **Change type:** Reporting correction<br>
 **Artefacts:** "MHHSP - ERI011B - ECS Reports - External v5.2 MHHSP - ERI011A - ECS Reports - Internal v5.2" Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1204,7 +1205,7 @@ The objection has been removed.
 
 ### DIN-485: Unable to identify Recipient on DELETE and some POST methods
 
-**Raised:** 10/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Design Ambiguous<br>
+**Raised:** 10/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Design Ambiguous<br>
 **Artefacts:** E2E001 E2E Architecture Document Swagger 1.4 &middot; **Cited in specs:** SubmitEvents 1.4
 
 **Issue (as notified)**
@@ -1220,7 +1221,7 @@ Design changes required to Swagger 1.4 to support updates to API endpoints for D
 
 ### DIN-487: Clarity on schema vs data validation failures, with updated examples.
 
-**Raised:** 11/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Design Ambiguous<br>
+**Raised:** 11/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Design Ambiguous<br>
 **Artefacts:** E2E001 E2E Architecture Document Swagger 1.4 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1235,7 +1236,7 @@ In section 4.4.4.2, there are some examples that incorrectly return a 207 when t
 
 ### DIN-488: Correct Reporting Cat vs Swagger
 
-**Raised:** 11/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Data interface correction<br>
+**Raised:** 11/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.4 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1250,7 +1251,7 @@ Reinstated DI-484 "Settlement Period Duration" and added into R Groups as requir
 
 ### DIN-490: Level 1 validation clarity for POST /statusmessage be the same as for POST /dip-channel/{id}
 
-**Raised:** 11/07/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Design Ambiguous<br>
+**Raised:** 11/07/2023 &middot; **Release:** IR5 &middot; **Change type:** Design Ambiguous<br>
 **Artefacts:** E2E001 E2E Architecture Document Swagger 1.5 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1266,7 +1267,7 @@ This issue affects both the http delete operations. Easy to fix, same fix as the
 
 ### DIN-503: S1.senderUniqueReference interface component is too small to identify the message interface
 
-**Raised:** 13/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Design Ambiguous<br>
+**Raised:** 13/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Design Ambiguous<br>
 **Artefacts:** DES-138-interface catalogue, E2E001 E2E Architecture document and Swagger 1.4 &middot; **Cited in specs:** DataTypes 1.4
 
 **Issue (as notified)**
@@ -1281,7 +1282,7 @@ Update any Data Items that utilise InterfaceID to align with the enumeration of 
 
 ### DIN-505: DUoS Tariff ID to hold values from 1-3 in length
 
-**Raised:** 13/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Data interface correction<br>
+**Raised:** 13/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138-InterfaceCatalogue Swagger 1.4 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1296,7 +1297,7 @@ Update DUoS Tariff ID to hold values from 1 to 3 in length in Swagger and Interf
 
 ### DIN-510: Properties on block B047
 
-**Raised:** 18/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Data Interface correction<br>
+**Raised:** 18/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Data Interface correction<br>
 **Artefacts:** DES138-InterfaceCatalogue &middot; **Cited in specs:** RealCommonBlocks 1.4
 
 **Issue (as notified)**
@@ -1319,7 +1320,7 @@ Swagger 1.4 has been updated to align for the approrpiate blocks above to ensure
 
 ### DIN-512: Amendments to Swagger and ECS data catalogue REP-002
 
-**Raised:** 18/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Data Interface correction<br>
+**Raised:** 18/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Data Interface correction<br>
 **Artefacts:** Swagger 1.4 &middot; **Cited in specs:** DataCatalogue 1.4
 
 **Issue (as notified)**
@@ -1334,7 +1335,7 @@ Swagger 1.4 updated to ensure DI-345 DUoS Tariff ID aligns with ECS Data Catalog
 
 ### DIN-513: Custom block correction REP-002
 
-**Raised:** 18/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Data Interface correction<br>
+**Raised:** 18/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Data Interface correction<br>
 **Artefacts:** Swagger 1.4 &middot; **Cited in specs:** RealCommonBlocks 1.4
 
 **Issue (as notified)**
@@ -1349,7 +1350,7 @@ Swagger 1.4 updated for REP-002 custom block to fix typo from tarrifCharacterist
 
 ### DIN-514: Amendments to Swagger and ECS data catalogue REP-002a
 
-**Raised:** 18/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Data Interface correction<br>
+**Raised:** 18/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Data Interface correction<br>
 **Artefacts:** Swagger 1.4 &middot; **Cited in specs:** DataCatalogue 1.4
 
 **Issue (as notified)**
@@ -1364,7 +1365,7 @@ Swagger 1.4 updated to ensure DI-345 DUoS Tariff ID aligns with ECS Data Catalog
 
 ### DIN-515: Custom block correction REP-002a
 
-**Raised:** 18/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Data Interface correction<br>
+**Raised:** 18/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Data Interface correction<br>
 **Artefacts:** Swagger 1.4 &middot; **Cited in specs:** RealCommonBlocks 1.4
 
 **Issue (as notified)**
@@ -1379,7 +1380,7 @@ Swagger 1.4 updated for REP-002 custom block to fix typo from tarrifCharacterist
 
 ### DIN-516: Update DI-300 with Minimum value REP-003
 
-**Raised:** 18/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Data Interface correction<br>
+**Raised:** 18/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Data Interface correction<br>
 **Artefacts:** Swagger 1.4 &middot; **Cited in specs:** DataCatalogue 1.4
 
 **Issue (as notified)**
@@ -1394,7 +1395,7 @@ DI-300 updated in Swagger 1.4 with a minimum value of 100 as per ECS data catalo
 
 ### DIN-519: Max value change in swagger for DI-496
 
-**Raised:** 18/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Data Interface correction<br>
+**Raised:** 18/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Data Interface correction<br>
 **Artefacts:** Swagger 1.4 &middot; **Cited in specs:** DataCatalogue 1.4
 
 **Issue (as notified)**
@@ -1409,7 +1410,7 @@ DI-496 in Swagger 1.4 updated to have a Max value of 48
 
 ### DIN-530: Wrong data item referenced in swagger
 
-**Raised:** 18/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Swagger<br>
+**Raised:** 18/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Swagger<br>
 **Artefacts:** Swagger 1.4 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1424,7 +1425,7 @@ Swagger 1.4 has BM Unit Allocated Demand Disconnection Volume (DI-241) in R022
 
 ### DIN-532: Wrong data item referenced in swagger
 
-**Raised:** 18/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Swagger<br>
+**Raised:** 18/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Swagger<br>
 **Artefacts:** Swagger 1.4 &middot; **Cited in specs:** DataCatalogue 1.4; RealCommonBlocks 1.4
 
 **Issue (as notified)**
@@ -1439,7 +1440,7 @@ Updated Swagger 1.4 so that R022 references DI-946 (SettlementPeriod) rather tha
 
 ### DIN-544: Level 4 Validation - Multiple response codes
 
-**Raised:** 19/07/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Design Ambiguous<br>
+**Raised:** 19/07/2023 &middot; **Release:** IR5 &middot; **Change type:** Design Ambiguous<br>
 **Artefacts:** E2E001 E2E Architecture Document Swagger 1.5 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1454,7 +1455,7 @@ This will require updates to the E2E design document to make Level 2 and 4 respo
 
 ### DIN-546: Incorrect data item referenced in swagger- REP004
 
-**Raised:** 20/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Swagger<br>
+**Raised:** 20/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Swagger<br>
 **Artefacts:** Swagger 1.4 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1469,7 +1470,7 @@ Updated Swagger 1.4 so that R026 references DI-946 (SettlementPeriod) rather tha
 
 ### DIN-547: Missing data item in swagger
 
-**Raised:** 20/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Swagger<br>
+**Raised:** 20/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Swagger<br>
 **Artefacts:** Swagger 1.4 &middot; **Cited in specs:** DataCatalogue 1.4; RealCommonBlocks 1.4
 
 **Issue (as notified)**
@@ -1484,7 +1485,7 @@ Updated Swagger 1.4 to include DI-327 (Deemed Supplier Take). Updated R026 to in
 
 ### DIN-552: UTF-8 Encoding for JSON
 
-**Raised:** 20/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Design Ambiguous<br>
+**Raised:** 20/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Design Ambiguous<br>
 **Artefacts:** E2E001 E2E Architecture Document Swagger 1.4 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1499,7 +1500,7 @@ Add UTF-8 as the JSON encoding required in the E2E001 design document, creating 
 
 ### DIN-559: Clarification of Appointment Scenario Code (Linked MPANs)
 
-**Raised:** 24/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Design Clarificarion<br>
+**Raised:** 24/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Design Clarificarion<br>
 **Artefacts:** DES138-InterfaceCatalogue Swagger 1.4 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1518,7 +1519,7 @@ ALG added as allowable value in DI-800 ( Data Catalogue and Swagger )
 
 ### DIN-564: Mandatory Nullable on Swagger
 
-**Raised:** 17/07/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Design Ambiguous<br>
+**Raised:** 17/07/2023 &middot; **Release:** IR5 &middot; **Change type:** Design Ambiguous<br>
 **Artefacts:** Swagger 1.5 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1535,7 +1536,7 @@ Need to update Swagger implementation so mandatory nullable is treated consisten
 
 ### DIN-567: Mismatch between Swagger YAML definition in DES-138 and Swagger 1.4 - Swagger Incorrect
 
-**Raised:** 25/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Design Ambiguous<br>
+**Raised:** 25/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Design Ambiguous<br>
 **Artefacts:** Swagger 1.4 &middot; **Cited in specs:** RealCommonBlocks 1.4
 
 **Issue (as notified)**
@@ -1550,7 +1551,7 @@ Need to update mismatch between Swagger YAML definition in DES-138 and Swagger 1
 
 ### DIN-571: Inconsistency for DI-980 Response Message(s)
 
-**Raised:** 27/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Supporting Docs<br>
+**Raised:** 27/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Supporting Docs<br>
 **Artefacts:** Swagger 1.4 &middot; **Cited in specs:** RealCommonBlocks 1.4
 
 **Issue (as notified)**
@@ -1571,7 +1572,7 @@ I have updated Swagger 1.4 so that DI-980 definition is applied consistently for
 
 ### DIN-577: DT-983 and DT-000 are missing IF-040 / PUB-040
 
-**Raised:** 27/07/2023 &middot; **Release:** Interim Release 4 &middot; **Change type:** Supporting Docs<br>
+**Raised:** 27/07/2023 &middot; **Release:** IR4 &middot; **Change type:** Supporting Docs<br>
 **Artefacts:** Swagger 1.4 &middot; **Cited in specs:** DataTypes 1.4
 
 **Issue (as notified)**
@@ -1586,7 +1587,7 @@ Need to update Swagger to include IF-040 and PUB-040 in DT-000 and DT-983. I’v
 
 ### DIN-587: Mis-alignment between R0 mandatory in Swagger vs DES-138
 
-**Raised:** 01/08/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Clarification<br>
+**Raised:** 01/08/2023 &middot; **Release:** IR5 &middot; **Change type:** Clarification<br>
 **Artefacts:** Swagger 1.5 &middot; **Cited in specs:** Interfaces-EventCodes 1.5
 
 **Issue (as notified)**
@@ -1601,7 +1602,7 @@ In DES-138 in the following interfaces, R0 is marked as mandatory, but not manda
 
 ### DIN-602: Add Interface, Event Code enumeration to Swagger for interface blocks
 
-**Raised:** 08/08/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Improved error trapping at interface<br>
+**Raised:** 08/08/2023 &middot; **Release:** IR5 &middot; **Change type:** Improved error trapping at interface<br>
 **Artefacts:** Swagger 1.5 &middot; **Cited in specs:** Interfaces-EventCodes 1.5; Interfaces-EventCodes (inline); SubmitEvents 1.5
 
 **Issue (as notified)**
@@ -1616,7 +1617,7 @@ Update the swagger for the majority of interfaces where different event codes re
 
 ### DIN-603: Clarity on A0 block being removed
 
-**Raised:** 09/08/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Design Ambiguous<br>
+**Raised:** 09/08/2023 &middot; **Release:** IR5 &middot; **Change type:** Design Ambiguous<br>
 **Artefacts:** E2E001 E2E Architecture Document Swagger 1.5 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1631,7 +1632,7 @@ Update Section 4.2.1 of E2E001 figure 4 so that this shows A0 not being removed
 
 ### DIN-604: Clarity on B066 mandatory on IF-035
 
-**Raised:** 09/08/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 09/08/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.5 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1646,7 +1647,7 @@ Update B066 block in IF-035 to mandatory where event code DCC-MDR Outcome Swagge
 
 ### DIN-625: B092 should also be an array to allow MPRS to populate multiple rejections
 
-**Raised:** 18/08/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 18/08/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** MHHSP-DES138-Interface Catalogue Swagger 1.5 &middot; **Related:** DI-210 &middot; **Cited in specs:** Interfaces-EventCodes 1.5
 
 **Issue (as notified)**
@@ -1661,7 +1662,7 @@ Consider breaking out DI-980 into an array in B092 block of IF-035. Block B099 a
 
 ### DIN-635: Status Code needs tidying in StandardResponseBodyType
 
-**Raised:** 04/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 04/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1676,7 +1677,7 @@ Simple update
 
 ### DIN-637: Data Catalogue items incorrectly use maximum and minimum
 
-**Raised:** 04/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Dat Interface correction<br>
+**Raised:** 04/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Dat Interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** DataCatalogue 1.5; DataTypes 1.5
 
 **Issue (as notified)**
@@ -1691,7 +1692,7 @@ Update swagger so that maxLength and minLength are used instead of maximum and m
 
 ### DIN-639: DI-138-Customer-Direct-Contract-Data-Service-DIP-ID & DI-140-Customer-Direct-Contract-Metering-Service-DIP-ID to be nullable
 
-**Raised:** 04/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 04/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** DataCatalogue 1.5
 
 **Issue (as notified)**
@@ -1706,7 +1707,7 @@ Update swagger so that DI-138-Customer-Direct-Contract-Data-Service-DIP-ID & DI-
 
 ### DIN-640: Custom Block: B022, Field: Metering Point Postcode. Interface Catalogue specifies CMO as ‘M’ for IF-018, all other interfaces specify CMO as ‘O’.
 
-**Raised:** 05/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 05/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** MHHSP-DES138-Interface Catalogue &middot; **Cited in specs:** RealCommonBlocks 1.5
 
 **Issue (as notified)**
@@ -1723,7 +1724,7 @@ Update DES138 so that all versions of B022 are the same and fields marked as opt
 
 ### DIN-641: Custom Block: B022, Field: Metering Point Postcode. Interface Catalogue specifies no min length, but min length of 6 specified in Swagger.
 
-**Raised:** 05/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 05/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** swagger &middot; **Cited in specs:** DataTypes 1.5; RealCommonBlocks 1.5
 
 **Issue (as notified)**
@@ -1738,7 +1739,7 @@ Update swagger to align minlength removed from DT007(N)
 
 ### DIN-643: B029 Fields marked as mandatory
 
-**Raised:** 05/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 05/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** MHHSP-DES138-Interface Catalogue Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1753,7 +1754,7 @@ Update DES138 & swagger
 
 ### DIN-644: DI-122 Profile Class has a minLength of 2 in Swagger.
 
-**Raised:** 05/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 05/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** DataCatalogue 1.5
 
 **Issue (as notified)**
@@ -1768,7 +1769,7 @@ Update swagger DI-122 Profile Class to minLength =2 in swagger
 
 ### DIN-646: DT-002N-MPAN requires a minLength of 13
 
-**Raised:** 05/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 05/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** DataTypes 1.5
 
 **Issue (as notified)**
@@ -1783,7 +1784,7 @@ Update DT-002N-MPAN to min length & max length 13 in swagger
 
 ### DIN-647: Replace reportId with interfaceId in the ECS reports
 
-**Raised:** 06/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Reporting correction<br>
+**Raised:** 06/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Reporting correction<br>
 **Artefacts:** MHHSP - ERI011B - ECS Reports - External Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.5
 
 **Issue (as notified)**
@@ -1798,7 +1799,7 @@ Update swagger & MHHSP - ERI011B - ECS Reports - External v5.4
 
 ### DIN-648: DI-496 data item
 
-**Raised:** 06/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Reporting correction<br>
+**Raised:** 06/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Reporting correction<br>
 **Artefacts:** MHHSP - ERI011B - ECS Reports - External MHHSP - ERI011A - ECS Reports - Internal Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -1813,7 +1814,7 @@ All settlements reports will be in clock time and can have 46, 48 or 50 Settleme
 
 ### DIN-650: Introduction of Compressed Payloads into DIP Messages
 
-**Raised:** 06/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 06/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.5 MHHSP - ERI011A - ECS Reports - Internal &middot; **Cited in specs:** ECS-Reports 1.5; Interfaces-EventCodes 1.5; SubmitEvents 1.5
 
 **Issue (as notified)**
@@ -1850,7 +1851,7 @@ A covering statement has been included within the Introduction tab of ECS report
 
 ### DIN-652: DI-091-Number-Of-Displayed-Register-Digits update in DES138 to reflect the range 0-9
 
-**Raised:** 07/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 07/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138 - Interface Doc &middot; **Cited in specs:** DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -1865,7 +1866,7 @@ Update DI-091 in the data catalogue to have the correct min (0)/ max(9) values
 
 ### DIN-653: MO block removed from IF-047
 
-**Raised:** 07/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 07/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.5
 
 **Issue (as notified)**
@@ -1880,7 +1881,7 @@ M0 block removed from IF-047
 
 ### DIN-654: DI-130 RMP and DI-131 MP status maxlength
 
-**Raised:** 07/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 07/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.5 &middot; **Cited in specs:** DataCatalogue 1.5
 
 **Issue (as notified)**
@@ -1895,7 +1896,7 @@ Max length updated to 1 in Swagger for DI-130 RMP and DI-131 MP status
 
 ### DIN-655: Add a set no additional properties to false
 
-**Raised:** 08/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 08/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.5 &middot; **Cited in specs:** ECS-Reports 1.5; Interfaces-EventCodes 1.5; RealCommonBlocks 1.5
 
 **Issue (as notified)**
@@ -1910,7 +1911,7 @@ Add "additionalProperties: false" to all schema objects in swagger so that no ad
 
 ### DIN-656: All S1 properties to be mandatory
 
-**Raised:** 11/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 11/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.5 MHHSP-DES138-Interface Catalogue &middot; **Cited in specs:** RealCommonBlocks 1.5
 
 **Issue (as notified)**
@@ -1925,7 +1926,7 @@ Ensure all S1 properties are mandatory nullable as per DES-138 in Swagger 1.5
 
 ### DIN-659: Update REP007
 
-**Raised:** 12/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Design Ambiguous<br>
+**Raised:** 12/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Design Ambiguous<br>
 **Artefacts:** Swagger 1.5 &middot; **Cited in specs:** ECS-Reports 1.5
 
 **Issue (as notified)**
@@ -1938,7 +1939,7 @@ Update REP007 to include blocks R007
 
 ### DIN-662: Update Sort Code and Account Number validation
 
-**Raised:** 14/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 14/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.5 MHHSP-ERI011B- ECS Reports &middot; **Cited in specs:** DataTypes 1.5
 
 **Issue (as notified)**
@@ -1953,7 +1954,7 @@ DT-035-Sortcode and DT-035-Bank Acount Number have incorrect min / max Lengths. 
 
 ### DIN-663: There are missing regular expressions that would improve the swagger schema validation
 
-**Raised:** 14/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 14/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.5 &middot; **Cited in specs:** DataTypes 1.5
 
 **Issue (as notified)**
@@ -1971,7 +1972,7 @@ DT-027 MPID
 
 ### DIN-666: Data Type / Data Type Reference inconsistencies in DES-138.
 
-**Raised:** 15/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 15/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.5 MHHSP-DES138-Interface Catalogue &middot; **Cited in specs:** DataCatalogue 1.5
 
 **Issue (as notified)**
@@ -2019,7 +2020,7 @@ IF-024, B058, DI-152, Swagger updated so Data Type is DT-016 to align with DES-1
 
 ### DIN-667: Mandatory / Optional blocks inconsistencies between DES-138 & Swagger
 
-**Raised:** 16/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 16/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.5 MHHSP-DES138-Interface Catalogue &middot; **Cited in specs:** RealCommonBlocks 1.5
 
 **Issue (as notified)**
@@ -2039,7 +2040,7 @@ IF-013, B049, DI-161 is Optional in Swagger and has been updated to be Mandatory
 
 ### DIN-668: Nullable / Optional Data Type / property inconsistencies between DES-138 & Swagger
 
-**Raised:** 17/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 17/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.5 MHHSP-DES138-Interface Catalogue &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2063,7 +2064,7 @@ DI-023, DI-026 update DES-138 so value is Mandatory nullable to align with Swagg
 
 ### DIN-669: Min / Max Values inconsistencies between DES-138 & Swagger
 
-**Raised:** 18/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 18/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.5 MHHSP-DES138-Interface Catalogue &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2095,7 +2096,7 @@ DI-081 update DES-138 to have a min of 30 to align with Swagger.
 
 ### DIN-670: Unclear whether webhook URL's accept ports
 
-**Raised:** 15/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 15/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.5 E2E001 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2111,7 +2112,7 @@ E2E001 Section 4.5 updated
 
 ### DIN-672: B033 has 9 required fields, but only available. Naming is also inconsistent for some of the required fields that do not exist.
 
-**Raised:** 19/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 19/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.5 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2127,7 +2128,7 @@ Fix any values in Swagger than do not align with required fields and ensure numb
 
 ### DIN-673: Floating Point number regexes
 
-**Raised:** 21/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 21/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.5 &middot; **Cited in specs:** DataTypes 1.5
 
 **Issue (as notified)**
@@ -2142,7 +2143,7 @@ Update regex patterns for the following data types: DT-016, DT-022, DT-023, DT-0
 
 ### DIN-677: Additional information added to IF-020 for Linked MPANs
 
-**Raised:** 26/09/2023 &middot; **Release:** Interim Release 5 &middot; **Change type:** Data interface correction<br>
+**Raised:** 26/09/2023 &middot; **Release:** IR5 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** MHHSP-DES138-Interface Catalogue Swagger 1.5 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2157,7 +2158,7 @@ Agreed with SCS, for Import / Export Events ONLY, to add in the blocks that are 
 
 ### DIN-680: Update to DI-322/DI-323 MHHS data type
 
-**Raised:** 27/09/2023 &middot; **Release:** Interim Release 6 &middot; **Change type:** Reporting correction<br>
+**Raised:** 27/09/2023 &middot; **Release:** IR6 &middot; **Change type:** Reporting correction<br>
 **Artefacts:** MHHSP - ERI011B - ECS Reports - External MHHSP - ERI011A - ECS Reports - Internal Swagger &middot; **Cited in specs:** DataCatalogue 1.6; DataTypes 1.6; DataTypes (inline)
 
 **Issue (as notified)**
@@ -2174,7 +2175,7 @@ Data types have been updated to a String 20(±9.9).
 
 ### DIN-684: Addition of REP-003A
 
-**Raised:** 03/10/2023 &middot; **Release:** Interim Release 6 &middot; **Change type:** Reporting correction<br>
+**Raised:** 03/10/2023 &middot; **Release:** IR6 &middot; **Change type:** Reporting correction<br>
 **Artefacts:** MHHSP - ERI011B - ECS Reports - External Swagger &middot; **Cited in specs:** DataTypes 1.6; DataTypes (inline); ECS-CommonBlocks (inline); ECS-Reports 1.6; Interfaces-EventCodes 1.6; Interfaces-EventCodes (inline); RealCommonBlocks 1.6; SubmitEvents 1.6
 
 **Issue (as notified)**
@@ -2196,7 +2197,7 @@ Inclusion of MHHS-REP-003A to the ECS reports. Swagger has been updated to align
 
 ### DIN-689: Minor updates to DES138/Swagger for Sims& Ems audit
 
-**Raised:** 05/10/2023 &middot; **Release:** Interim Release 5.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 05/10/2023 &middot; **Release:** IR5.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138 Swagger &middot; **Cited in specs:** DataCatalogue (inline); RealCommonBlocks (inline)
 
 **Issue (as notified)**
@@ -2211,7 +2212,7 @@ Incorporate differences between DES138 & swagger from sims & ems audit
 
 ### DIN-694: Update IF-007-EnergisationStatusChange event code
 
-**Raised:** 06/10/2023 &middot; **Release:** Interim Release 5.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 06/10/2023 &middot; **Release:** IR5.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.5.1; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -2224,7 +2225,7 @@ Update event code [EnergisationStatusFailure] to [EnergisationStatusChange] for 
 
 ### DIN-696: IF-018 mandatory blocks for Energy Direction & NUM Indicatory
 
-**Raised:** 06/10/2023 &middot; **Release:** Interim Release 5.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 06/10/2023 &middot; **Release:** IR5.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.5.1; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -2239,7 +2240,7 @@ Add B023 in IF-018-EnergyDirection and IF-018-MUMIndicator
 
 ### DIN-697: Add required fields to IF-023
 
-**Raised:** 06/10/2023 &middot; **Release:** Interim Release 5.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 06/10/2023 &middot; **Release:** IR5.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.5.1; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -2252,7 +2253,7 @@ Add required field to custom block in IF-023
 
 ### DIN-698: Add required field to IF-040
 
-**Raised:** 06/10/2023 &middot; **Release:** Interim Release 5.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 06/10/2023 &middot; **Release:** IR5.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -2265,7 +2266,7 @@ Add B059 to required field in IF-040
 
 ### DIN-699: IF-036 DSAppActive optional B068 block
 
-**Raised:** 06/10/2023 &middot; **Release:** Interim Release 5.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 06/10/2023 &middot; **Release:** IR5.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -2278,7 +2279,7 @@ Remove B068 from required fields for IF-036 DSAppActive
 
 ### DIN-700: Recipient ID specified twice in replay/requeue API
 
-**Raised:** 09/10/2023 &middot; **Release:** Interim Release 5.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 09/10/2023 &middot; **Release:** IR5.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** SubmitEvents 1.5.1
 
 **Issue (as notified)**
@@ -2293,7 +2294,7 @@ Remove recipient id from request body (in the MessageRequest object) of API call
 
 ### DIN-708: IF-004 B093 block is mandatory
 
-**Raised:** 09/10/2023 &middot; **Release:** Interim Release 5.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 09/10/2023 &middot; **Release:** IR5.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2308,7 +2309,7 @@ Update IF-004 B093 block to mandatory
 
 ### DIN-709: IF-021 and IF-014 custom block differences
 
-**Raised:** 09/10/2023 &middot; **Release:** Interim Release 6 &middot; **Change type:** Data interface correction<br>
+**Raised:** 09/10/2023 &middot; **Release:** IR6 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138, Swagger 1.6 &middot; **Cited in specs:** Interfaces-EventCodes 1.6; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -2323,7 +2324,7 @@ Aligned IF-014 to IF-021 so that multiple B045 blocks are not allowed
 
 ### DIN-710: IF-016 requires update to include IF-013 variant
 
-**Raised:** 09/10/2023 &middot; **Release:** Interim Release 6 &middot; **Change type:** Data interface correction<br>
+**Raised:** 09/10/2023 &middot; **Release:** IR6 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138, Swagger 1.6 &middot; **Cited in specs:** Interfaces-EventCodes 1.6; Interfaces-EventCodes (inline); SubmitEvents 1.6
 
 **Issue (as notified)**
@@ -2338,7 +2339,7 @@ At present in DES-138 only the IF-021/14 variants are described in the IF-016 da
 
 ### DIN-713: Rel 1.2.1 S1 updates in swagger
 
-**Raised:** 10/10/2023 &middot; **Release:** Interim Release 2.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 10/10/2023 &middot; **Release:** IR2.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES-138 Interface Catalogue Swagger 1.2.1 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2353,7 +2354,7 @@ Update sentTimestamp to senderTimestamp, senderRole to senderRoleID in S1 block
 
 ### DIN-714: Rel 1.2.1. B033 updates in swagger
 
-**Raised:** 10/10/2023 &middot; **Release:** Interim Release 2.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 10/10/2023 &middot; **Release:** IR2.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES-138 Interface Catalogue Swagger 1.2.1 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2368,7 +2369,7 @@ Update B033 remove meteringPointPostCode from B033
 
 ### DIN-715: Rel 1.2.1. D091 update
 
-**Raised:** 10/10/2023 &middot; **Release:** Interim Release 2.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 10/10/2023 &middot; **Release:** IR2.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES-138 Interface Catalogue Swagger 1.2.1 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2383,7 +2384,7 @@ Update DI-091-Number-Of-Displayed-Digits to maximum 9 and minimum 0 in the Swagg
 
 ### DIN-719: Update to DI-103 Configurable Register Id to min length of 1, max length of 2
 
-**Raised:** 11/10/2023 &middot; **Release:** Interim Release 5.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 11/10/2023 &middot; **Release:** IR5.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138, Swagger &middot; **Cited in specs:** DataCatalogue 1.5.1; DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -2398,7 +2399,7 @@ Updated Data Catalogue for DI-103 (Configurable Register ID) to Min length of 1 
 
 ### DIN-720: Update to DI-122 Profile Class to min length of 1, max length of 2
 
-**Raised:** 11/10/2023 &middot; **Release:** Interim Release 5.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 11/10/2023 &middot; **Release:** IR5.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138, Swagger &middot; **Cited in specs:** DataCatalogue 1.5.1; DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -2413,7 +2414,7 @@ Updated Data Catalogue for DI-122 (Profile Class) to Min length of 1 (from 2) an
 
 ### DIN-722: Remove Recipient Roles from A0.always object.
 
-**Raised:** 12/10/2023 &middot; **Release:** Interim Release 5.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 12/10/2023 &middot; **Release:** IR5.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** RealCommonBlocks 1.5.1; RealCommonBlocks (inline)
 
 **Issue (as notified)**
@@ -2428,7 +2429,7 @@ Update Swagger to remove Recipient Roles from A0.always
 
 ### DIN-723: OffPeakDeclarationProportion spelt on B097 spelt incorrect
 
-**Raised:** 12/10/2023 &middot; **Release:** Interim Release 5.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 12/10/2023 &middot; **Release:** IR5.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2443,7 +2444,7 @@ Updated spelling in Swagger so that 'OffPeakDeclarationProportion spelt 'OffPeak
 
 ### DIN-724: DT-000 Interface ID to include REP-002A & IF-004
 
-**Raised:** 12/10/2023 &middot; **Release:** Interim Release 5.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 12/10/2023 &middot; **Release:** IR5.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** DataTypes 1.5.1
 
 **Issue (as notified)**
@@ -2458,7 +2459,7 @@ Add REP-002B & IF-004 to the enumerated list for DT-000
 
 ### DIN-729: DI-838 to include null on the enum values
 
-**Raised:** 17/10/2023 &middot; **Release:** Interim Release 6 &middot; **Change type:** Data interface correction<br>
+**Raised:** 17/10/2023 &middot; **Release:** IR6 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.6 &middot; **Cited in specs:** DataCatalogue 1.6; DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -2473,7 +2474,7 @@ Updated Swagger DI-838 to ensure that null is a value in the enumerated list giv
 
 ### DIN-731: Swagger does not resolve ECS reports
 
-**Raised:** 18/10/2023 &middot; **Release:** Interim Release 6 &middot; **Change type:** Design Ambiguous<br>
+**Raised:** 18/10/2023 &middot; **Release:** IR6 &middot; **Change type:** Design Ambiguous<br>
 **Artefacts:** Swagger 1.6, ER1011B ECS Reports External &middot; **Cited in specs:** Interfaces-EventCodes 1.6; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -2488,7 +2489,7 @@ Added a field to each ECS payload that defines the structure of the correspondin
 
 ### DIN-745: DI-120 Additional Information should be mandatory nullable
 
-**Raised:** 27/10/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 27/10/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -2503,7 +2504,7 @@ Make DI-120 Additional Information Mandatory nullable in Swagger to align with D
 
 ### DIN-748: Schema Bug - DI-487-Total-Number-Energised-MPANs.maxLength
 
-**Raised:** 27/10/2023 &middot; **Release:** Interim Release 6 &middot; **Change type:** Data interface correction<br>
+**Raised:** 27/10/2023 &middot; **Release:** IR6 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.6 &middot; **Cited in specs:** DataCatalogue 1.6; DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -2518,7 +2519,7 @@ DI-487-Total-Number-Energised-MPANs maxLength attribute should be length as it i
 
 ### DIN-749: SchemaBug - DipMessage.payload is not a required property
 
-**Raised:** 27/10/2023 &middot; **Release:** Interim Release 6 &middot; **Change type:** Data interface correction<br>
+**Raised:** 27/10/2023 &middot; **Release:** IR6 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.6 &middot; **Cited in specs:** SubmitEvents 1.6; SubmitEvents (inline)
 
 **Issue (as notified)**
@@ -2533,7 +2534,7 @@ SchemaBug - DipMessage.payload is not a required property, therefore different p
 
 ### DIN-766: Clarity required on values expected for /dip-channel/{id} for submitEvents on Swagger
 
-**Raised:** 07/11/2023 &middot; **Release:** Interim Release 2.2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 07/11/2023 &middot; **Release:** IR2.2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger 1.2.2 &middot; **Related:** DIN-464 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2550,7 +2551,7 @@ Updated to remove PublicationConfig and RestConfig in favour of a single config 
 
 ### DIN-767: Swagger incorrect for IF-043
 
-**Raised:** 13/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 13/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138 Swagger &middot; **Related:** DIN-772 &middot; **Cited in specs:** Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -2565,7 +2566,7 @@ Update IF-043 so that it uses the required property name is ‘CustomBlock’ bu
 
 ### DIN-768: Event Code inconsistency between Swagger and ECS Reports for REP-901
 
-**Raised:** 13/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 13/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** ECS Report Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.7
 
 **Issue (as notified)**
@@ -2580,7 +2581,7 @@ Update the ECS reports catalogue to align with Event Code naming standard (used 
 
 ### DIN-769: Updates to MHHSP-ERI011B (IR5) not reflected in the swagger
 
-**Raised:** 13/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 13/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** MHHSP-ERI011B, Swagger &middot; **Cited in specs:** DataCatalogue 1.7
 
 **Issue (as notified)**
@@ -2598,7 +2599,7 @@ Update MHHSP-ERI011B; the incorrect SVA data types for these two new items.
 
 ### DIN-770: Swagger for IF-026 for variant IF-026-SSCandProfileClass contains incorrect enumeration for IF-025
 
-**Raised:** 13/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Design Ambiguous<br>
+**Raised:** 13/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Design Ambiguous<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-773 &middot; **Cited in specs:** Interfaces-EventCodes 1.7
 
 **Issue (as notified)**
@@ -2613,7 +2614,7 @@ Swagger for IF-026 for variant IF-026-SSCandProfileClass contains incorrect enum
 
 ### DIN-771: R900-03. listOfMPANSOnsite should be listOfMPANSOnSite
 
-**Raised:** 13/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Design Ambiguous<br>
+**Raised:** 13/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Design Ambiguous<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** ECS-CommonBlocks (inline)
 
 **Issue (as notified)**
@@ -2628,7 +2629,7 @@ Update R900-03. listOfMPANSOnsite to listOfMPANSOnSite
 
 ### DIN-772: Swagger incorrect for IF-043
 
-**Raised:** 13/11/2023 &middot; **Release:** Interim Release 5.2 &middot; **Change type:** Design Ambiguous<br>
+**Raised:** 13/11/2023 &middot; **Release:** IR5.2 &middot; **Change type:** Design Ambiguous<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-767 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2643,7 +2644,7 @@ Update IF-043 so that it uses the required property name is ‘CustomBlock’ bu
 
 ### DIN-773: Swagger for IF-026 for variant IF-026-SSCandProfileClass contains incorrect enumeration for IF-025
 
-**Raised:** 13/11/2023 &middot; **Release:** Interim Release 5.2 &middot; **Change type:** Design Ambiguous<br>
+**Raised:** 13/11/2023 &middot; **Release:** IR5.2 &middot; **Change type:** Design Ambiguous<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-770 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2658,7 +2659,7 @@ Swagger for IF-026 for variant IF-026-SSCandProfileClass contains incorrect enum
 
 ### DIN-777: IF-001-ChangeOfSupplier required fields on CommonBlocks are incorrect
 
-**Raised:** 16/11/2023 &middot; **Release:** Interim Release 5.2 &middot; **Change type:** Design Ambiguous<br>
+**Raised:** 16/11/2023 &middot; **Release:** IR5.2 &middot; **Change type:** Design Ambiguous<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-785 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2673,7 +2674,7 @@ The required fileds on the common block are set to commonblock and customblock, 
 
 ### DIN-778: Fix enumeration on the PUB domain for the following PUBs; PUB-004, PUB-019, PUB-020, PUB-040 and PUB-050 in DT-983. Same IF's added for DT-000.
 
-**Raised:** 17/11/2023 &middot; **Release:** Interim Release 2.3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 17/11/2023 &middot; **Release:** IR2.3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2688,7 +2689,7 @@ PUB-004, PUB-019, PUB-020, PUB-040 and PUB-050 are missing from DT-983 that defi
 
 ### DIN-781: Schema Bug - DI-487-Total-Number-Energised-MPANs.maxLength
 
-**Raised:** 21/11/2023 &middot; **Release:** Interim Release 2.3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 21/11/2023 &middot; **Release:** IR2.3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-748, DIN-783 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2703,7 +2704,7 @@ DI-487-Total-Number-Energised-MPANs maxLength attribute should be length as it i
 
 ### DIN-782: SchemaBug - DipMessage.payload is not a required property
 
-**Raised:** 21/11/2023 &middot; **Release:** Interim Release 2.3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 21/11/2023 &middot; **Release:** IR2.3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-749, DIN-784 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2718,7 +2719,7 @@ SchemaBug - DipMessage.payload is not a required property, therefore different p
 
 ### DIN-783: Schema Bug - DI-487-Total-Number-Energised-MPANs.maxLength
 
-**Raised:** 21/11/2023 &middot; **Release:** Interim Release 5.2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 21/11/2023 &middot; **Release:** IR5.2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-748, DIN-781 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2733,7 +2734,7 @@ DI-487-Total-Number-Energised-MPANs maxLength attribute should be length as it i
 
 ### DIN-784: SchemaBug - DipMessage.payload is not a required property
 
-**Raised:** 21/11/2023 &middot; **Release:** Interim Release 5.2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 21/11/2023 &middot; **Release:** IR5.2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-749, DIN-782 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2748,7 +2749,7 @@ Swagger updated so that ‘payload’ has been added as a required attribute for
 
 ### DIN-785: IF-001-ChangeOfSupplier required fields on CommonBlocks are incorrect
 
-**Raised:** 21/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 21/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-777 &middot; **Cited in specs:** Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -2763,7 +2764,7 @@ Update IF-001-ChangeOfSupplier required fields on CommonBlocks that are incorrec
 
 ### DIN-788: Reconnection of MPAN (provided that CSS DeRegistration has not completed)
 
-**Raised:** 22/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Process Model correction<br>
+**Raised:** 22/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Process Model correction<br>
 **Artefacts:** BP007, BR003, BR004, DES-138, Swagger &middot; **Cited in specs:** DataCatalogue (inline); Interfaces-EventCodes (inline); RealCommonBlocks 1.7; RealCommonBlocks (inline)
 
 **Issue (as notified)**
@@ -2790,7 +2791,7 @@ Update to Swagger to add IF-009 MPANReconnection event code variant to Swagger.
 
 ### DIN-789: Floating Point number regexes
 
-**Raised:** 22/11/2023 &middot; **Release:** Interim Release 2.3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 22/11/2023 &middot; **Release:** IR2.3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-673 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2805,7 +2806,7 @@ Update regex patterns for the following data types: DT-016, DT-022, DT-023, DT-0
 
 ### DIN-790: Number regex - DI-123
 
-**Raised:** 22/11/2023 &middot; **Release:** Interim Release 2.3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 22/11/2023 &middot; **Release:** IR2.3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-791 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2820,7 +2821,7 @@ Update regex patterns for the following data type: DI-122
 
 ### DIN-791: Number regex - DI-123
 
-**Raised:** 22/11/2023 &middot; **Release:** Interim Release 5.2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 22/11/2023 &middot; **Release:** IR5.2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-790 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2835,7 +2836,7 @@ Added regex patterns for the following data type: DI-123 to use the following pa
 
 ### DIN-792: Number regex - DI-123
 
-**Raised:** 22/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 22/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-790, DIN-791 &middot; **Cited in specs:** DataCatalogue 1.7; DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -2848,7 +2849,7 @@ Update regex patterns for the following data type: DI-123
 
 ### DIN-797: Capitalisation in Swagger
 
-**Raised:** 24/11/2023 &middot; **Release:** Interim Release 2.3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 24/11/2023 &middot; **Release:** IR2.3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger, E2E Architecture Document &middot; **Cited in specs:** SubmitEvents 1.7
 
 **Issue (as notified)**
@@ -2863,7 +2864,7 @@ Updating of the Swagger and E2E001 to align to Open API standards in relation to
 
 ### DIN-798: Capitalisation in Swagger
 
-**Raised:** 24/11/2023 &middot; **Release:** Interim Release 5.2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 24/11/2023 &middot; **Release:** IR5.2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger, E2E Architecture Document &middot; **Cited in specs:** SubmitEvents 1.7
 
 **Issue (as notified)**
@@ -2878,7 +2879,7 @@ Updating of the Swagger and E2E001 to align to Open API standards in relation to
 
 ### DIN-799: Capitalisation in Swagger
 
-**Raised:** 24/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 24/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger E2E001 Architecture Document &middot; **Cited in specs:** SubmitEvents 2.3.1; SubmitEvents 1.7
 
 **Issue (as notified)**
@@ -2893,7 +2894,7 @@ Updating of the Swagger and E2E001 to align to Open API standards in relation to
 
 ### DIN-801: ECS Reports Inconsistency with Swagger
 
-**Raised:** 27/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 27/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** ECS-Reports 1.7; ECS-Reports (inline)
 
 **Issue (as notified)**
@@ -2926,7 +2927,7 @@ REP-900 -- R900-03 contains DI-345 in Swagger, when it should contain DI-612. Al
 
 ### DIN-803: Naming standards are inconsistently applied in ECS reports catalogue for nested structures and lists.
 
-**Raised:** 27/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 27/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** ECS Reports Catalogue &middot; **Cited in specs:** ECS-CommonBlocks 1.7
 
 **Issue (as notified)**
@@ -2941,7 +2942,7 @@ Implement a new naming standard for ECS reports catalogue for nested structures 
 
 ### DIN-805: Examples in swagger incorrectly resolved if have a leading 0
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** DataCatalogue 1.7
 
 **Issue (as notified)**
@@ -2956,7 +2957,7 @@ Tracked down a bug in swaggerhug, doesn't like leading zero on non-string delimt
 
 ### DIN-808: IF-007 EnergisationStatusChange/Failure CustomBlocks missing required attribute
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 5.2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR5.2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2971,7 +2972,7 @@ Swagger update for inclusion of missing attribute in IF-007. This was adding B02
 
 ### DIN-809: IF-008 EnergisationStatusChange, common block for R0 and CustomBlocks for B025 block missing required attribute
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 5.2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR5.2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -2986,7 +2987,7 @@ Swagger update for inclusion of missing attribute in IF-008. This was adding R0 
 
 ### DIN-810: IF-004 common block M0 required attribute is missing
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 5.2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR5.2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3001,7 +3002,7 @@ Swagger update for inclusion of missing attribute M0 in the required common bloc
 
 ### DIN-813: IF-015 incorrect required Custom Block
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 5.2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR5.2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3016,7 +3017,7 @@ Swagger update for removal of custom block in IF-015, as there is no CustomBlock
 
 ### DIN-814: IF-045 incorrect name on Custom block
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 5.2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR5.2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3031,7 +3032,7 @@ Swagger update for incorrect name of custom block in IF-045, this has been renam
 
 ### DIN-815: DI-838-Supplier-Proposed-Consent-Granularity requires a null enum
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 5.2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR5.2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3046,7 +3047,7 @@ Swagger update for DI-838 to allow null in the enumerated list of values.
 
 ### DIN-816: IF-001 Custom Block missing addtional properties false attribute
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 5.2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR5.2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3061,7 +3062,7 @@ Swagger update for inclusion of missing attribute in IF-001
 
 ### DIN-818: IF-014 Payload does not implement B900 block correctly to align with IF-021.
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 5.2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR5.2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3076,7 +3077,7 @@ Swagger update to IF-014 to align with IR6 implementation
 
 ### DIN-819: Typo in event code for REP-004
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger, ECS Report &middot; **Cited in specs:** Interfaces-EventCodes 1.7
 
 **Issue (as notified)**
@@ -3091,7 +3092,7 @@ Update REP-004 and Swagger the eventCode = [SuplierDemandTakeReport], and suppli
 
 ### DIN-820: IF-041 contains B06465list that uses anyOf when this should be oneOf B064 or B065 to align with DES-138.
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 5.2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR5.2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3106,7 +3107,7 @@ Swagger update to align IF-041 to DES-138. Any of has been removed from the Swag
 
 ### DIN-821: IF-041 contains B064/65 list that uses anyOf when this should be oneOf B064 or B065 to align with DES-138.
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-820 &middot; **Cited in specs:** Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -3121,7 +3122,7 @@ Swagger is aligned to DES-138 to allow one or both B064 and B065.
 
 ### DIN-822: IF-007 EnergisationStatusChange/Failure CustomBlocks missing required attribute
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -3134,7 +3135,7 @@ Missing required attribute in object (B025 and B040 respectively are missing fro
 
 ### DIN-823: IF-008 EnergisationStatusChange, common block for R0 and CustomBlocks for B025 block missing required attribute
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -3149,7 +3150,7 @@ Swagger update for inclusion of missing attribute in IF-008 - IF-008 Energisatio
 
 ### DIN-824: IF-004 common block M0 required attribute is missing
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -3164,7 +3165,7 @@ IF-004 common block M0 required attribute is missing, so this has been added in 
 
 ### DIN-825: IF-024 missing required attributes in blocks
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-881 &middot; **Cited in specs:** Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -3187,7 +3188,7 @@ IF024 SNSupplierAC CustomBlock required B057, B058
 
 ### DIN-827: IF-015 incorrect required Custom Block
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -3200,7 +3201,7 @@ There is no customblock on IF-015, so this has been removed from this Interface 
 
 ### DIN-828: IF-045 incorrect name on Custom block
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -3215,7 +3216,7 @@ For IF-045 the validation is failing due to the Custom Block. The required prope
 
 ### DIN-829: DI-838 and DI-017 - require an N - No Consent enum
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** DataCatalogue 1.7; DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -3230,7 +3231,7 @@ Swagger updated so that DI-838-Supplier-Proposed-Consent-Granularity and DI-017 
 
 ### DIN-830: IF-001 Custom Block missing addtional properties false attribute
 
-**Raised:** 29/11/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/11/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.7
 
 **Issue (as notified)**
@@ -3245,7 +3246,7 @@ IF-001 Custom Block missing addtional properties false attribute. Swagger update
 
 ### DIN-831: DI-120 Additional Information should be mandatory nullable
 
-**Raised:** 30/11/2023 &middot; **Release:** Interim Release 5.2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 30/11/2023 &middot; **Release:** IR5.2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-689 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3260,7 +3261,7 @@ Make DI-120 Additional Information Mandatory nullable in Swagger to align with D
 
 ### DIN-832: [MeterUpdate]) to be added to data item B039 heading for IF-006
 
-**Raised:** 01/12/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 01/12/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger, DES138 &middot; **Related:** DIN-840 &middot; **Cited in specs:** Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -3275,7 +3276,7 @@ DES-138 and Swagger updated to include [MeterUpdate] as Optional for B039 in IF-
 
 ### DIN-836: New swagger file ErrorCodes to describe MHHS error messages
 
-**Raised:** 04/12/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 04/12/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger E2E001 Architecture Document &middot; **Related:** MHHS-DIN-835, 882 &middot; **Cited in specs:** ResponseCodes 1.7
 
 **Issue (as notified)**
@@ -3288,7 +3289,7 @@ New swagger file (Response Codes schema) to capture all message and error codes 
 
 ### DIN-840: [MeterUpdate]) to be added to data item B039 heading for IF-006
 
-**Raised:** 01/12/2023 &middot; **Release:** Interim Release 5.2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 01/12/2023 &middot; **Release:** IR5.2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138 Swagger &middot; **Related:** DIN-832 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3303,7 +3304,7 @@ DES-138 and Swagger updated to include [MeterUpdate] as Optional for B039 in IF-
 
 ### DIN-842: REP901, Common Block and Compression
 
-**Raised:** 06/12/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 06/12/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** ESC Report, Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.7
 
 **Issue (as notified)**
@@ -3324,7 +3325,7 @@ Add routing rules. Updated schema for Swagger to include compressed schema infor
 
 ### DIN-843: Add RCP0000 to DES138 and Swagger as a valid a response code
 
-**Raised:** 07/12/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 07/12/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138 Swagger &middot; **Related:** DIN-835,836, 882 &middot; **Cited in specs:** ResponseCodes 1.7
 
 **Issue (as notified)**
@@ -3339,7 +3340,7 @@ RCP0000 added to DES138 and Swagger as a valid a response code.
 
 ### DIN-844: Standardisation of Interfaces within the Smart Data Services
 
-**Raised:** 07/12/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 07/12/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** MHHSP-BP017- Optional SDS MDR Standard Interactions BRS017 DES138 Swagger E2E001 Architecture Document &middot; **Cited in specs:** DataTypes 1.7; DataTypes (inline); Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline); RealCommonBlocks 1.7; RealCommonBlocks (inline); SubmitEvents 1.7; SubmitEvents (inline)
 
 **Issue (as notified)**
@@ -3360,7 +3361,7 @@ Updated E2E Solution Architect Document
 
 ### DIN-845: REP900 “List of MPANs” field should be mandatory
 
-**Raised:** 12/12/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 12/12/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** ECS Report &middot; **Cited in specs:** DataCatalogue 1.8.1; DataCatalogue 1.7; DataCatalogue (inline); ECS-CommonBlocks 1.7; ECS-CommonBlocks (inline)
 
 **Issue (as notified)**
@@ -3378,7 +3379,7 @@ Update to the possible values for DI-596 ‘Charge Type’ to include ZERO, and 
 
 ### DIN-846: B050 consumptionComponentClassID property inconsistency between ECS reports catalogue and Swagger
 
-**Raised:** 13/12/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 13/12/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** DataCatalogue 1.7; DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -3393,7 +3394,7 @@ Update Swagger to align with ECS reports catalogue for B050 consumptionComponent
 
 ### DIN-849: Change B099 to be a single block rather than a list in IF-035
 
-**Raised:** 14/12/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 14/12/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger DES-138 &middot; **Cited in specs:** Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -3408,7 +3409,7 @@ Swagger updated so that for IF035 SDS-MDROutcome variant, B099 is a single block
 
 ### DIN-853: Addition of new RetroSpective Date Validation Rules following DRG Review & Sign Off
 
-**Raised:** 14/12/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 14/12/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138 &middot; **Cited in specs:** ECS-CommonBlocks 1.7.1; ECS-Reports 1.7.1
 
 **Issue (as notified)**
@@ -3423,7 +3424,7 @@ Amended IF-025 Validation rules for SSC& Profile Class Eff From Date to include 
 
 ### DIN-854: DI-085 GUID definition
 
-**Raised:** 15/12/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 15/12/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138 Swagger &middot; **Cited in specs:** DataCatalogue 1.7
 
 **Issue (as notified)**
@@ -3438,7 +3439,7 @@ Update example in the DI-085 property to align with a EUI base 64 address, akin 
 
 ### DIN-857: Ensure all enumerated types have obfuscated values (where needed) (IR 5.3 Release)
 
-**Raised:** 18/12/2023 &middot; **Release:** Interim Release 5.3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 18/12/2023 &middot; **Release:** IR5.3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3471,7 +3472,7 @@ DI-017 Consent Granularity
 
 ### DIN-858: Ensure all enumerated types have obfuscated values (where needed) (IR 7 Release)
 
-**Raised:** 18/12/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 18/12/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** DataCatalogue 1.7; DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -3493,7 +3494,7 @@ Obfuscated DIP IDs wil be 9999999999 as the regex dictates it needs to be a 10 c
 
 ### DIN-859: REP900 invoice
 
-**Raised:** 20/12/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 20/12/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger MHHSP - ERI011B - ECS Reports - External &middot; **Cited in specs:** ECS-CommonBlocks 1.7; ECS-CommonBlocks (inline); ECS-Reports 1.7; ECS-Reports (inline)
 
 **Issue (as notified)**
@@ -3516,7 +3517,7 @@ R900-02 Supplier Info - a single Supplier on a REP900<br>
 
 ### DIN-860: Clarification on Webhook callback responses
 
-**Raised:** 21/12/2023 &middot; **Release:** Interim Release 5.3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 21/12/2023 &middot; **Release:** IR5.3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger E2E Architecture &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3531,7 +3532,7 @@ Aligning participant systems with the DIP in terms of HTTP responses, added in a
 
 ### DIN-861: Clarification on Webhook callback responses
 
-**Raised:** 21/12/2023 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 21/12/2023 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger E2E001 Architecture Document &middot; **Cited in specs:** SubmitEvents 2.3.1; SubmitEvents 1.7
 
 **Issue (as notified)**
@@ -3546,7 +3547,7 @@ Aligning participant systems with the DIP in terms of HTTP responses, added in a
 
 ### DIN-862: REP901 missing event code
 
-**Raised:** 02/01/2024 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 02/01/2024 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** ESC Report, Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.7
 
 **Issue (as notified)**
@@ -3562,7 +3563,7 @@ Update the following REP-901 data items as follows [DUoSEmbeddedLDSOAggInvData] 
 
 ### DIN-864: CR024 - Update of two data items
 
-**Raised:** 08/01/2024 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 08/01/2024 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138 Swagger &middot; **Cited in specs:** DataCatalogue 1.7; DataCatalogue (inline); RealCommonBlocks 1.7; RealCommonBlocks (inline)
 
 **Issue (as notified)**
@@ -3580,7 +3581,7 @@ Update the names of both data items in the Swagger and DES138, in the relevant a
 
 ### DIN-866: DI-059 Contains “MAIN” in DI-059-Meter-Type enum, should be MAIN\_ to align with ISD
 
-**Raised:** 16/01/2024 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 16/01/2024 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-880 &middot; **Cited in specs:** DataCatalogue 1.7; DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -3595,7 +3596,7 @@ DI-059 Contains “MAIN” in DI-059-Meter-Type enum, should be MAIN\_ to align 
 
 ### DIN-870: IMS-SendMTD variant for IF-035 does not contain properties B070, B071 and B019 to align with DES-138
 
-**Raised:** 17/01/2024 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 17/01/2024 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -3610,7 +3611,7 @@ Swagger 1.7 IF-035-IMS-SendMTD: should be updated to include B070, B071 and B019
 
 ### DIN-871: Changes to E2E SA doc & Swagger for replay message version support
 
-**Raised:** 17/01/2024 &middot; **Release:** Interim Release 7 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 17/01/2024 &middot; **Release:** IR7 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** E2E001 Architecture Document Swagger &middot; **Cited in specs:** SubmitEvents 1.7
 
 **Issue (as notified)**
@@ -3625,7 +3626,7 @@ E2E SA document include a description on message versioning for message replay. 
 
 ### DIN-874: Consent Granularity not nullable and N - no consent
 
-**Raised:** 23/01/2024 &middot; **Release:** Interim Release 5.4 &middot; **Change type:** Data interface correction<br>
+**Raised:** 23/01/2024 &middot; **Release:** IR5.4 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138 Swagger &middot; **Related:** DIN-829 &middot; **Cited in specs:** DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -3640,7 +3641,7 @@ Swagger/ DES138 updated so that DI-838-Supplier-Proposed-Consent-Granularity and
 
 ### DIN-875: Swagger objects and descriptions are missing
 
-**Raised:** 23/01/2024 &middot; **Release:** Interim Release 8 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 23/01/2024 &middot; **Release:** IR8 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** ECS-CommonBlocks 1.8; ECS-CommonBlocks (inline); RealCommonBlocks 1.8
 
 **Issue (as notified)**
@@ -3663,7 +3664,7 @@ Update Swagger to fix above issues.
 
 ### DIN-878: IMS-SendMTD variant for IF-035 does not contain properties B070, B071 and B019 to align with DES-138
 
-**Raised:** 17/01/2024 &middot; **Release:** Interim Release 5.4 &middot; **Change type:** Data interface correction<br>
+**Raised:** 17/01/2024 &middot; **Release:** IR5.4 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-870 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3678,7 +3679,7 @@ Updated Swagger IF-035-IMS-SendMTD: to include B070, B071 and B019 as optional f
 
 ### DIN-879: Change B099 to be a single block rather than a list in IF-035
 
-**Raised:** 14/12/2023 &middot; **Release:** Interim Release 5.4 &middot; **Change type:** Data interface correction<br>
+**Raised:** 14/12/2023 &middot; **Release:** IR5.4 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger, DES138 &middot; **Related:** DIN-849 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3693,7 +3694,7 @@ Updated Swagger IF035 SDS-MDROutcome variant, and made B099 a single block rathe
 
 ### DIN-880: DI-059 Contains “MAIN” in DI-059-Meter-Type enum, should be MAIN\_ to align with ISD
 
-**Raised:** 24/01/2024 &middot; **Release:** Interim Release 5.4 &middot; **Change type:** Data interface correction<br>
+**Raised:** 24/01/2024 &middot; **Release:** IR5.4 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-866 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3708,7 +3709,7 @@ Updated “MAIN” in DI-059-Meter-Type enum in swagger, to be "MAIN\_" to align
 
 ### DIN-881: IF-024 missing required attributes in blocks
 
-**Raised:** 24/01/2024 &middot; **Release:** Interim Release 5.4 &middot; **Change type:** Data interface correction<br>
+**Raised:** 24/01/2024 &middot; **Release:** IR5.4 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-825, DIN-811 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3728,7 +3729,7 @@ IF024 SNSupplierAC CustomBlock required B057, B058
 
 ### DIN-882: New swagger file ErrorCodes to describe MHHS error messages and updates to error messages in DES138
 
-**Raised:** 24/01/2024 &middot; **Release:** Interim Release 5.4 &middot; **Change type:** Data interface correction<br>
+**Raised:** 24/01/2024 &middot; **Release:** IR5.4 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138 Swagger &middot; **Related:** DIN-835,836, 843 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3760,7 +3761,7 @@ MSG5004 Internal server error.Payload not processed
 
 ### DIN-886: Addition of 905 existing meter listing block to all events in IF-006
 
-**Raised:** 26/01/2024 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 26/01/2024 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.7; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -3773,7 +3774,7 @@ Add B905 (existing meter listing) block for all IF-006 event codes in Swagger
 
 ### DIN-887: Addition of 905 existing meter listing block to all events in IF-006
 
-**Raised:** 26/01/2024 &middot; **Release:** Interim Release 5.4 &middot; **Change type:** Data interface correction<br>
+**Raised:** 26/01/2024 &middot; **Release:** IR5.4 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3786,7 +3787,7 @@ Add B905 (existing meter listing) block for all IF-006 event codes in Swagger
 
 ### DIN-888: Property "type: object" missing from IF-024 variants in Swagger
 
-**Raised:** 29/01/2024 &middot; **Release:** Interim Release 7 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/01/2024 &middot; **Release:** IR7 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.7
 
 **Issue (as notified)**
@@ -3799,7 +3800,7 @@ Property "type: object" missing from IF-024 variants in Swagger. This needs to b
 
 ### DIN-889: Property "type: object" missing from IF-024 variants in Swagger
 
-**Raised:** 29/01/2024 &middot; **Release:** Interim Release 5.4 &middot; **Change type:** Data interface correction<br>
+**Raised:** 29/01/2024 &middot; **Release:** IR5.4 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3812,7 +3813,7 @@ Property "type: object" missing from IF-024 variants in Swagger. This needs to b
 
 ### DIN-892: Message Versioning Support: Create DIPMessage variant for egress
 
-**Raised:** 31/01/2024 &middot; **Release:** Interim Release 8 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 31/01/2024 &middot; **Release:** IR8 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** SubmitEvents 1.8; SubmitEvents (inline)
 
 **Issue (as notified)**
@@ -3827,7 +3828,7 @@ Add new DIPEgressMessage to the swagger in order to split the incoming and outgo
 
 ### DIN-893: Regex for GSP Correction factor
 
-**Raised:** 31/01/2024 &middot; **Release:** Interim Release 7.1 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 31/01/2024 &middot; **Release:** IR7.1 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** DataTypes 1.7.1; DataTypes (inline)
 
 **Issue (as notified)**
@@ -3843,7 +3844,7 @@ Regex update in Swagger to enforce only positive numbers.
 
 ### DIN-894: DI-123-SSC is nullable in IR7, needs to be the same in IR5.x
 
-**Raised:** 31/01/2024 &middot; **Release:** Interim Release 5.4 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 31/01/2024 &middot; **Release:** IR5.4 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3858,7 +3859,7 @@ Update B032 eg on IF-002 has property SSC so that it is non nullable
 
 ### DIN-897: IF-001 Change Of Supplier s0 block needs to mandatory
 
-**Raised:** 06/02/2024 &middot; **Release:** Interim Release 7.1 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 06/02/2024 &middot; **Release:** IR7.1 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.7.1; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -3873,7 +3874,7 @@ Minor swagger update to enforce a manadatory field
 
 ### DIN-898: REP-003 fields - Clarification Request
 
-**Raised:** 07/02/2024 &middot; **Release:** Interim Release 7.1 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 07/02/2024 &middot; **Release:** IR7.1 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger ERI011B - ECS Reports &middot; **Cited in specs:** ECS-Reports 1.7.1
 
 **Issue (as notified)**
@@ -3890,7 +3891,7 @@ Swagger update and ECS Report
 
 ### DIN-904: Missing parameters in webhook callback
 
-**Raised:** 12/02/2024 &middot; **Release:** Interim Release 5.5 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 12/02/2024 &middot; **Release:** IR5.5 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-924 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3909,7 +3910,7 @@ Update to swagger to include missing parameters; aligns with CoCo
 
 ### DIN-905: B033 block meterManufacturer IR7
 
-**Raised:** 14/02/2024 &middot; **Release:** Interim Release 7.1 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 14/02/2024 &middot; **Release:** IR7.1 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-864 &middot; **Cited in specs:** RealCommonBlocks 1.7.1; RealCommonBlocks (inline)
 
 **Issue (as notified)**
@@ -3924,7 +3925,7 @@ Update B003 requried fields to include manufacturersMakeAndType
 
 ### DIN-906: Add MPO Encrypted header parameter to callback
 
-**Raised:** 14/02/2024 &middot; **Release:** Interim Release 5.5 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 14/02/2024 &middot; **Release:** IR5.5 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-925 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3939,7 +3940,7 @@ Add MPO Encrypted header parameter to callback
 
 ### DIN-907: Response codes on delete operations
 
-**Raised:** 14/02/2024 &middot; **Release:** Interim Release 5.5 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 14/02/2024 &middot; **Release:** IR5.5 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-926 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3952,7 +3953,7 @@ Standardise response message for successful delete operations on API calls -204 
 
 ### DIN-912: Incorrect 1.7 reference in 1.5.4 swagger
 
-**Raised:** 15/06/2024 &middot; **Release:** Interim Release 5.4 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 15/06/2024 &middot; **Release:** IR5.4 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -3967,7 +3968,7 @@ Swagger rebuilt
 
 ### DIN-915: Missing swagger updates to align with DIN-801 - ECS reports REP006
 
-**Raised:** 19/02/2024 &middot; **Release:** Interim Release 7.1 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 19/02/2024 &middot; **Release:** IR7.1 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-801, DIN-852 &middot; **Cited in specs:** DataCatalogue 1.7.1
 
 **Issue (as notified)**
@@ -3989,7 +3990,7 @@ Update Swagger to<br>
 
 ### DIN-919: Reverse Migration - IF003 missing supplier fields
 
-**Raised:** 22/02/2024 &middot; **Release:** Interim Release 7.1 &middot; **Change type:** Data interface and Swagger correction<br>
+**Raised:** 22/02/2024 &middot; **Release:** IR7.1 &middot; **Change type:** Data interface and Swagger correction<br>
 **Artefacts:** DES138 Swagger &middot; **Related:** DIN 247, DIN 434 &middot; **Cited in specs:** Interfaces-EventCodes 1.7.1; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -4006,7 +4007,7 @@ Added B002 block to DES138 IF-003 to provide the Incoming Supplier DIP ID, MPID 
 
 ### DIN-922: IF-014 CustomBlock Required list needs updating
 
-**Raised:** 22/02/2024 &middot; **Release:** Interim Release 7.1 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 22/02/2024 &middot; **Release:** IR7.1 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.7.1; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -4021,7 +4022,7 @@ Required properties should be B900 not B900List only wrong in v7, not v5.4)
 
 ### DIN-924: Missing parameters in webhook callback
 
-**Raised:** 12/02/2024 &middot; **Release:** Interim Release 7.1 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 12/02/2024 &middot; **Release:** IR7.1 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-904 &middot; **Cited in specs:** SubmitEvents 1.7.1
 
 **Issue (as notified)**
@@ -4040,7 +4041,7 @@ Update to swagger to include missing parameters; aligns with CoCo
 
 ### DIN-925: Add MPO Encrypted header parameter to callback
 
-**Raised:** 14/02/2024 &middot; **Release:** Interim Release 7.1 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 14/02/2024 &middot; **Release:** IR7.1 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-906 &middot; **Cited in specs:** SubmitEvents 1.7.1
 
 **Issue (as notified)**
@@ -4055,7 +4056,7 @@ Add extra parameter the webhook callback. No impact on PPs
 
 ### DIN-926: Response codes on delete operations
 
-**Raised:** 14/02/2024 &middot; **Release:** Interim Release 7.1 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 14/02/2024 &middot; **Release:** IR7.1 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-907 &middot; **Cited in specs:** SubmitEvents 1.7.1
 
 **Issue (as notified)**
@@ -4070,7 +4071,7 @@ Swagger update to include response body on codes where they are expected. Awatin
 
 ### DIN-927: IF-037 mandatory block for [DS\|MS]DeAppUpdate event codes
 
-**Raised:** 23/02/2024 &middot; **Release:** Interim Release 5.5 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 23/02/2024 &middot; **Release:** IR5.5 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-928 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -4085,7 +4086,7 @@ Update swagger to include required blocks for IF-037
 
 ### DIN-928: IF-037 mandatory block for [DS\|MS]DeAppUpdate event codes
 
-**Raised:** 23/02/2024 &middot; **Release:** Interim Release 7.1 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 23/02/2024 &middot; **Release:** IR7.1 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-927 &middot; **Cited in specs:** Interfaces-EventCodes 1.7.1
 
 **Issue (as notified)**
@@ -4100,7 +4101,7 @@ Update swagger to include required blocks for IF-037
 
 ### DIN-930: Clarification of response codes that need an associated response body in Swagger
 
-**Raised:** 26/02/2024 &middot; **Release:** Interim Release 5.5 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 26/02/2024 &middot; **Release:** IR5.5 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger, possibly E2E &middot; **Related:** MHHS-DIN-931 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -4120,7 +4121,7 @@ Responses for all other Status Codes do not contain StandardResponse.
 
 ### DIN-931: Clarification of response codes that need an associated response body in Swagger
 
-**Raised:** 26/02/2024 &middot; **Release:** Interim Release 7.1 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 26/02/2024 &middot; **Release:** IR7.1 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** MHHS-DIN-930 &middot; **Cited in specs:** SubmitEvents 1.7.1
 
 **Issue (as notified)**
@@ -4140,7 +4141,7 @@ Responses for all other Status Codes do not contain StandardResponse.
 
 ### DIN-941: Update to DI-122 Profile Class to min length of 1, max length of 2
 
-**Raised:** 11/10/2023 &middot; **Release:** Interim Release 7.1 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 11/10/2023 &middot; **Release:** IR7.1 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-720 &middot; **Cited in specs:** DataCatalogue 1.7.1; DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -4155,7 +4156,7 @@ Update 7.1 swagger to match 5.4 for DI-122
 
 ### DIN-942: Errors in REP-901 in Swagger
 
-**Raised:** 05/03/2024 &middot; **Release:** Interim Release 7.2 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 05/03/2024 &middot; **Release:** IR7.2 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** ECS-CommonBlocks 1.8; SubmitEvents 1.8
 
 **Issue (as notified)**
@@ -4170,7 +4171,7 @@ Remove chargeBand, dailyUncorrectedVolumeForChargeBand and totalVolumeChargeForC
 
 ### DIN-947: Changes to Swagger to support Implementation of JSON Error Checking End Points.
 
-**Raised:** 13/03/2024 &middot; **Release:** Interim Release 7.2 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 13/03/2024 &middot; **Release:** IR7.2 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** SubmitEvents 1.8
 
 **Issue (as notified)**
@@ -4183,7 +4184,7 @@ Swagger to be updated to include facility for new JSON Message Error Checking En
 
 ### DIN-957: Update swagger in IF-005
 
-**Raised:** 21/03/2024 &middot; **Release:** Interim Release 5.5 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 21/03/2024 &middot; **Release:** IR5.5 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** Test defect 31009 DIN-963 DIN-964 &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -4196,7 +4197,7 @@ Update swagger for events codes [MeterUpdate] and [MeterHistoryUpdate] so that B
 
 ### DIN-959: Errors in REP-901 in Swagger
 
-**Raised:** 21/03/2024 &middot; **Release:** Interim Release 8 &middot; **Change type:** Data interface correction<br>
+**Raised:** 21/03/2024 &middot; **Release:** IR8 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** MHHS-DIN-942 &middot; **Cited in specs:** ECS-CommonBlocks 1.8; ECS-CommonBlocks (inline); SubmitEvents 1.8
 
 **Issue (as notified)**
@@ -4211,7 +4212,7 @@ Remove chargeBand, dailyUncorrectedVolumeForChargeBand and totalVolumeChargeForC
 
 ### DIN-960: Changes to Swagger to support Implementation of JSON Error Checking End Points.
 
-**Raised:** 21/03/2024 &middot; **Release:** Interim Release 8 &middot; **Change type:** Data interface correction<br>
+**Raised:** 21/03/2024 &middot; **Release:** IR8 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** MHHS-DIN-947 &middot; **Cited in specs:** SubmitEvents 1.8
 
 **Issue (as notified)**
@@ -4226,7 +4227,7 @@ Swagger updated to include facility for new JSON Message Error Checking End Poin
 
 ### DIN-961: Update Environment list to reflect those being delivered by Avanade
 
-**Raised:** 22/03/2024 &middot; **Release:** Interim Release 5.5 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 22/03/2024 &middot; **Release:** IR5.5 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -4247,7 +4248,7 @@ Only SITB currently added
 
 ### DIN-962: Make MPAN optional on replay/requeue
 
-**Raised:** 25/03/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 25/03/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger, E2E SA &middot; **Related:** DIN-1011 &middot; **Cited in specs:** SubmitEvents 1.8.1
 
 **Issue (as notified)**
@@ -4262,7 +4263,7 @@ Removing MPAN from the mandatory list of parameters for DIP replay/requeue and i
 
 ### DIN-963: Update swagger in IF-005
 
-**Raised:** 21/03/2024 &middot; **Release:** Interim Release 7.2 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 21/03/2024 &middot; **Release:** IR7.2 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** Test defect 31009 DIN-964 DIN-957 &middot; **Cited in specs:** Interfaces-EventCodes 1.8; SubmitEvents 1.8
 
 **Issue (as notified)**
@@ -4275,7 +4276,7 @@ Update swagger for events codes [MeterUpdate] and [MeterHistoryUpdate] so that B
 
 ### DIN-964: Update swagger in IF-005
 
-**Raised:** 21/03/2024 &middot; **Release:** Interim Release 8 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 21/03/2024 &middot; **Release:** IR8 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** Test defect 31009 DIN-963 DIN-957 &middot; **Cited in specs:** Interfaces-EventCodes 1.8; Interfaces-EventCodes (inline); SubmitEvents 1.8
 
 **Issue (as notified)**
@@ -4288,7 +4289,7 @@ Update swagger for events codes [MeterUpdate] and [MeterHistoryUpdate] so that B
 
 ### DIN-965: Update Environment list to include SITB
 
-**Raised:** 22/03/2024 &middot; **Release:** Interim Release 7.2 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 22/03/2024 &middot; **Release:** IR7.2 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** DataTypes 1.8; SubmitEvents 1.8
 
 **Issue (as notified)**
@@ -4309,7 +4310,7 @@ Only SITB currently added
 
 ### DIN-974: Align webhookresponse on /statusmessage to /dip-channel
 
-**Raised:** 02/04/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 02/04/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-1012 &middot; **Cited in specs:** SubmitEvents 2.3.1; SubmitEvents 1.8.1; SubmitEvents 1.8; SubmitEvents (inline)
 
 **Issue (as notified)**
@@ -4324,7 +4325,7 @@ Status messages responses from the PP systems and the DIP need to align, also st
 
 ### DIN-977: Update PROD to PRD in Environment Tag List
 
-**Raised:** 05/04/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 05/04/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger, E2E SA &middot; **Cited in specs:** DataTypes 1.8.1
 
 **Issue (as notified)**
@@ -4339,7 +4340,7 @@ The DT-013-EnvironmentTag will require updating: Change PROD to PRD and removed 
 
 ### DIN-988: Migration design alignment
 
-**Raised:** 15/04/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 15/04/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138 & Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.8.1; Interfaces-EventCodes (inline); SubmitEvents 1.8.1
 
 **Issue (as notified)**
@@ -4354,7 +4355,7 @@ Updated IF-003 in DES138 to remove MSDeAppUdateRM & DSDeAppUpdateRM events and r
 
 ### DIN-989: DI-596-Charge-Type - CAPAC duplicated in Enum
 
-**Raised:** 15/04/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 15/04/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -4369,7 +4370,7 @@ remove second CAPAC from enumerated list
 
 ### DIN-992: IF-016-ActivePowerRejected required incorrect
 
-**Raised:** 17/04/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 17/04/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-1014 &middot; **Cited in specs:** Interfaces-EventCodes 1.8.1; Interfaces-EventCodes (inline); SubmitEvents 1.8
 
 **Issue (as notified)**
@@ -4384,7 +4385,7 @@ Update: IF-016-ActivePowerRejected required field B900List to B900
 
 ### DIN-995: Correlation ID removed from IF-037 AppUpdate events
 
-**Raised:** 18/04/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 18/04/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138 (No swagger change reqd) &middot; **Cited in specs:** -
 
 **Issue (as notified)**
@@ -4399,7 +4400,7 @@ Removed Correlation ID from AppUpdate events on IF-037
 
 ### DIN-1007: Change request body on Validation Endpoints
 
-**Raised:** 22/04/2024 &middot; **Release:** Interim Release 7.3 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 22/04/2024 &middot; **Release:** IR7.3 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-1018 &middot; **Cited in specs:** SubmitEvents 1.8.1; SubmitEvents 1.8
 
 **Issue (as notified)**
@@ -4414,7 +4415,7 @@ Avanade have reviewed the 1.7.1. endpoints and are requesting a change so that t
 
 ### DIN-1012: Align webhookresponse on /statusmessage to /dip-channel
 
-**Raised:** 02/04/2024 &middot; **Release:** Interim Release 7.3 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 02/04/2024 &middot; **Release:** IR7.3 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-974 &middot; **Cited in specs:** SubmitEvents 1.8.1; SubmitEvents 1.8
 
 **Issue (as notified)**
@@ -4427,7 +4428,7 @@ Status messages reponses from the PP systems and the DIP need to align
 
 ### DIN-1014: IF-016-ActivePowerRejected required incorrect
 
-**Raised:** 17/04/2024 &middot; **Release:** Interim Release 7.3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 17/04/2024 &middot; **Release:** IR7.3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-992 &middot; **Cited in specs:** Interfaces-EventCodes 1.8.1; SubmitEvents 1.8
 
 **Issue (as notified)**
@@ -4440,7 +4441,7 @@ IF-016-ActivePowerRejected required field B900List should be B900
 
 ### DIN-1016: REP002 & REP002B require update
 
-**Raised:** 24/04/2024 &middot; **Release:** Interim Release 7.3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 24/04/2024 &middot; **Release:** IR7.3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-1017 &middot; **Cited in specs:** ECS-Reports 1.8.1; SubmitEvents 1.8
 
 **Issue (as notified)**
@@ -4459,7 +4460,7 @@ Update swagger to reflect ERI011B
 
 ### DIN-1017: REP002 & REP002B require update
 
-**Raised:** 24/04/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 24/04/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-1016 &middot; **Cited in specs:** ECS-Reports 1.8.1; ECS-Reports (inline); SubmitEvents 1.8
 
 **Issue (as notified)**
@@ -4478,7 +4479,7 @@ Update swagger to reflect ERI011B
 
 ### DIN-1018: Change request body on Validation Endpoints
 
-**Raised:** 22/04/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 22/04/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-1007 &middot; **Cited in specs:** SubmitEvents 1.8.1; SubmitEvents 1.8
 
 **Issue (as notified)**
@@ -4491,7 +4492,7 @@ Avanade have reviewed the 1.7.1. endpoints and are requesting a change so that t
 
 ### DIN-1020: Queries from REC RTS which relate to either DES138 or ERI110B
 
-**Raised:** 25/04/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 25/04/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** ERI011B Swagger &middot; **Related:** DIN-851 &middot; **Cited in specs:** ECS-CommonBlocks 1.8.1; ECS-CommonBlocks (inline)
 
 **Issue (as notified)**
@@ -4509,7 +4510,7 @@ CD6-325 - DI-484 to be corrected to DI-081 in ERI011b - Swagger to also be updat
 
 ### DIN-1024: Use of Min items =1 to stop arrays with zero items
 
-**Raised:** 26/04/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 26/04/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** Test Defect 31491 &middot; **Cited in specs:** DataCatalogue 1.8.1; DataCatalogue (inline); DataTypes 1.8.1; DataTypes (inline); RealCommonBlocks 1.8.1; RealCommonBlocks (inline)
 
 **Issue (as notified)**
@@ -4525,7 +4526,7 @@ B901, B902, B920, B922, B921, B903, B906, B906a, B907, B908, B910, B911, B941
 
 ### DIN-1029: Make B032 block mandatory for [SSCandProfileClass] event in IF-025 and IF-026
 
-**Raised:** 30/04/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 30/04/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138 & Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.8.1; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -4538,7 +4539,7 @@ Update Swagger and DES138 to make B032 block mandatory for [SSCandProfileClass] 
 
 ### DIN-1030: IF037 DSDeApp CustomBlock requires B002 block
 
-**Raised:** 30/04/2024 &middot; **Release:** Interim Release 7.3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 30/04/2024 &middot; **Release:** IR7.3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-850 (original IR7 DIN) &middot; **Cited in specs:** Interfaces-EventCodes 1.8.1; SubmitEvents 1.8
 
 **Issue (as notified)**
@@ -4553,7 +4554,7 @@ Update swagger so that B002 block included in the IF-037 DSDeApp custom block
 
 ### DIN-1031: Inconsistencies between E2E & Swagger defn of Status Messages
 
-**Raised:** 01/05/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 01/05/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** DataTypes 1.8.1; DataTypes (inline); SubmitEvents 1.8.1; SubmitEvents (inline)
 
 **Issue (as notified)**
@@ -4568,7 +4569,7 @@ The standard Response body has been updated to follow the manadatroy/null design
 
 ### DIN-1032: DI-103-Configurable-Register-ID need to be alpahnumeric
 
-**Raised:** 01/05/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 01/05/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** DataCatalogue 1.8.1; DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -4583,7 +4584,7 @@ Update Swagger so the data element is string(2) to allow for numeric and alpha c
 
 ### DIN-1035: IF037 DSDeApp CustomBlock requires B002 block
 
-**Raised:** 30/04/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 30/04/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-850 (original IR7 DIN) DIN-1030 (7.3 DIN) &middot; **Cited in specs:** Interfaces-EventCodes 1.8.1; Interfaces-EventCodes (inline); SubmitEvents 1.8
 
 **Issue (as notified)**
@@ -4598,7 +4599,7 @@ Update swagger so that B002 block included in the IF-037 DSDeApp custom block
 
 ### DIN-1036: DI-432-Period-Metering-System-Metered-Data requires clarification
 
-**Raised:** 09/05/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 09/05/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** DataCatalogue 1.8.1; DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -4613,7 +4614,7 @@ Update swagger DI-432
 
 ### DIN-1037: REP900 Changes
 
-**Raised:** 10/05/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 10/05/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger/ERI011B &middot; **Cited in specs:** DataCatalogue 1.8.1; ECS-CommonBlocks 1.8.1; ECS-CommonBlocks (inline); ECS-Reports 1.8.1; ECS-Reports (inline)
 
 **Issue (as notified)**
@@ -4634,7 +4635,7 @@ Updates to Swagger & ERI011B
 
 ### DIN-1040: Migration Deisgn: Missing B095 block in IF-003-MSDeAppRM & missing B096 block in IF-003-DSDeAppRM
 
-**Raised:** 15/05/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 15/05/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138 & Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.8.1; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -4649,7 +4650,7 @@ Both DES138 and the Swagger both need updating: Missing B095 block in IF-003-MSD
 
 ### DIN-1041: Alignment of DES138 to message version numbers
 
-**Raised:** 16/05/2024 &middot; **Release:** Interim Release 8.1<br>
+**Raised:** 16/05/2024 &middot; **Release:** IR8.1<br>
 **Artefacts:** DES138 & Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.8.1
 
 **Issue (as notified)**
@@ -4664,7 +4665,7 @@ Update DES138 to the correct version, update swagger for IF-061/If-062/If-063/IF
 
 ### DIN-1044: IF-009-MPANReconnection has incorrect event code
 
-**Raised:** 23/05/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 23/05/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.8.1; Interfaces-EventCodes (inline)
 
 **Issue (as notified)**
@@ -4677,7 +4678,7 @@ The event code for IF-009-MPANReconnection need to be [MPANReconnection] rather 
 
 ### DIN-1047: Additional value of U for Energisation Status used during Migration
 
-**Raised:** 04/06/2024 &middot; **Release:** Interim Release 8.1 &middot; **Change type:** Data interface correction<br>
+**Raised:** 04/06/2024 &middot; **Release:** IR8.1 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** DES138 & Swagger &middot; **Related:** DIN-934 &middot; **Cited in specs:** DataCatalogue 1.8.1; DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -4692,7 +4693,7 @@ Add U - Undefined as an allowable value to be used for Energisation Status durin
 
 ### DIN-1055: IF-006 S0 block missing required properties
 
-**Raised:** 12/06/2024 &middot; **Release:** Interim Release 8.2 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 12/06/2024 &middot; **Release:** IR8.2 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** DES-138 Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.8.2
 
 **Issue (as notified)**
@@ -4707,7 +4708,7 @@ Add required fileds to S0 blocks in all IF-006 variants - InterfaceID, schemaVer
 
 ### DIN-1056: R900-04 block remove LDSOBillingSiteID from required list
 
-**Raised:** 26/06/2024 &middot; **Release:** Interim Release 8.2 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 26/06/2024 &middot; **Release:** IR8.2 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** ECS-CommonBlocks 1.8.2; ECS-CommonBlocks (inline)
 
 **Issue (as notified)**
@@ -4722,7 +4723,7 @@ Remove LDSOBillingSiteID from required field in R900-04
 
 ### DIN-1068: Make the elements of the CommonBlock.S0 mandatory
 
-**Raised:** 12/07/2024 &middot; **Release:** Interim Release 8.2 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 12/07/2024 &middot; **Release:** IR8.2 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** Swagger &middot; **Cited in specs:** Interfaces-EventCodes 1.8.2
 
 **Issue (as notified)**
@@ -4739,7 +4740,7 @@ Add required attributes to all S0 blocks to include the 3 fields (inerfaceId, ev
 
 ### DIN-1072: Domestic Premise Indicator Data Type (ISD and DI-031 Data Items)
 
-**Raised:** 22/07/2024 &middot; **Release:** Interim Release 8.2 &middot; **Change type:** Document Correction<br>
+**Raised:** 22/07/2024 &middot; **Release:** IR8.2 &middot; **Change type:** Document Correction<br>
 **Artefacts:** ISD Entities Document Swagger DES-138 METH001 (SDS) METH002 (ADS) METH004 (UMSDS) METH005 (LSS) &middot; **Cited in specs:** DataCatalogue 1.8.2; DataCatalogue (inline)
 
 **Issue (as notified)**
@@ -4756,7 +4757,7 @@ UMSDS LSC has a value of null in the Domestic Premise Indicator field - this is 
 
 ### DIN-1077: Missing 'II' value in the enumerated field for Di-160
 
-**Raised:** 30/07/2024 &middot; **Release:** Interim Release 8.2 &middot; **Change type:** Technical corrrection<br>
+**Raised:** 30/07/2024 &middot; **Release:** IR8.2 &middot; **Change type:** Technical corrrection<br>
 **Artefacts:** DES-138, Swagger, ERI011B &middot; **Cited in specs:** DataCatalogue 1.8.2
 
 **Issue (as notified)**
@@ -4779,7 +4780,7 @@ There is currently a workaroind inplace by C&C where they added II to their loca
 
 ### DIN-1106: B907 Block requires mandatroy properties
 
-**Raised:** 14/08/2024 &middot; **Release:** Interim Release 8.2 &middot; **Change type:** Data interface correction<br>
+**Raised:** 14/08/2024 &middot; **Release:** IR8.2 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** Defect 37835 &middot; **Cited in specs:** RealCommonBlocks 1.8.2
 
 **Issue (as notified)**
@@ -4795,7 +4796,7 @@ Updates to swagger to mark elements required in these blocks.
 
 ### DIN-1113: REP-901 Error in the swagger Regex pattern
 
-**Raised:** 03/09/2024 &middot; **Release:** Interim Release 8.3<br>
+**Raised:** 03/09/2024 &middot; **Release:** IR8.3<br>
 **Artefacts:** Swagger &middot; **Related:** Defect 39989 &middot; **Cited in specs:** DataTypes 1.8.3; DataTypes (inline)
 
 **Issue (as notified)**
@@ -4817,7 +4818,7 @@ Amendement to Swagger to allow for the Data Block: R901-08 Data Item: totalVolum
 
 ### DIN-1114: Clarification On Boolean definitions
 
-**Raised:** 03/09/2024 &middot; **Release:** Interim Release 8.3<br>
+**Raised:** 03/09/2024 &middot; **Release:** IR8.3<br>
 **Artefacts:** DES-138 Swagger ECS Reporting &middot; **Cited in specs:** DataCatalogue 1.8.3
 
 **Issue (as notified)**
@@ -4840,7 +4841,7 @@ DI-837 = changes to DES-138 (IF-031, IF-032, IF-033, IF-034 and IF-035)
 
 ### DIN-1115: DI-988 Replay Indicator Amend to Mandatory No Nulls to align with DIN-1114
 
-**Raised:** 03/09/2024 &middot; **Release:** Interim Release 8.3<br>
+**Raised:** 03/09/2024 &middot; **Release:** IR8.3<br>
 **Artefacts:** Swagger DES-138 &middot; **Cited in specs:** DataCatalogue 1.8.3
 
 **Issue (as notified)**
@@ -4863,7 +4864,7 @@ DI-837 = changes to DES-138 (IF-031, IF-032, IF-033, IF-034 and IF-035)
 
 ### DIN-1119: GSP Group ID & LDSOBillingSiteID should be mandated for the R900-03 block
 
-**Raised:** 06/09/2024 &middot; **Release:** Interim Release 8.3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 06/09/2024 &middot; **Release:** IR8.3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger &middot; **Related:** DIN-1056 &middot; **Cited in specs:** ECS-CommonBlocks 1.8.3; ECS-CommonBlocks (inline)
 
 **Issue (as notified)**
@@ -4878,7 +4879,7 @@ Update swagger to include LDSOBillingSiteID in the required field for R900-03
 
 ### DIN-1120: Duplicate DT033
 
-**Raised:** 09/09/2024 &middot; **Release:** Interim Release 8.3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 09/09/2024 &middot; **Release:** IR8.3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger, ERI011B &middot; **Cited in specs:** DataCatalogue 1.8.3; DataTypes 1.8.3
 
 **Issue (as notified)**
@@ -4893,7 +4894,7 @@ Swagger update DT-033-Email to DT-036-Email. ERI011B has been updated to change 
 
 ### DIN-1123: Removal of Obfuscation for IF-035 [IMS-SendMTD] in DI-800
 
-**Raised:** 13/09/2024 &middot; **Release:** Interim Release 8.3 &middot; **Change type:** Data interface correction<br>
+**Raised:** 13/09/2024 &middot; **Release:** IR8.3 &middot; **Change type:** Data interface correction<br>
 **Artefacts:** Swagger, DES-138 &middot; **Cited in specs:** DataCatalogue 1.8.3; DataCatalogue (inline)
 
 **Issue (as notified)**
