@@ -17,7 +17,7 @@ part of the MHHS design alongside the Interface Catalogue (DES138) and the End-t
 | 31 October 2022 | The MHHS Design Advisory Group (DAG) approves the Physical Design Baseline (**Milestone M5**), subject to a work-off plan. |
 | 16-17 February 2023 | DAG approves the re-baselined design and **version 1.0** of the specifications is published to match. |
 | 2023 to September 2024 | The design is maintained through MHHS Interim Releases (IR1 to IR8.3), giving versions 1.1 to **1.8.3**. Each change was raised as a Design Issue Notification (DIN); see [docs/din-history.md](docs/din-history.md). |
-| Summer 2025 | Ahead of go-live, the DIP and its design artefacts, these specifications included, pass from the MHHS Programme to **Elexon as DIP Manager**. |
+| July-September 2025 | Ahead of go-live, the MHHS Programme hands the DIP over to **Elexon as DIP Manager**: the platform and these specifications are formally accepted on 31 July 2025, and the wider design artefacts, including the DIN Log, follow on 1 September. |
 | September 2025 | Version **2.0.1**, the first release for go-live, is published by the DIP Manager. On 22 September, **Milestone M10**, central systems cut over to the MHHS arrangements. |
 | 2026 | The specifications move from SwaggerHub to this repository, with the documentation site above. |
 
