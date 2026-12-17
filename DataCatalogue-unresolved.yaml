@@ -13,6 +13,7 @@
 # ====================================================================================
 # Ver   Date           Ref.    Description
 # ------------------------------------------------------------------------------------
+#       14/12/2026             Comment-only (v2.3.1): DIN history reconciled against the final MHHS DIN Log
 # 2.3.0 19/11/2026    75210    DI-959-Batch-ID length fixed at 36 (GUID): maxLength 200 -> 36, minLength 36 added
 # 2.2.1 11/08/2036    75210    Add data types to support P0 common block 
 # 2.2.1 12/08/2036    75710    Modify data types to support A0 block
@@ -26,7 +27,8 @@
 #                              DI-021, DI-022, DI-030, DI-837  
 #       09/09/2024    DIN-1115 Make DI-988-Replay-Indicator non nullable 
 #       09/09/2024    DIN-1120 DT-033-Email becomes DT-036-Email
-#       18/09/2024    DIN-1124 Removal of Obfuscation for IF-035 [IMS-SendMTD] in DI-800  
+#       18/09/2024    DIN-1123 Removal of Obfuscation for IF-035 [IMS-SendMTD] in DI-800
+#                              (previously cited in error as DIN-1124)
 # 1.8.2 12/08/2024             Support new IR8.2 release  
 #       13/08/2024    DIN-1072 DI-031 moves from a boolean to a nullable T/F flag      
 #       15/08/2024    DIN-1077 Update DI-160 to include 'II' in list of enumerated values
@@ -51,6 +53,7 @@
 #       22/01/2024    DIN-845  Include Values FIXED, CAPAC, XSCAP, REACT, RED, AMBER, 
 #                             GREEN, YELLO, BLACK, SUPER, ZERO in DI-596
 #       29/01/2024    DIN-829 DI-838 and DI-017 - require an N -No Consent enum
+#       15/12/2023    DIN-854 DI-085 example aligned to an EUI-64 address
 # 1.6   19/10/2023            Support new release
 #                     DIN-729 DI-838 need to add null to the enumerated list
 #                     DIN-680 DI-322 and DI-323 updated to SVA catalogue equivalent
@@ -2175,7 +2178,7 @@ components:
             - MCA # Migration Change of Agent
             - MCS # Migration Cange of Supplier
             - ALG # Auto Alignment 
-#            - xxx # Obfuscated value #DIN-858 # DIN-1124
+#            - xxx # Obfuscated value #DIN-858 # DIN-1123
             
 
     DI-801-ImportExport-MPAN-Supplier-DIP-ID:

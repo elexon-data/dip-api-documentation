@@ -10,6 +10,7 @@
 # 2.3.1 supersedes 2.3.0, which was not published. The 2.3.0 changes below are included in 2.3.1.
 # multi-version support for replay/requeue: existing paths keep the legacy behaviour, /v2 has the 2.3.0 behaviour (77201)
 # OpenAPI 3.0 conformance fix - no sibling keys alongside $ref (GitHub issue #50)
+# comment-only: DIN history corrected after reconciliation against the final MHHS DIN Log
 #
 # November updates for February 2027 release v2.3.0
 # ------------
@@ -59,12 +60,6 @@
 # Version 1.1 is now published and fixed. 
 # A version 1.2 will be created to pick up the next set of changes. 
 #
-# ----- note on use of upper/lower case -------------------------------------
-# DIP will not be enforcing capitalisation validation on JSON field names or URLS on message ingress. 
-# MPs are welcome to enfore capiltalisation validation when recieiving messages 
-# as the DIP will obey the case definitions of the swagger.
-# The data itself is case sensitive
-#   
 # January 2023
 # ------------
 # After consulation with the DIP SP there has been a significant change to the endpoint definitions for the submisison of messages
@@ -84,6 +79,9 @@
 # Ver   Date           Ref.    Description
 #                   ADO / DCAB            
 # ------------------------------------------------------------------------------------
+# 2.3.1 14/12/2026              Comment-only: DIN history reconciled against the final MHHS DIN Log.
+#                               Missing DINs added, IR7.2/7.3 twin DINs noted, DIN-861 moved to 1.7,
+#                               DIN-974 text fixed, withdrawn upper/lower case note removed (DIN-799)
 # 2.3.1 10/12/2026              x-dip-version "11.0" added to info - the DIP release version, picked up
 #                               and displayed by the documentation website
 # 2.3.1 01/12/2026  GH#50       OpenAPI 3.0 conformance: description/example removed from alongside $ref
@@ -139,14 +137,21 @@
 # 1.8.3 09/09/2024              Support new IR8.3 release  
 # 1.8.2 12/08/2024              Support new IR8.2 release  
 # 1.8.1 03/05/2024              Support new IR8.1 release  
-#       15/05/2024   DIN-974    Align webhook responses for  and dip-channel
+#       15/05/2024   DIN-974    Align webhook responses for /statusmessage and /dip-channel (IR7.3: DIN-1012)
 #       23/04/2024   DIN-1018   Correct validation endpoints and add /validate/IF-009/MPANReconnection
+#                               (IR7.3: DIN-1007)
 #       22/05/2024   DIN-1031   Update to Standard Response Body to reflect mandatory null 
 #       28/05/2024   DIN-962    Make MPAN optional on replay/
 #       07/06/2024   DIN-988    Remove IF-003-DSDeAppUpdateRM & IF-003-DSDeAppUpdateRM valdation endpoints
 # 1.8   22/03/2024              Support new IR8 release  
-#       22/03/2024   DIN-960    Add validation endpoints 
+#       22/03/2024   DIN-960    Add validation endpoints (IR7.2: DIN-947)
 #       22/03/2024   DIN-892    Split DIPMessage for ingress/egress
+#
+#  1.7.2 (IR7.2) and 1.7.3 (IR7.3) were patch releases off 1.7.1 and are not carried in this history.
+#  Their DINs were re-raised for IR8/IR8.1, and those twins are cited under 1.8/1.8.1 in each file:
+#  DIN-942 = 959, DIN-947 = 960, DIN-963 = 964, DIN-965 (SITB in DT-013-EnvironmentTag),
+#  DIN-1007 = 1018, DIN-1012 = 974, DIN-1014 = 992, DIN-1016 = 1017, DIN-1030 = 1035
+#
 # 1.7.1 27/02/2024              Support new 7.1 release  
 #       01/03/2024   DIN-924    Add signature components to webhook callback definition
 #       01/03/2024   DIN-925    Include MPO details to webhook callback definition
@@ -154,12 +159,16 @@
 #       01/03/2024   DIN-931    Return code 400 needs a response body
 # 1.7   13/11/2023              Support IR7
 #       18/01/2024   DIN-844    CR023 Addition of MDR interfaces IF-061/2/3/4/5
+#       10/01/2024   DIN-861    Clarification on webhook responses (moved from 1.6 - IR7 per DIN Log)
+#       17/01/2024   DIN-871    Add version to MessageRequest for replay message version support
+#       24/11/2023   DIN-799    Remove the upper/lower case note: DIP enforces case on JSON field
+#                               names (E2E001 4.4.3). Same change as DIN-797 (IR2.3) and DIN-798 (IR5.2).
+#                               Note only removed 14/12/2026 (v2.3.1)
 # 1.6   19/10/2023              Support new release IR6 - IF015/16 are valid in this version
 #       24/10/2023   DIN-684    Add REP-003A-Payload
 #       27/10/2023   DIN-749    Add payload to requried in message
 #       27/10/2023   DIN-710    Updates to support IF-015/016
 #       27/10/2023   DIN-749    Add required block to DIPMessage
-#       10/01/2024   DIN-861    Clarification on webhook responses
 # 1.5.1 6 Oct 23                Update links to examples 0.3
 #       9 oct 23     DIN 700    Remove recipent id from MessageRequest as already specified on path
 # 1.5 - Sept 23                 Significant updates including:

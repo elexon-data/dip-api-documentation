@@ -11,6 +11,7 @@
 # ====================================================================================
 # Ver   Date           Ref.    Description
 # ------------------------------------------------------------------------------------
+#       14/12/2026             Comment-only (v2.3.1): DIN history reconciled against the final MHHS DIN Log
 # 2.1.0 02/02/2026             Support for June/July release
 # 2.0.1 03/10/2025             Support release 2.0.1
 # 1.8.3 09/09/2024             Support new IR8.3 release  
@@ -23,7 +24,7 @@
 #       30/05/2024    DIN-1020 Repalce DI-484 with DI-081
 # 1.8   22/03/2024             Support new IR8 release  
 #       22/03/2024    DIN-875  Description added
-#       22/03/2024    DIN-959  Fix REP901-07 swagger
+#       22/03/2024    DIN-959  Fix REP901-07 swagger (IR7.2: DIN-942)
 # 1.7.1 27/02/2024             Support new release  
 #       01/03/2024    DIN-853  Remove DI-030 Domestic Premise Inidcator from R003 block
 # 1.7   04/01/2024    DIN-803  Support new release; split out from RealCommmonBlocks
